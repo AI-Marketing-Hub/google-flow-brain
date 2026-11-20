@@ -1,5 +1,7 @@
 # Google Flow Studio Brain
 
+![Google Flow Studio Brain](assets/images/hero.jpg)
+
 A ready-to-use brain for making better videos with Google Flow. It gives your AI agent (Claude Code, Codex, Gemini, Antigravity and others) a filmmaking director called Flow Studio, nine focused skills, a source-backed Obsidian knowledge vault, and local tools that turn an idea into a production packet you can take into Flow.
 
 Made for AI Marketing Hub Pro members. Private: please do not share or republish this repository.

@@ -33,8 +33,9 @@ def install(destination):
         for path in (ROOT / 'examples').rglob('*'):
             if path.is_file() and 'sample-vault' not in path.relative_to(ROOT / 'examples').parts:
                 out = dest / path.relative_to(ROOT); out.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(path, out)
-        if (ROOT / 'assets/svg').exists():
-            shutil.copytree(ROOT / 'assets/svg', dest / 'assets/svg')
+        for asset_dir in ['assets/svg', 'assets/images']:
+            if (ROOT / asset_dir).exists():
+                shutil.copytree(ROOT / asset_dir, dest / asset_dir)
         for file in FILES:
             if (ROOT / file).is_file():
                 shutil.copy2(ROOT / file, dest / file)
