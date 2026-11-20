@@ -88,6 +88,8 @@ class OperatorTests(unittest.TestCase):
 
     def test_js_scan_exception_is_bound_to_exact_archived_bytes(self):
         rel = '.raw/upstream/crisng95__flowkit/extension/background.js'
+        if not (ROOT / rel).is_file():
+            self.skipTest('archived bytes withheld from this distribution (references/withheld-raw.json)')
         data = (ROOT / rel).read_bytes()
         package_release.scan_bytes(data, 'source/' + rel, '.js')
         for value, label in [(data + b'\n// modified', 'source/' + rel), (data, 'source/scripts/other.js')]:

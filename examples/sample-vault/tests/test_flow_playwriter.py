@@ -102,6 +102,8 @@ class FlowPlaywriterTests(unittest.TestCase):
     def test_parse_marker_json(self):
         parsed = flow_playwriter.parse_marker_json('noise\n__FLOW_JSON__{"ok":true}\n')
         self.assertEqual(parsed, {'ok': True})
+        prefixed = flow_playwriter.parse_marker_json('Console output:\n[log] __FLOW_JSON__{"ok":2}\n')
+        self.assertEqual(prefixed, {'ok': 2})
         with self.assertRaises(ValueError):
             flow_playwriter.parse_marker_json('no marker here')
 

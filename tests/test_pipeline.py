@@ -47,6 +47,11 @@ def main():
         if fixture.exists():
             expected = {line.split('  ', 1)[1]: line.split('  ', 1)[0]
                         for line in fixture.read_text().splitlines()}
+            withheld_file = ROOT / 'references/withheld-raw.json'
+            withheld = json.loads(withheld_file.read_text())['files'] if withheld_file.exists() else []
+            for row in withheld:
+                if not (ROOT / row['path']).exists():
+                    expected.pop(row['path'], None)
             assert tree_hashes(tmp / 'first') == expected, 'export differs from retained fixture hashes'
         assert json.loads(run('scripts/brain_health.py', '--vault', str(tmp / 'first')))['passed']
         assert json.loads(run('scripts/verify_flow_pack.py', '--vault', str(tmp / 'first')))['passed']

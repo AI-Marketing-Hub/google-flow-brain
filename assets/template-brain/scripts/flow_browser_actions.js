@@ -156,7 +156,13 @@ state.flowOps = {
       const match = current.quote.match(/^(\d[\d,]*) credits$/);
       if (!match || Number(match[1].replace(/,/g, '')) !== value.shot.quoted_credits) throw new Error('Displayed quote changed');
       if (current.images.length !== value.shot.references.length) throw new Error('Reference count differs');
-      const nativeIds = current.images.map(src => {const url=new URL(src);if(url.origin!=='https://flow-content.google'||!/^\/image\/[a-f0-9-]+$/.test(url.pathname))throw new Error('Unrecognized image reference');return url.pathname.split('/').pop();});
+      const parseRefId = src => {
+        const url = new URL(src);
+        if (url.origin === 'https://flow-content.google' && /^\/image\/[a-f0-9-]+$/.test(url.pathname)) return url.pathname.split('/').pop();
+        if (url.origin === 'https://flow.google.com' && /^\/asb\/[A-Za-z0-9_-]+(?:=[A-Za-z0-9_-]+)?$/.test(url.pathname)) return url.pathname.split('/').pop().split('=')[0];
+        throw new Error('Unrecognized image reference');
+      };
+      const nativeIds = current.images.map(parseRefId);
       if (new Set(nativeIds).size !== value.shot.references.length || nativeIds.sort().join() !== value.shot.references.map(reference => reference.native_media_id).sort().join()) throw new Error('Attached native image identity differs');
       return { quote: Number(match[1].replace(/,/g, '')) };
     };
@@ -167,8 +173,9 @@ state.flowOps = {
       for (let n = 0; n < refs.length; n++) {
         const src = await images.nth(n).getAttribute('src');
         const url = new URL(src);
-        if (url.origin !== 'https://flow-content.google' || !/^\/image\/[a-f0-9-]+$/.test(url.pathname)) throw new Error('Unrecognized image reference');
-        actual.push(url.pathname.split('/').pop());
+        if (url.origin === 'https://flow-content.google' && /^\/image\/[a-f0-9-]+$/.test(url.pathname)) actual.push(url.pathname.split('/').pop());
+        else if (url.origin === 'https://flow.google.com' && /^\/asb\/[A-Za-z0-9_-]+(?:=[A-Za-z0-9_-]+)?$/.test(url.pathname)) actual.push(url.pathname.split('/').pop().split('=')[0]);
+        else throw new Error('Unrecognized image reference');
       }
       for (const ref of refs) hashedFile(ref.file, ref.sha256);
       if (new Set(actual).size !== refs.length || actual.sort().join() !== refs.map(r => r.native_media_id).sort().join()) throw new Error('Attached native image identity differs');
@@ -251,13 +258,24 @@ state.flowOps = {
         const text = hashedFile(file, sha256).toString('utf8');
         if (execute !== true) return { file_verified: true, prompt_sha256: sha256, bytes: Buffer.byteLength(text), dry_run: true, entry_verified: false, execution_enabled: false };
         requireLiveInput(); requireGrid();
+        if (page.keyboard && await page.getByRole('radio', { name: 'Video', exact: true }).count()) {
+          await page.keyboard.press('Escape');
+        }
         const box = await one('textbox', 'What do you want to create?');
         if (flowNormalize(await box.innerText()) === flowNormalize(text)) {
           await observe('existing prompt verified');
           return { prompt_sha256: sha256, verified: true, already_present: true };
         }
         await box.click(); await observe('focus prompt');
-        requireLiveInput(); await box.fill(text); await observe('fill prompt');
+        requireLiveInput();
+        if (page.keyboard && typeof page.keyboard.insertText === 'function') {
+          await page.keyboard.press('Control+a');
+          await page.keyboard.press('Backspace');
+          await page.keyboard.insertText(text.trim());
+        } else {
+          await box.fill(text);
+        }
+        await observe('fill prompt');
         if (flowNormalize(await box.innerText()) !== flowNormalize(text)) throw new Error('Prompt entry did not round-trip');
         return { prompt_sha256: sha256, verified: true };
       },
@@ -270,7 +288,9 @@ state.flowOps = {
         await inputClick('button', 'Add ingredients to the prompt box');
         await page.getByRole('option', { name: optionName, exact: true }).waitFor({ state: 'visible' });
         await inputClick('option', optionName);
-        await inputClick('button', 'Add to prompt');
+        if (!await page.getByRole('img', { name: 'Ingredient image', exact: true }).count() && await page.getByRole('button', { name: 'Add to prompt', exact: true }).count()) {
+          await inputClick('button', 'Add to prompt');
+        }
         await page.getByRole('img', { name: 'Ingredient image', exact: true }).waitFor({ state: 'visible' });
         await assertReferences([reference]);
         return { attached: true, native_media_id: reference.native_media_id };

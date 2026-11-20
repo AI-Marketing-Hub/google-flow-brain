@@ -31,23 +31,41 @@ def safe_file(root, rel):
     return path
 
 
+def load_withheld(root):
+    """Raw files deliberately left out of a distribution, bound to their exact hashes."""
+    path = root / 'references/withheld-raw.json'
+    if not path.is_file():
+        return {}
+    return {row['path']: row['sha256'] for row in load(path)['files']}
+
+
 def verify(root=ROOT, as_of=None):
     root = Path(root).resolve(); today = as_of or date.today(); errors = []
     ledger = load(root / 'references/source-ledger.json')
     manifest = load(root / '.raw/.manifest.json')
+    withheld = load_withheld(root); absent = set()
     hashes = {}
     for row in manifest['sources']:
         rel = row['path']; path = safe_file(root, rel)
         if rel in hashes:
             errors.append('duplicate raw path: ' + rel)
         hashes[rel] = row['sha256']
+        if not path.exists() and not path.is_symlink() and withheld.get(rel) == row['sha256']:
+            absent.add(rel)
+            continue
         if not path.is_file() or digest(path) != row['sha256']:
             errors.append('raw hash mismatch: ' + rel)
+    for rel in sorted(set(withheld) - set(hashes)):
+        errors.append('withheld file not in raw manifest: ' + rel)
     actual = {p.relative_to(root).as_posix() for p in (root / '.raw').rglob('*') if p.is_file() and p.name != '.manifest.json'}
-    if actual != set(hashes):
+    if actual != set(hashes) - absent:
         errors.append('raw inventory differs from hash manifest')
     baseline = load(root / 'references/baseline-raw-manifest.json')
     for row in baseline['sources']:
+        if row['path'] in absent:
+            if withheld.get(row['path']) != row['sha256']:
+                errors.append('original source changed: ' + row['path'])
+            continue
         path = safe_file(root, row['path'])
         if not path.is_file() or digest(path) != row['sha256']:
             errors.append('original source changed: ' + row['path'])
@@ -119,7 +137,7 @@ def verify(root=ROOT, as_of=None):
     errors.extend(graph['errors'])
     return {'passed': not errors, 'evidence': 'offline-local', 'as_of': today.isoformat(),
             'historical_replay': as_of is not None, 'source_records': len(ledger['sources']),
-            'source_roles': dict(Counter(s['role'] for s in ledger['sources'])), 'raw_files': len(hashes),
+            'source_roles': dict(Counter(s['role'] for s in ledger['sources'])), 'raw_files': len(hashes), 'raw_files_withheld': len(absent),
             'original_raw_files_preserved': len(baseline['sources']), 'claims': len(claims['claims']),
             'skills': len(disk), 'native_definition': 'schema and syntax verified; live discovery not exercised',
             'operator': operator, 'graph': graph, 'errors': errors, 'account_verified': False, 'video_generated': False,

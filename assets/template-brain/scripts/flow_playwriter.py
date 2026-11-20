@@ -182,8 +182,9 @@ def parse_session_id(stdout: str) -> str:
 
 def parse_marker_json(stdout: str, marker: str = '__FLOW_JSON__') -> dict:
     for line in reversed(stdout.splitlines()):
-        if line.startswith(marker):
-            return json.loads(line[len(marker):])
+        idx = line.find(marker)
+        if idx >= 0:
+            return json.loads(line[idx + len(marker):])
     raise ValueError(f'Missing structured output from Playwriter: {stdout.strip()[:400]}')
 
 

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "purpose": "Raw source files kept in the maintainer copy but withheld from the member repository. A listed file may be absent; if present it must still match its hash. Any other missing or changed raw file fails verification.",
+  "files": [
+    {
+      "path": ".raw/upstream/crisng95__flowkit/extension/background.js",
+      "sha256": "f4b1c99e552b9bece51336b15e16164a02d2c49f826ee1c9bc4c2267785c1b4e",
+      "reason": "embedded-third-party-api-key"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/README.md",
+      "sha256": "6ae0cc33660ec949c4684b8bfc03a30ede9417c6e07b6392220d498fc501e66f",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/docs/ARCHITECTURE.md",
+      "sha256": "250c6c51fca57119ce7f0e28a554b8cc0c4f2497f8b978b51c5e3b61789d6d34",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/bin/README.md",
+      "sha256": "c1ee513ca0dd8b62e7a9e4c3ac5d526629f5c29338467735607c3eb4f3d908b4",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/api.py",
+      "sha256": "f8ce722b1ab8cdac3f9f241bb7b770c43b96d406d8fcaddc37a5b50f7dae2086",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/engine.py",
+      "sha256": "f592389cdb203b7c3e03b8e626f41ad3b17224bb8436b827c8db33970c740565",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/mcp_server.py",
+      "sha256": "042d9c156fa422945d547ec669406b10e8fb0f3aef22a92c424bddffbc81fb3d",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/pyproject.toml",
+      "sha256": "8f7a8f21ef3edb0b2668082b7a2b86f2c005c0e8b3fb0fab0344f2695fdb2fdc",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-extension/background.js",
+      "sha256": "5572b0446356bed038b295a549c80ea8cb8b0dd1f181c4f0c1fb1db473d47382",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-extension/manifest.json",
+      "sha256": "6b168e0679af2ff41b8a1be4c13ba9f021f28e5473278e3e9209d97a87b245e4",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/README.md",
+      "sha256": "961c9428d95b4b54be3ef37301ab857196f5eb85cf06ab1f26485006a248fe16",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/Makefile",
+      "sha256": "6bb95e822b73061f138d7d59473e37b7eef606f314a9c608ab2f68fd38420334",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/go.mod",
+      "sha256": "fabd9d051ef6a79a6548f52bb926a5bbee439aba10add7cf133a153e4248e912",
+      "reason": "no-redistribution-license"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/main.go",
+      "sha256": "3ef85a0667a9283ef0737eb59008b7f86b2216275a5a4b4d3a9177940c3a648c",
+      "reason": "no-redistribution-license"
+    }
+  ]
+}
