@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.4 (2026-11-20)
+
+- First member distribution for AI Marketing Hub Pro, as a private GitHub repository with a member README, hero image, and members license.
+- Fourteen upstream raw files are withheld from the member copy (thirteen kodelyx files without a redistribution license and one flowkit file with an embedded third-party web key). references/withheld-raw.json pins their hashes; verify_flow_pack.py accepts a listed file only when it is absent and its hash matches, and still fails on any other missing or changed raw file.
+- Regenerated the sample and template exports, which picks up three runtime files that had not been re-exported, and refreshed the export fixture and SHA256SUMS.
+- The installer now copies assets/images so README images resolve in installed copies.
+- CI runs on manual dispatch only while GitHub Actions is unavailable for the organization; Dependabot config removed. Owner, support, and license metadata updated for members.
+
 ## 0.3.3 (2026-11-13)
 
 - Fixed a live-discovered duration mismatch: native Length index 5 displayed 8 seconds. Readers prefer the visible seconds and reject unlabeled indexed controls. Draft range steps use the display offset.

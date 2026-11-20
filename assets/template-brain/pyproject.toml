@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "google-flow-brain"
-version = "0.3.3"
+version = "0.3.4"
 description = "Google Flow Studio Brain Obsidian brain template and script layer."
 readme = "README.md"
 requires-python = ">=3.11"
-license = {text = "Private working pack; upstream notices retained"}
+license = {text = "AI Marketing Hub Pro members license (see LICENSE)"}
 authors = [{name = "Daniel Agrici"}]
 dependencies = []
 

@@ -53,7 +53,7 @@ Browser automation of Flow (`flow-operator`) is included for reference, but live
 
 ## Maturity
 
-Version 0.3.3. Checks you can run yourself:
+Version 0.3.4. Checks you can run yourself:
 
 ```bash
 python3 scripts/brain_health.py
