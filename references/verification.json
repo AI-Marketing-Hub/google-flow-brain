@@ -1,0 +1,357 @@
+{
+  "version": 2,
+  "package_version": "0.3.3",
+  "evaluated": "2026-11-13T17:04:53.921650+00:00",
+  "state": "one-authorized-live-e2e-completed-downloaded-reconciled",
+  "canonical_vault": ".",
+  "content_binding": {
+    "manifest": "references/reports/content-manifest.json",
+    "sha256": "36e2667bfe9d790b2b767fac0419b3d352687d259bb3cc6a88e5a3b45dc32af7",
+    "files": 299,
+    "full_delivery_checksums": "SHA256SUMS"
+  },
+  "review": {
+    "historical": "docs/review-2026-11-13.md",
+    "repairs": "docs/repair-results.md",
+    "findings_addressed": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12",
+      "F13"
+    ],
+    "six_finding_repairs": "docs/audit-fixes-0.2.1.md",
+    "additional_findings_addressed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06"
+    ]
+  },
+  "implemented": {
+    "active_notes": 63,
+    "visible_note_connections": 394,
+    "maximum_hops": 2,
+    "skills": 9,
+    "router_entrypoints_validated": 10,
+    "agent": "agents/flow-studio.md",
+    "project_helper": "scripts/flow_project.py",
+    "worked_examples": 3,
+    "operator_cli": "scripts/flow_operator.py",
+    "operator_controls": 313,
+    "linux_shortcuts": 29,
+    "visible_tools_metadata": 73
+  },
+  "source_records": {
+    "total": 68,
+    "roles": {
+      "background": 29,
+      "claim-evidence": 36,
+      "licensing": 3
+    },
+    "raw_hashed_files": 61,
+    "original_raw_files_preserved": 56,
+    "claims": 31,
+    "baseline_manifest_sha256": "4843274918a1b3ce9810ff0bb535a50b9b95eb2276da2242d33a4b03a043b9b5",
+    "earliest_refresh_due": "2026-11-20",
+    "pre_upgrade_raw_files_preserved": 57
+  },
+  "checks": {
+    "graph": "reports/health.json",
+    "integrity": "pack-verification.json",
+    "markdown_paths": "reports/local-links.json",
+    "portable_obsidian_lint": {
+      "root": 0,
+      "template": 0,
+      "sample": 0
+    },
+    "domain_regressions": 104,
+    "task_contracts": {
+      "passed": 8,
+      "total": 8,
+      "evidence": "deterministic contracts and authored examples",
+      "independent_model_evaluation": false
+    },
+    "pipeline": "pipeline-verification.json",
+    "brainstein_strict_validation": "brainstein-validation.json",
+    "real_wheel": "reports/wheel-smoke.json",
+    "release_privacy": "reports/release-privacy-fixed.json",
+    "quartz_compiled_privacy": "reports/site-build.json",
+    "brainstein_private_project_advisories": 4,
+    "browser_action_regressions": {
+      "tests": 46,
+      "report": "reports/browser-action-tests.json",
+      "evidence": "offline mocks including indexed native and ARIA-only controls"
+    },
+    "operator_coverage": "reports/operator-coverage.json",
+    "local_browser_fixture": {
+      "tests": 15,
+      "report": "reports/local-browser-fixture.json",
+      "evidence": "real localhost DOM with native 0..12 index mapped to displayed 3..15 seconds; no provider calls"
+    },
+    "passive_live_guard": "reports/live-profile-and-gate.json",
+    "retained_negative_regressions": "reports/baseline-negative-cases.json",
+    "independent_review": "reports/independent-review.json",
+    "scoped_host_contract": "reports/host-check.json",
+    "passive_live_guard_scope": "Current 0.3.3 signed-in Flow profile read, dry-run local-file validation and blocked input/dispatch calls; no composer entry or generation",
+    "live_smoke": "reports/live-smoke-check.json",
+    "duration_review": "reports/duration-review.json",
+    "independent_review_scope": "Broader 0.3.2 guard review plus narrow 0.3.3 duration review; reports record exact source hashes and distinct scopes",
+    "live_e2e": "reports/live-e2e.json"
+  },
+  "brainstein": {
+    "reported_maturity": "market-ready",
+    "base_score": 99,
+    "anatomy_score": 80,
+    "anatomy_grade": "SS",
+    "unpassed_anatomy_items": 7,
+    "interpretation": "reports/audit-interpretation.json",
+    "release_or_film_quality_established": false
+  },
+  "agent_runtime": {
+    "codex": "TOML schema, routing, and resource paths verified; live host discovery and spawning not exercised",
+    "claude": "Manifest validator passed with context and listing-icon advisories; native agent invocation not exercised",
+    "global_configuration_changed": false
+  },
+  "evidence_classes": [
+    "local source inspection",
+    "offline synthetic regressions",
+    "separate portable lint implementation",
+    "disposable custom-root installation",
+    "real offline Python wheel execution",
+    "real three-artifact ZIP build in disposable copy",
+    "compiled Quartz fixture and sanitizer",
+    "live signed-in Flow browser observation",
+    "actual generated reference-image file and assistant visual review",
+    "offline mocked-browser adversarial checks",
+    "real Chromium local synthetic browser fixture",
+    "live Flow passive state and blocked-helper checks"
+  ],
+  "execution": {
+    "account_inspected": true,
+    "generations_submitted": 5,
+    "media_uploaded": true,
+    "credits_spent_by_this_task": 120,
+    "global_installations": 0,
+    "commit_push_publish_deploy": false,
+    "approved_finishing_chain_changed": false,
+    "image_generations_submitted": 1,
+    "video_generations_submitted": 4,
+    "displayed_credits_for_submitted_image": 0,
+    "credit_balance_reconciled": true,
+    "video_spending_approval": "approved and consumed",
+    "third_party_flow_runtimes_installed": false,
+    "video_generations_completed": 5,
+    "credit_reconciliation_scope": "Original approved batch 72 credits, separate unplanned event 24 credits, later authorized live test 24 credits; reference image displayed zero",
+    "retry_generations": 0,
+    "upscales": 0,
+    "generations_submitted_scope": "Explicit dispatches: one reference image, three original approved videos and one later authorized live test; separate unplanned observation retained",
+    "unplanned_video_generations_observed": 1,
+    "total_generations_observed": 6,
+    "approved_video_batch_credits": 72,
+    "unplanned_upgrade_credits": 24,
+    "root_cause_investigation_pending": true,
+    "iteration_generation_submissions": 0,
+    "iteration_uploads": 0,
+    "iteration_credit_spend": 0,
+    "iteration_live_flow_scope": "Passive project read and blocked-helper checks only; account balance was not re-read",
+    "collaborative_generation_submissions": 0,
+    "collaborative_uploads": 0,
+    "collaborative_credit_spend": 0,
+    "collaborative_live_flow_scope": "No live Flow page, input, dispatch, upload, account or billing mutation; real browser fixture used localhost only",
+    "live_smoke_generation_submissions": 0,
+    "live_smoke_uploads": 0,
+    "live_smoke_composer_inputs": 0,
+    "live_smoke_credit_spend": 0,
+    "live_e2e_generation_submissions": 1,
+    "live_e2e_credit_spend": 24,
+    "live_e2e_uploads": 0
+  },
+  "remaining_live_acceptance": [
+    "root cause of earlier unplanned draft-entry generation; canonical live gates remain disabled",
+    "reusable native Blob download helper not implemented; retained manual recovery passed",
+    "Tool internals and invocation behavior",
+    "native host discovery and invocation",
+    "continuous full-speed motion quality review",
+    "audio listening and synchronization",
+    "human creative acceptance",
+    "historical H03 mouth drift and latest transient mouth-like mark require review"
+  ],
+  "backup": {
+    "version": 1,
+    "date": "2026-11-13",
+    "canonical_vault": ".",
+    "previous_vault": "assets/template-brain",
+    "backup_file": "20261113T015533-pre-repair.tar.gz",
+    "backup_sha256": "efcb8923935802ca4ba2502a057a8a7128078a30d703cbc6131045046c71c9cf",
+    "retired_notes_archive": "2026-11-13-retired-generator-notes.tar.gz",
+    "raw_baseline_manifest": "references/baseline-raw-manifest.json",
+    "original_source_bytes_preserved": true,
+    "exports": "Generated only; root owns all curated knowledge"
+  },
+  "note": "Version 0.3.3 duration fix plus later evidence: one separately authorized guarded Flow generation completed, original downloaded and decoded, playback reached the end, and exactly 24 credits reconciled. Private approval consumed; canonical gates remain disabled. See docs/live-e2e-0.3.3.md for scope and native Blob recovery.",
+  "optional_public_site": {
+    "compiled_fixture": "passed",
+    "published": false,
+    "quartz_pinned_version": "4.5.2",
+    "dependency_advisories": {
+      "high": 13,
+      "moderate": 3,
+      "low": 4,
+      "total": 20
+    },
+    "publication_readiness": "Requires upstream dependency triage, an actual hostname, and complete rendered-content review",
+    "checkout_retained_outside_pack": true
+  },
+  "backup_before_six_fixes": {
+    "file": "20261113T014301Z-pre-six-fixes.tar.gz",
+    "sha256": "5a3a9ada86a7a615b6941b4899ed7d52deec6f4524f22eef6c7e1288e873f2f5"
+  },
+  "live_media": {
+    "generated_video_files": 3,
+    "complete_technical_decode": "passed for all three",
+    "assistant_visual_review": "32 sampled frames per clip at 4 fps",
+    "full_speed_playback_reviewed": false,
+    "audio_listened": false,
+    "human_accepted": false,
+    "private_record": "projects/homies-3d-comedy/delivery-receipt.json"
+  },
+  "operator_runtime": {
+    "version": 1,
+    "live_input_enabled": false,
+    "live_dispatch_enabled": false,
+    "reason": "An unplanned generation occurred during a draft-entry test. The input path is blocked pending root-cause investigation and separately authorized controlled validation.",
+    "evidence_class": "Observed incident; cause unestablished",
+    "verified": "2026-11-13",
+    "private_evidence": "Retained in the operator-upgrade project. Do not infer a general service behavior from one event."
+  },
+  "operator_upgrade": {
+    "summary": "docs/operator-upgrade-0.3.0.md",
+    "observed_controls": 313,
+    "documented_shortcuts": 29,
+    "tested_shortcuts": 3,
+    "visible_tool_cards": 73,
+    "tested_tool_invocations": 0,
+    "unknown_tool_costs": 73,
+    "full_snapshot_surfaces": 17,
+    "partial_field_note_surfaces": 4,
+    "additional_gap_surfaces": 5,
+    "root_cause_established": false,
+    "new_template_openings": 0,
+    "local_checks_passed": true,
+    "live_input_verified_safe": false,
+    "live_input_enabled": false,
+    "live_dispatch_enabled": false
+  },
+  "backup_before_operator_upgrade": {
+    "file": "20261113T120518Z-pre-operator-upgrade.tar.gz",
+    "sha256": "06e4c1074f2c53d656d88fcdbf68cd184a6e3a564307d08caf23deb07c2fb2ab",
+    "original_57_raw_files_preserved": true
+  },
+  "operator_iteration": {
+    "summary": "docs/iteration-0.3.1.md",
+    "repairs": [
+      "strict project and preflight booleans",
+      "mid-operation runtime revocation",
+      "approval bytes fixed during preparation",
+      "Playwriter scoped filesystem compatibility",
+      "expected download identity",
+      "capture hashes and exact semantic evidence",
+      "typed prompt binding and contained approval paths"
+    ],
+    "python_tests": 88,
+    "mock_browser_tests": 30,
+    "local_browser_checks": 12,
+    "baseline_negative_cases": 4,
+    "live_guard_passed": true,
+    "safe_live_input_established": false,
+    "new_flow_generations": 0,
+    "new_credit_spend": 0,
+    "host_contract": "references/operator/host-contract.json"
+  },
+  "backup_before_iteration": {
+    "file": "20261113T131802Z-pre-iteration.tar.gz",
+    "sha256": "561819aff80101f9e77ac51fa4604c1d22a969be73fe709e912c5bd60c1c1269",
+    "raw_files_preserved": 60,
+    "raw_index_preserved": true
+  },
+  "collaborative_iteration": {
+    "summary": "docs/collaborative-verification-0.3.2.md",
+    "independent_agent_model": "gpt-6.1-sol",
+    "independent_reasoning_effort": "high",
+    "independent_review": "reports/independent-review.json",
+    "python_tests": 104,
+    "mock_browser_tests": 42,
+    "local_browser_checks": 15,
+    "conservative_control_corrections": 33,
+    "coherent_dom_snapshot": true,
+    "service_state_atomic": false,
+    "reconciliation": "private operator-reported evidence with project-wide pending barrier",
+    "live_input_verified_safe": false,
+    "new_flow_generations": 0,
+    "new_credit_spend": 0,
+    "retained_local_timeout": {
+      "local_submissions": 0,
+      "uncertain_record_preserved": true,
+      "marker_preserved": true,
+      "project_reconciliation_required": true,
+      "followup_fixture": "separate synthetic pack; not replayed attempt"
+    }
+  },
+  "backup_before_collaborative_repairs": {
+    "file": "20261113T134338Z-pre-collaborative-repairs.tar.gz",
+    "sha256": "0d97b2c786464d3d626d20de0b393cf99a532ee74055deade2dc733d3a035ecf",
+    "raw_files_preserved": 60,
+    "raw_index_preserved": true
+  },
+  "live_smoke": {
+    "summary": "docs/live-smoke-0.3.3.md",
+    "provider_ui_reached": true,
+    "actual_profile_read_passed": true,
+    "duration_native_index": 5,
+    "duration_displayed_seconds": 8,
+    "quoted_credits": 24,
+    "history_unchanged": true,
+    "composer_empty": true,
+    "generate_disabled": true,
+    "controlled_input_approval": "pending",
+    "input_attempts": 0,
+    "generate_clicks": 0,
+    "live_duration_adjustment_tested": false
+  },
+  "backup_before_duration_fix": {
+    "file": "20261113T162058Z-pre-live-duration-fix.tar.gz",
+    "sha256": "4729b44d7d58d7cedaa435922a0d0fcbe80d6c410d90ada7f19985e835d1613b",
+    "original60_raw_files_preserved": true,
+    "raw_index_change": "One appended hashed source; prior rows unchanged"
+  },
+  "live_e2e": {
+    "summary": "docs/live-e2e-0.3.3.md",
+    "guarded_dispatch_passed": true,
+    "existing_image_attached": true,
+    "prompt_round_trip_passed": true,
+    "post_input_observation_seconds": 97,
+    "post_input_history_and_balance_unchanged": true,
+    "completed_outputs": 1,
+    "actual_credits": 24,
+    "original_file_recovered": true,
+    "native_blob_recovery": "manual; CDN-only helper did not support this case",
+    "complete_decode_passed": true,
+    "browser_playback_reached_end": true,
+    "continuous_motion_reviewed": false,
+    "audio_listened": false,
+    "human_accepted": false,
+    "approval_consumed": true,
+    "generation_enabled_after_run": false
+  }
+}

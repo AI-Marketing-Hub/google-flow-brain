@@ -1,0 +1,36 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+!.env.example
+.raw/secrets/
+*.secret
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+
+projects/*
+!projects/README.md
+.references-cache/
+
+.inbox/
+
+site/.quartz/
+site/node_modules/
+site/public/
+
+# Member repository: upstream copies without a redistribution license (keep only the pin record)
+**/.raw/upstream/kodelyx__*/*
+!**/.raw/upstream/kodelyx__*/PIN.json
+
+# Local workspace leftovers
+.directory
+# Upstream extension source with an embedded third-party web API key (trips secret scanners)
+**/.raw/upstream/crisng95__flowkit/extension/background.js

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "private_directory_names": ["projects", ".inbox", ".history"],
+  "distribution_allowed_suffixes": ["projects/README.md"],
+  "public_exclusions": [
+    ".raw", ".obsidian", "_templates", "projects", ".inbox", ".history",
+    "hot.md", "log.md", "references/source-ledger.json",
+    "references/claim-ledger.json", "references/claim-ledger.md", "references/reports"
+  ]
+}

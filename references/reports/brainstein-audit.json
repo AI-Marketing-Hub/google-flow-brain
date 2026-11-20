@@ -1,0 +1,581 @@
+{
+  "exit_code": 0,
+  "result": {
+    "audit_context": {
+      "as_of_date": "2026-11-13",
+      "historical_replay": false,
+      "source": "system-current-date"
+    },
+    "brain_anatomy": {
+      "audit_context": {
+        "as_of_date": "2026-11-13",
+        "historical_replay": false,
+        "source": "system-current-date"
+      },
+      "category_scores": {
+        "adapters": 9,
+        "brand": 5,
+        "demo": 9,
+        "release": 11,
+        "sources": 10,
+        "spec": 6,
+        "substance": 20,
+        "vault": 10
+      },
+      "category_totals": {
+        "adapters": 9,
+        "brand": 10,
+        "demo": 9,
+        "release": 11,
+        "sources": 10,
+        "spec": 6,
+        "substance": 33,
+        "vault": 12
+      },
+      "grade": "SS",
+      "items": [
+        {
+          "category": "spec",
+          "earned": 2,
+          "id": "C1.1",
+          "key": "spec_present",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "spec",
+          "earned": 2,
+          "id": "C1.2",
+          "key": "spec_v2_or_migrated",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "spec",
+          "earned": 2,
+          "id": "C1.3",
+          "key": "product_spec_buyer_outputs",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "sources",
+          "earned": 2,
+          "id": "C2.1",
+          "key": "source_pack_files_present",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "sources",
+          "earned": 2,
+          "id": "C2.2",
+          "key": "source_ledger_valid_json",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "sources",
+          "earned": 2,
+          "id": "C2.3",
+          "key": "official_source_count_ok",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "sources",
+          "earned": 1,
+          "id": "C2.4",
+          "key": "refresh_due_not_stale",
+          "note": "",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "sources",
+          "earned": 1,
+          "id": "C2.5",
+          "key": "research_files_no_placeholder",
+          "note": "",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "sources",
+          "earned": 1,
+          "id": "C2.6",
+          "key": "claim_ledger_present",
+          "note": "32 claim rows",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "sources",
+          "earned": 1,
+          "id": "C2.7",
+          "key": "single_source_marked",
+          "note": "SINGLE-SOURCE and second-source policy visible",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "adapters",
+          "earned": 3,
+          "id": "C3.1",
+          "key": "adapter_manifest_valid",
+          "note": "",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "category": "adapters",
+          "earned": 2,
+          "id": "C3.2",
+          "key": "adapter_paths_exist",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "adapters",
+          "earned": 2,
+          "id": "C3.3",
+          "key": "fixtures_present",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "adapters",
+          "earned": 2,
+          "id": "C3.4",
+          "key": "non_generic_scripts",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "vault",
+          "earned": 2,
+          "id": "C4.1",
+          "key": "template_vault_structure",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "vault",
+          "earned": 2,
+          "id": "C4.2",
+          "key": "frontmatter_on_all_notes",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "vault",
+          "earned": 0,
+          "id": "C4.3",
+          "key": "wikilinks_resolve",
+          "note": ">5 dead wikilinks (first: Flow Views.base)",
+          "ok": false,
+          "weight": 2
+        },
+        {
+          "category": "vault",
+          "earned": 2,
+          "id": "C4.4",
+          "key": "graph_json_color_groups",
+          "note": ".obsidian/graph.json has tag-based colorGroups",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "vault",
+          "earned": 1,
+          "id": "C4.5",
+          "key": "raw_manifest_hash_integrity",
+          "note": "",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "vault",
+          "earned": 1,
+          "id": "C4.6",
+          "key": "vault_conventions_present",
+          "note": "wiki/meta/CONVENTIONS.md",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "vault",
+          "earned": 2,
+          "id": "C4.7",
+          "key": "memory_spine_depth",
+          "note": "memory spine present in wiki",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "demo",
+          "earned": 2,
+          "id": "C5.1",
+          "key": "sample_vault_present",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "demo",
+          "earned": 2,
+          "id": "C5.2",
+          "key": "sample_vault_deterministic_hash",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "demo",
+          "earned": 3,
+          "id": "C5.3",
+          "key": "tests_present_and_pass",
+          "note": "",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "category": "demo",
+          "earned": 2,
+          "id": "C5.4",
+          "key": "ci_workflow_present",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "release",
+          "earned": 2,
+          "id": "C6.1",
+          "key": "packaging_script_complete",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "release",
+          "earned": 2,
+          "id": "C6.2",
+          "key": "installability",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "release",
+          "earned": 3,
+          "id": "C6.3",
+          "key": "docs_complete",
+          "note": "",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "category": "release",
+          "earned": 2,
+          "id": "C6.4",
+          "key": "exemplar_parity",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "release",
+          "earned": 1,
+          "id": "C6.5",
+          "key": "sanitized_publish_surface",
+          "note": "Quartz config and sanitizer exclude private surfaces",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "release",
+          "earned": 1,
+          "id": "C6.6",
+          "key": "publishing_notice",
+          "note": "",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "brand",
+          "earned": 2,
+          "id": "C7.1",
+          "key": "changelog_dated_and_semver",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "brand",
+          "earned": 2,
+          "id": "C7.2",
+          "key": "third_party_notices_complete",
+          "note": "",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "brand",
+          "earned": 0,
+          "id": "C7.3",
+          "key": "skill_allowed_tools_declared",
+          "note": "SKILL.md frontmatter missing allowed-tools",
+          "ok": false,
+          "weight": 2
+        },
+        {
+          "category": "brand",
+          "earned": 0,
+          "id": "C7.4",
+          "key": "safety_refusal_rules_explicit",
+          "note": "safety language missing: read-only",
+          "ok": false,
+          "weight": 2
+        },
+        {
+          "category": "brand",
+          "earned": 0,
+          "id": "C7.5",
+          "key": "grounded_secretary_agent",
+          "note": "google-flow-secretary.md missing read-order grounding",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "category": "brand",
+          "earned": 1,
+          "id": "C7.6",
+          "key": "curator_coverage_matrix",
+          "note": "no curator agents configured",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "substance",
+          "earned": 0,
+          "id": "C8.1",
+          "key": "wiki_depth_avg_lines",
+          "note": "avg note length 48.7 < 80 across 144 notes",
+          "ok": false,
+          "weight": 5
+        },
+        {
+          "category": "substance",
+          "earned": 0,
+          "id": "C8.2",
+          "key": "wiki_interlink_density",
+          "note": "avg wikilinks/note 5.6 < 8 across 144 notes",
+          "ok": false,
+          "weight": 5
+        },
+        {
+          "category": "substance",
+          "earned": 3,
+          "id": "C8.3",
+          "key": "sources_pack_present",
+          "note": "research-pack-2026-11-13.md has 130 URLs + 70 dates (citations >= 70)",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "category": "substance",
+          "earned": 2,
+          "id": "C8.4",
+          "key": "community_wiring_present",
+          "note": "community/support pointer present in CONTRIBUTING.md, SUPPORT.md",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "substance",
+          "earned": 2,
+          "id": "C8.5",
+          "key": "confidence_tags_wired",
+          "note": "structured confidence markers found (contested, evidence-based, folklore, practitioner) on legend, wiki",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "substance",
+          "earned": 1,
+          "id": "C8.6",
+          "key": "verbatim_quote_discipline",
+          "note": "paraphrase or attributed quote convention found",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "substance",
+          "earned": 3,
+          "id": "C8.7",
+          "key": "authoritative_canon_integration",
+          "note": "4 distilled canon entries found with confidence tags",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "category": "substance",
+          "earned": 2,
+          "id": "C8.8",
+          "key": "canon_folded_into_wiki",
+          "note": "4/4 canon entries folded into wiki",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "substance",
+          "earned": 1,
+          "id": "C8.9",
+          "key": "visual_system_present",
+          "note": "2 SVG assets and generator present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "substance",
+          "earned": 1,
+          "id": "C8.10",
+          "key": "graph_hygiene",
+          "note": "graph search plus 7 colorGroups",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "substance",
+          "earned": 1,
+          "id": "C8.11",
+          "key": "release_rigor",
+          "note": "",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "category": "substance",
+          "earned": 2,
+          "id": "C8.12",
+          "key": "seed_unknowns_present",
+          "note": "gaps:6, questions:3, experiments:3",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "category": "substance",
+          "earned": 0,
+          "id": "C8.13",
+          "key": "deep_playbooks_present",
+          "note": "Claim Verification Flow.md missing failure modes section",
+          "ok": false,
+          "weight": 3
+        },
+        {
+          "category": "substance",
+          "earned": 2,
+          "id": "C8.14",
+          "key": "beyond_fable_policy_notes",
+          "note": "5 policy notes",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "maturity": "market-ready",
+      "maturity_cap_applied": false,
+      "schema": "brainstein.brain-anatomy.v2",
+      "total_score": 80,
+      "uncapped_score": 80
+    },
+    "categories": {
+      "current_research": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "demo_determinism": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "docs": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "domain_adapters": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "exemplar_parity": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "installability": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "obsidian_vault_quality": {
+        "notes": [
+          "local absolute path found in projects/homies-3d-comedy/reviews/H01-probe.json",
+          "local absolute path found in projects/homies-3d-comedy/reviews/H02-probe.json",
+          "local absolute path found in projects/homies-3d-comedy/reviews/H03-probe.json",
+          "local absolute path found in projects/homies-3d-comedy/source-authority.json"
+        ],
+        "ok": true,
+        "score": 84
+      },
+      "packaging": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "product_clarity": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "safety_refusal_rules": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "source_citation": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "source_pack": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      },
+      "tests": {
+        "notes": [],
+        "ok": true,
+        "score": 100
+      }
+    },
+    "critical_failures": [],
+    "market_ready": true,
+    "score": 99,
+    "status": "market-ready",
+    "warnings": []
+  }
+}

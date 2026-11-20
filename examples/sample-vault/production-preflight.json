@@ -1,0 +1,209 @@
+{
+  "valid": true,
+  "title": "The impossible seed: a 24 second concept film",
+  "surface": "flow-web",
+  "profile": {
+    "model": "omni-flash-1.2",
+    "plan": "pro",
+    "aspect": "16:9",
+    "resolution": "720p"
+  },
+  "assets": {
+    "seed": {
+      "status": "planned",
+      "description": "A small amber glass seed with one fine gold seam and a single point of white light inside",
+      "type": "image"
+    },
+    "observatory": {
+      "status": "planned",
+      "description": "Circular abandoned observatory, dark teal copper dome, sandstone floor, one east-facing window, no people",
+      "type": "image"
+    }
+  },
+  "credit_budget": 72,
+  "retry_limit": 0,
+  "stop_conditions": [
+    "unknown submission or charge",
+    "changed model or quote",
+    "login change",
+    "unsupported mode",
+    "rate limit",
+    "reference mismatch"
+  ],
+  "account_quote": {
+    "status": "unknown",
+    "credits": null
+  },
+  "readiness": {
+    "structure": "valid",
+    "assets": "planned",
+    "planned_asset_ids": [
+      "observatory",
+      "seed"
+    ],
+    "file_hashes_verified": false,
+    "account_preflight": "not-observed",
+    "generation_authorized": false
+  },
+  "evidence": "offline-synthetic",
+  "as_of": "2026-11-13",
+  "registry_sha256": "159ceeb3d88b658489c002a05a0e9f7e238b6cead85159323155dc628460540e",
+  "plan_sha256": "6112e4ef4a5997a652661a57e5465956993067880cd76bcba63f6478a589c755",
+  "execution_enabled": false,
+  "live_account_verified": false,
+  "approval_required": true,
+  "total_estimated_credits": 72,
+  "runtime": 24.0,
+  "generated_seconds_all_outputs": 24,
+  "shots": [
+    {
+      "id": "S01",
+      "model": "omni-flash-1.2",
+      "mode": "references",
+      "duration": 8,
+      "edit_duration": 8,
+      "outputs": 1,
+      "timeline_in": 0.0,
+      "timeline_out": 8.0,
+      "estimated_credits": 24,
+      "prompt": "Extreme close-up of the amber glass seed with its fine gold seam resting on the sandstone floor of the dark teal copper observatory. One point of white light slowly brightens inside the closed seed, then casts a narrow reflected circle across the floor. The camera makes a subtle slow push toward the seam. Cold blue pre-dawn light enters from the east-facing window; the amber reflection is the only warm light. Tactile cinematic realism. End with the glowing seed completely intact. No lettering in the scene.",
+      "audio": "Quiet wind through the observatory, one delicate glass resonance as the light brightens. No dialogue or music.",
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "purpose": "Hook: an impossible object wakes",
+      "depends_on": [],
+      "bindings": {
+        "start_frame": null,
+        "end_frame": null,
+        "source_video": null,
+        "voice_reference": null,
+        "visual_references": [
+          "seed",
+          "observatory"
+        ]
+      },
+      "state_in": {
+        "seed": "closed",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "glowing",
+        "light": "pre-dawn"
+      },
+      "transition": "cut",
+      "source_in": 0,
+      "source_out": null,
+      "reset_reason": null,
+      "output_duration": 8,
+      "output_in": 0,
+      "output_out": 8,
+      "aspect": "16:9",
+      "resolution": "720p"
+    },
+    {
+      "id": "S02",
+      "model": "omni-flash-1.2",
+      "mode": "references",
+      "duration": 8,
+      "edit_duration": 8,
+      "outputs": 1,
+      "timeline_in": 8.0,
+      "timeline_out": 16.0,
+      "estimated_credits": 24,
+      "prompt": "Low medium shot of the intact glowing amber glass seed on the sandstone floor inside the empty dark teal copper observatory. The fine gold seam opens slowly and one thin glass stem unfolds upward, physically hinged at the opening. The camera rises smoothly with the stem while the east-facing window remains screen right. Cold blue pre-dawn illumination, warm white internal glow, restrained specular highlights. End with the two amber halves open and one glass stem upright. No lettering in the scene.",
+      "audio": "Soft glass creak and the room's quiet wind; one gentle rising tone. No spoken words.",
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "purpose": "Escalation: reveal the physical transformation",
+      "depends_on": [
+        "S01"
+      ],
+      "bindings": {
+        "start_frame": null,
+        "end_frame": null,
+        "source_video": null,
+        "voice_reference": null,
+        "visual_references": [
+          "seed",
+          "observatory"
+        ]
+      },
+      "state_in": {
+        "seed": "glowing",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "open",
+        "light": "pre-dawn"
+      },
+      "transition": "match",
+      "source_in": 0,
+      "source_out": null,
+      "reset_reason": null,
+      "output_duration": 8,
+      "output_in": 0,
+      "output_out": 8,
+      "aspect": "16:9",
+      "resolution": "720p"
+    },
+    {
+      "id": "S03",
+      "model": "omni-flash-1.2",
+      "mode": "references",
+      "duration": 8,
+      "edit_duration": 8,
+      "outputs": 1,
+      "timeline_in": 16.0,
+      "timeline_out": 24.0,
+      "estimated_credits": 24,
+      "prompt": "Wide symmetrical view inside the circular dark teal copper observatory. The open amber glass seed and its single upright glass stem sit at the center of the sandstone floor. As sunrise enters the east-facing window at screen right, the stem refracts a delicate constellation of warm dots across the dome. The camera pulls back slowly to reveal the entire room, with no people or added objects. The amber halves stay open and the stem remains singular. Hold the final composition calmly for the last two seconds. No lettering in the scene.",
+      "audio": "Wind softens; a single sustained glass note resolves gently. No dialogue. Leave a quiet tail for the edit.",
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "purpose": "Payoff: a small object changes the whole room",
+      "depends_on": [
+        "S02"
+      ],
+      "bindings": {
+        "start_frame": null,
+        "end_frame": null,
+        "source_video": null,
+        "voice_reference": null,
+        "visual_references": [
+          "seed",
+          "observatory"
+        ]
+      },
+      "state_in": {
+        "seed": "open",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "open",
+        "light": "sunrise"
+      },
+      "transition": "cut",
+      "source_in": 0,
+      "source_out": null,
+      "reset_reason": null,
+      "output_duration": 8,
+      "output_in": 0,
+      "output_out": 8,
+      "aspect": "16:9",
+      "resolution": "720p"
+    }
+  ],
+  "warnings": [
+    "seed: reference is planned and has not been created or attached",
+    "observatory: reference is planned and has not been created or attached",
+    "Cost is a dated documentation estimate, excluding retries, extra variants, and upscales; verify in Flow"
+  ],
+  "errors": [],
+  "historical_replay": true
+}

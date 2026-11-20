@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "evidence_class": "real-three-artifact-package-build-in-disposable-copy",
+  "version": "0.3.3",
+  "release_type": "market-ready tooling gate only; live browser input remains blocked",
+  "retained_archives": false,
+  "published": false,
+  "private_fixtures_excluded": true,
+  "real_private_projects_excluded": true,
+  "artifacts": [
+    {
+      "file": "google-flow-brain-sample-vault-v0.3.3.zip",
+      "sha256": "a8023ad261aa85e3644a485dc627e49dcad7b97d0e30bc1f05e4a10a4a8888bf",
+      "entries": 285,
+      "private_fixture_leaks": [],
+      "runtime_block_included": true
+    },
+    {
+      "file": "google-flow-brain-source-v0.3.3.zip",
+      "sha256": "80a516c7db72e794a44cc06831dfbe070bbfa6dc127270a61d16ee5d18e11229",
+      "entries": 906,
+      "private_fixture_leaks": [],
+      "runtime_block_included": true
+    },
+    {
+      "file": "google-flow-brain-template-v0.3.3.zip",
+      "sha256": "a5d3e7ade61c979329d51ac87139161ecbe2fb9c3ab2b473b04f456d24353dd4",
+      "entries": 283,
+      "private_fixture_leaks": [],
+      "runtime_block_included": true
+    }
+  ],
+  "limitations": "These are test-build hashes, not published release artifacts or final-delivery hashes."
+}

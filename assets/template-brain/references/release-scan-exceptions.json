@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "scope": "Exact retained public upstream bytes only; does not apply to authored scripts or changed copies",
+  "exceptions": [
+    {
+      "path": ".raw/upstream/crisng95__flowkit/extension/background.js",
+      "sha256": "f4b1c99e552b9bece51336b15e16164a02d2c49f826ee1c9bc4c2267785c1b4e",
+      "pattern": "google api key",
+      "reason": "Pinned public browser-extension source includes a Google web-client API key. Retained solely as immutable research evidence, never loaded or used by this pack. This exception is restricted to the exact archived file digest.",
+      "source_url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/extension/background.js"
+    }
+  ]
+}

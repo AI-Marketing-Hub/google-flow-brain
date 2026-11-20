@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "retrieved": "2026-11-13",
+  "capture_kind": "Short factual paraphrases from official pages read with the web tool; not full-page mirrors",
+  "documents": [
+    {
+      "id": "flow-shortcuts-linux",
+      "url": "https://support.google.com/flow/answer/17069754?co=GENIE.UserAgentPlatform%3DLinux&hl=en",
+      "facts": [
+        "The Linux shortcut table assigns actions to Grid, Promptbox, Edit View, and Video Edit View.",
+        "The ingredient menu uses @ in the prompt box. Search uses slash or Ctrl+F in the grid.",
+        "Shift+I, Shift+V, and Shift+U filter images, videos, and uploads. Escape can leave a prompt or editor.",
+        "Ctrl+D downloads selected media in grid or edit view. Shift+Left and Shift+Right step a paused video by frame.",
+        "Copy, paste, grouping, deletion, undo, and redo can mutate project state and must retain their context."
+      ]
+    },
+    {
+      "id": "flow-tools",
+      "url": "https://support.google.com/flow/answer/17104535?hl=en",
+      "facts": [
+        "Tools are reusable mini-apps built from natural-language requirements, with both supplied and shared entries.",
+        "Tools are available on desktop web. Custom building requires a Google AI subscription; nonsubscribers can use prebuilt tools.",
+        "Tool-generated media consumes credits and is saved into the active project. Credit-consuming use displays a warning.",
+        "Agent queries currently have no credit price, but tool creation has a daily quota.",
+        "Tools can be edited, renamed, favorited, pinned, remixed, and shared.",
+        "A shared link exposes the tool code, name, and thumbnail. It points to the version present when that link was created.",
+        "The documentation describes remix as a distinct action; the observed template-click behavior must be recorded separately."
+      ]
+    },
+    {
+      "id": "flow-projects",
+      "url": "https://support.google.com/flow/answer/16935308?hl=en",
+      "facts": [
+        "The project grid supports media-type navigation, searching, filtering, and collections.",
+        "Project settings include grid or batch view, tile size, hover sound, silent output, tile details, and clearing the prompt after submission.",
+        "Creating collections or characters and moving assets changes project state. Dragging one asset onto another can create a collection.",
+        "Reusable characters can bind image and voice references. Their use still needs actual media review."
+      ]
+    },
+    {
+      "id": "flow-edit",
+      "url": "https://support.google.com/flow/answer/16935718?hl=en",
+      "facts": [
+        "Edited versions and their prompts are retained in history. Saving a frame creates a reusable project image.",
+        "Scenebuilder supports arranging, reordering, trimming, previewing, and downloading sequences.",
+        "Omni Flash 1.2 extension is subscriber-only and allows up to three image references.",
+        "Paid edits and extension require the actual current quote; navigating their controls does not itself authorize submission."
+      ]
+    }
+  ]
+}

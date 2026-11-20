@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "evidence_class": "offline-local-and-disposable-install",
+  "checks": [
+    "domain-regressions",
+    "frozen-task-contracts",
+    "nonmutating-synthesis",
+    "deterministic-exports",
+    "self-contained-export",
+    "new-vault-source-inventory",
+    "installer-replacement-backup",
+    "installed-runtime",
+    "installed-installer",
+    "immutable-raw-evidence"
+  ],
+  "retained_export_fixture_checked": true,
+  "provider_calls": 0,
+  "global_installs": 0
+}

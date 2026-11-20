@@ -1,0 +1,61 @@
+{
+  "search": "path:wiki -path:examples -path:assets",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "colorGroups": [
+    {
+      "query": "tag:#type/concept",
+      "color": {
+        "a": 1,
+        "rgb": 2002494
+      }
+    },
+    {
+      "query": "tag:#type/source",
+      "color": {
+        "a": 1,
+        "rgb": 14233637
+      }
+    },
+    {
+      "query": "tag:#type/flow",
+      "color": {
+        "a": 1,
+        "rgb": 1733608
+      }
+    },
+    {
+      "query": "tag:#type/meta",
+      "color": {
+        "a": 1,
+        "rgb": 13886461
+      }
+    },
+    {
+      "query": "tag:#type/decision",
+      "color": {
+        "a": 1,
+        "rgb": 16362240
+      }
+    },
+    {
+      "query": "tag:#type/deliverable",
+      "color": {
+        "a": 1,
+        "rgb": 16437967
+      }
+    },
+    {
+      "query": "tag:#type/experiment",
+      "color": {
+        "a": 1,
+        "rgb": 16707523
+      }
+    }
+  ],
+  "showArrow": true,
+  "nodeSizeMultiplier": 1.15,
+  "linkDistance": 150
+}

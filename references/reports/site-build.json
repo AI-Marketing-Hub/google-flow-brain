@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "evidence_class": "real-Quartz-build-with-synthetic-content",
+  "quartz_version": "4.5.2",
+  "quartz_commit": "4923affa7722dfc751f1074348e6dad214fe0c08",
+  "command": "QUARTZ_CONTENT=<synthetic-fixture> npm run build",
+  "compiled_public_marker_found": true,
+  "private_sentinel_leaks": 0,
+  "private_paths_tested": [
+    "projects",
+    ".inbox",
+    ".history",
+    "references/claim-ledger.json",
+    "references/source-ledger.json",
+    "references/claim-ledger.md",
+    "references/reports",
+    ".raw",
+    "hot.md",
+    "log.md"
+  ],
+  "output_files": 13,
+  "published": false,
+  "scope": "Compiled fixture plus final sanitizer. This does not establish the publishability of all prose or upstream dependency security."
+}

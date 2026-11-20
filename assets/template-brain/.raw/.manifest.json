@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "path": ".raw/sources/2026-11-13-official-batch-1.txt",
+      "sha256": "d5e390bb625db2f45db8101eb63314556d87ee114010c2ca99691cd07e12951a"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-official-batch-2.txt",
+      "sha256": "c61373496754f134e48e5b4025c25c0fa77908c59859dcbd9f8e69dc8c1cddcd"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-official-batch-3.txt",
+      "sha256": "887c88c6e77ff1bf06ccb54586bd24956540de99808288de6828e6899f15e9c2"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-official-batch-4.txt",
+      "sha256": "1281fe00b4029be94ec14e4f0ceb0c4e45d0e04bcdc3a04944bd5a19e2b4ed1c"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "sha256": "d4c554d55d2f8ec0c4bd3a3958819b4398410e36f927bd8b3c74b683774754b3"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/LICENSE",
+      "sha256": "75fd6c42aea6c3005bc591d4112a969444cc23f3cb815d274d88c93f8064caf2"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/PIN.json",
+      "sha256": "133f187f475773960f8dca50b24a1d01d3206eea91d677a99559ae92e9e8c25a"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/README.md",
+      "sha256": "1b9f0e0cc463937227e5bc53d8e3a2e339cdd7b36be1c769530ca129753bbfbb"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-asset-manager.md",
+      "sha256": "e7138e2add4520dd002a27281c4670298dc69e74cc9788074800b32207d48dde"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-continuity-auditor.md",
+      "sha256": "d7bd3adce30506802bd56545192b5034c7c086dc579fcedfdb6d0f06dcfc7112"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-story-architect.md",
+      "sha256": "88d62c7a1f0147d399aa520ada15f3aa43148a520c8d58999e2417d3e2c42435"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/formats/flow-ads.md",
+      "sha256": "3d09c7a7a14957b9d66a5264d8ea9bc99f024f33ca4a8562773c40079a5da2c1"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/FLOW-FEATURES.md",
+      "sha256": "6fa63b6815a3010f18fe3e11d9304b6d9d873daa960f50901021955db4ddfe03"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/VERIFICATION.md",
+      "sha256": "6c21e59aec2c854731a8da289162fad864e314d5afca80e5f7a52916e713865e"
+    },
+    {
+      "path": ".raw/upstream/agbelemi__google-flow-scripting-skill/scripts/validate.py",
+      "sha256": "257333774f2df0941f9e13f62c68c10e0bfabd57c47c8c73ab3bea709f674786"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/ARCHITECTURE.md",
+      "sha256": "d98b7e464ca0dd25e2e5bcfcd7563003fcd022a7d08d10006ce5a86b4fd92553"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/LICENSE",
+      "sha256": "4c5414dd31315b91c02b92c0742343fd09bbbf3704c7b3b45d56d45402588056"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/PIN.json",
+      "sha256": "f52186f3dce0e2be504f64324dc4bb434659900422cd47be5beec75b86956eeb"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/README.md",
+      "sha256": "b3d7f921d48f4ac44e28ad59a09be495cf6871ecf0985909c99c19901a073c93"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/agent/config.py",
+      "sha256": "97aca2de015c4017c412d7318b1e9326e3f5c8b4d3cc0890bffdb481910eee2e"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/agent/models.json",
+      "sha256": "7c633bc753f6f655d88e1e7089218c31afd43d77571ec6a3501df44d8ae9c1bb"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/agent/services/flow_batch.py",
+      "sha256": "911e3d75db4c4623a22a7e742531cefc917218524d1dede03cea3aafbefdadbb"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/docs/CAPTURE.md",
+      "sha256": "5e8611934802929dd5baab7b7ec140fa7b6bef4452933029a5e2b3bb97516ec2"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/extension/background.js",
+      "sha256": "f4b1c99e552b9bece51336b15e16164a02d2c49f826ee1c9bc4c2267785c1b4e"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/extension/manifest.json",
+      "sha256": "9e64b00da888832d124873755e8b3c49eddc69bb561750d0336d721deb2b3b33"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/skills/fk-camera-guide.md",
+      "sha256": "0b1a79550821091a89504847e9b0533f64fd9200432f63df075a6801df9c9365"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/skills/fk-character-bible.md",
+      "sha256": "b9907cf6b442a2e158453caa4e522227237b76fa7834fdfc7a5f210eb33b0e0b"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/skills/fk-pipeline.md",
+      "sha256": "3830bae85d6abb2fb91185a5b68d075a681629d0eccae4a9fa8bd21c15a02440"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/skills/fk-review-video.md",
+      "sha256": "77b91b3efba4ead8115de923e23555c876cfda1e6499c3a4c7d70c932f7ac9e6"
+    },
+    {
+      "path": ".raw/upstream/crisng95__flowkit/skills/fk-scriptwriter.md",
+      "sha256": "bbbd1efbf0f35226d9f342524c714a04e4300b28ff593839d31cbdb5dca3d918"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/KNOWN_ISSUES.md",
+      "sha256": "b6ebf629604aa1b5548681ba92f6aa82678bd45d42515c4d8695564c7d53ef48"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/LICENSE",
+      "sha256": "4572ac5b54492aebada6f0791732645401a6b97996dca1e98c44ce2bcd11d93a"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/PIN.json",
+      "sha256": "04b9cc1f9956abb3d04563b89951a0b1a3b31c720029d6c0bdd19a5a9bda4cc9"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/README.md",
+      "sha256": "2c41f1a79cd62b2edc808ae3548c16c88f3b429794ba6beeaf02fd9aa12f1c5e"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/docs/CONFIGURATION.md",
+      "sha256": "d56725062ba14dfef455a31349757f02cba3e355f22946211ca5fc6e8887aa84"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/docs/MCP.md",
+      "sha256": "0c5e44671221a47dd90ce40edb98fe0d520074922c7ff0937e9c40d18fb271e9"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/docs/PROJECT_STATUS.md",
+      "sha256": "447d8fa7f504d9b3c9917013baee82d2d37b88e5db000bbfc134ca8613ffc46c"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/pyproject.toml",
+      "sha256": "3c9e66d9046ffbea4799cc2defab3fc1dd13e32c851e4fb8ca80c38b65591bf0"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/cli_models.py",
+      "sha256": "5ee4b3ccd33680d4a5a33c4bb049b049f150af7c988dc155cca167afb1be4351"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/resources.py",
+      "sha256": "52abf4495ac22858712e3c5f550417378aefd4ad65e3f58507499987029fff2d"
+    },
+    {
+      "path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/server.py",
+      "sha256": "7bdb6ab1a62754c1c675f6064b3f11b6901bfe56198fd6a217c29b66f65ac082"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/PIN.json",
+      "sha256": "c17c577e8790901732a08c3f2131f51723891bc2d6d75019f1c0630498617c5e"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/README.md",
+      "sha256": "6ae0cc33660ec949c4684b8bfc03a30ede9417c6e07b6392220d498fc501e66f"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/docs/ARCHITECTURE.md",
+      "sha256": "250c6c51fca57119ce7f0e28a554b8cc0c4f2497f8b978b51c5e3b61789d6d34"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/bin/README.md",
+      "sha256": "c1ee513ca0dd8b62e7a9e4c3ac5d526629f5c29338467735607c3eb4f3d908b4"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/api.py",
+      "sha256": "f8ce722b1ab8cdac3f9f241bb7b770c43b96d406d8fcaddc37a5b50f7dae2086"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/engine.py",
+      "sha256": "f592389cdb203b7c3e03b8e626f41ad3b17224bb8436b827c8db33970c740565"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/mcp_server.py",
+      "sha256": "042d9c156fa422945d547ec669406b10e8fb0f3aef22a92c424bddffbc81fb3d"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-agent/pyproject.toml",
+      "sha256": "8f7a8f21ef3edb0b2668082b7a2b86f2c005c0e8b3fb0fab0344f2695fdb2fdc"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-extension/background.js",
+      "sha256": "5572b0446356bed038b295a549c80ea8cb8b0dd1f181c4f0c1fb1db473d47382"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-agent/flow-extension/manifest.json",
+      "sha256": "6b168e0679af2ff41b8a1be4c13ba9f021f28e5473278e3e9209d97a87b245e4"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/PIN.json",
+      "sha256": "2a2aebd2115f9c7c1666969074d4bc8400c07ddd788997aa2bb97ff41b707c66"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/README.md",
+      "sha256": "961c9428d95b4b54be3ef37301ab857196f5eb85cf06ab1f26485006a248fe16"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/Makefile",
+      "sha256": "6bb95e822b73061f138d7d59473e37b7eef606f314a9c608ab2f68fd38420334"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/go.mod",
+      "sha256": "fabd9d051ef6a79a6548f52bb926a5bbee439aba10add7cf133a153e4248e912"
+    },
+    {
+      "path": ".raw/upstream/kodelyx__flow-go/flow-go/main.go",
+      "sha256": "3ef85a0667a9283ef0737eb59008b7f86b2216275a5a4b4d3a9177940c3a648c"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-codex-custom-agents.json",
+      "sha256": "3d57a9b2831403f3d88c8bda39b9172f08ba21e0ca897abab1423b3c99d76abf"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-flow-operator-ui.json",
+      "sha256": "739631dae5ac49d77cd6217b1dae25d87f944aecb4c2c3e9b1764956e261610e"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-operator-official-facts.json",
+      "sha256": "b37ec62e3a8ae82802410b8b70787934d5b26f51f628f957c883dd1a58dd7683"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-operator-session-field-notes.json",
+      "sha256": "223f87e4324e8ab3b505f594352d15a22fd00eee1cebba47d930c9ef8d27dea3"
+    },
+    {
+      "path": ".raw/sources/2026-11-13-flow-length-control.json",
+      "sha256": "55c6a29a4e2c872a8ae3aefa94b28a24be5359404f94781497a4e6c9b4348c67"
+    }
+  ]
+}

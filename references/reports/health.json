@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "evidence": "offline-local",
+  "wiki_notes": 63,
+  "body_edges": 394,
+  "orphans": [],
+  "unreachable": [],
+  "max_hops_from_index": 2,
+  "dead_links": [],
+  "ambiguous_links": [],
+  "self_links": [],
+  "duplicate_body_links": [],
+  "skills": 9,
+  "errors": []
+}

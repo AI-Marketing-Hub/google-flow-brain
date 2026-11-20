@@ -1,0 +1,9 @@
+{
+  "repo": "kodelyx/flow-agent",
+  "sha": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+  "commit_date": "2026-09-25T05:35:04Z",
+  "message": "docs: add v1.0.0 release badge to README",
+  "retrieved": "2026-11-13",
+  "url": "https://github.com/kodelyx/flow-agent/commit/7d7abdd4da1a43954e49603dc2b9214229d891c6",
+  "review_scope": "Selected source and documentation files only; no execution"
+}

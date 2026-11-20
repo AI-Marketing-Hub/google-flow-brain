@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "title": "Pocket beacon: fictional product concept",
+  "surface": "flow-web",
+  "target_runtime": 24,
+  "credit_budget": 72,
+  "profile": {
+    "model": "omni-flash-1.2",
+    "plan": "pro",
+    "aspect": "16:9",
+    "resolution": "720p"
+  },
+  "assets": {
+    "lamp": {
+      "type": "image",
+      "status": "planned",
+      "description": "Fictional brushed-aluminum field lamp with one amber lens and a black woven loop"
+    },
+    "table": {
+      "type": "image",
+      "status": "planned",
+      "description": "Dark wooden worktable beside a rain-streaked window, one fixed east-facing sidelight"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "Reveal the useful change",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "lamp",
+        "table"
+      ],
+      "transition": "cut",
+      "state_in": {
+        "lamp": "off"
+      },
+      "state_out": {
+        "lamp": "on"
+      },
+      "prompt": "Close-up of the fictional brushed-aluminum field lamp with one amber lens and a black woven carrying loop on the dark wooden worktable beside the rain-streaked window. A hand presses its single switch and the amber lens lights, revealing the wood grain. The camera remains still. Cool east-facing window light and one warm amber pool. End with the lamp lit and the hand out of frame. No generated product claims or lettering.",
+      "audio": "Quiet rain and soft contact sounds. No dialogue or music. Preserve a short ambient tail."
+    },
+    {
+      "id": "S02",
+      "purpose": "Demonstrate portability without invented specifications",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "lamp",
+        "table"
+      ],
+      "depends_on": [
+        "S01"
+      ],
+      "transition": "match",
+      "state_in": {
+        "lamp": "on"
+      },
+      "state_out": {
+        "lamp": "on"
+      },
+      "prompt": "Medium view of the lit brushed-aluminum field lamp with one amber lens and black woven loop on the dark wooden table beside a rain-streaked window. One hand lifts the lamp gently by its loop and places it down closer to the camera. Its shape and amber lens stay unchanged. A slow lateral camera move reveals the carrying loop. Keep the lamp lit throughout. No lettering.",
+      "audio": "Quiet rain and soft contact sounds. No dialogue or music. Preserve a short ambient tail."
+    },
+    {
+      "id": "S03",
+      "purpose": "End on a clear product silhouette",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "lamp",
+        "table"
+      ],
+      "depends_on": [
+        "S02"
+      ],
+      "transition": "cut",
+      "state_in": {
+        "lamp": "on"
+      },
+      "state_out": {
+        "lamp": "on"
+      },
+      "prompt": "Low product hero view of the lit brushed-aluminum field lamp and black woven loop on the dark wooden worktable. The camera slowly pulls back while soft rain patterns move on the window behind it. Preserve the single amber lens, metal proportions, and fixed east-facing sidelight. End with a clean stable silhouette and open space on the left for an editor-added title. No generated lettering.",
+      "audio": "Quiet rain and soft contact sounds. No dialogue or music. Preserve a short ambient tail."
+    }
+  ]
+}

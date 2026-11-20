@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "title": "The impossible seed: a 24 second concept film",
+  "surface": "flow-web",
+  "target_runtime": 24,
+  "credit_budget": 72,
+  "profile": {
+    "model": "omni-flash-1.2",
+    "plan": "pro",
+    "aspect": "16:9",
+    "resolution": "720p"
+  },
+  "assets": {
+    "seed": {
+      "status": "planned",
+      "description": "A small amber glass seed with one fine gold seam and a single point of white light inside",
+      "type": "image"
+    },
+    "observatory": {
+      "status": "planned",
+      "description": "Circular abandoned observatory, dark teal copper dome, sandstone floor, one east-facing window, no people",
+      "type": "image"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "Hook: an impossible object wakes",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "transition": "cut",
+      "state_in": {
+        "seed": "closed",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "glowing",
+        "light": "pre-dawn"
+      },
+      "prompt": "Extreme close-up of the amber glass seed with its fine gold seam resting on the sandstone floor of the dark teal copper observatory. One point of white light slowly brightens inside the closed seed, then casts a narrow reflected circle across the floor. The camera makes a subtle slow push toward the seam. Cold blue pre-dawn light enters from the east-facing window; the amber reflection is the only warm light. Tactile cinematic realism. End with the glowing seed completely intact. No lettering in the scene.",
+      "audio": "Quiet wind through the observatory, one delicate glass resonance as the light brightens. No dialogue or music."
+    },
+    {
+      "id": "S02",
+      "purpose": "Escalation: reveal the physical transformation",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "depends_on": [
+        "S01"
+      ],
+      "transition": "match",
+      "state_in": {
+        "seed": "glowing",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "open",
+        "light": "pre-dawn"
+      },
+      "prompt": "Low medium shot of the intact glowing amber glass seed on the sandstone floor inside the empty dark teal copper observatory. The fine gold seam opens slowly and one thin glass stem unfolds upward, physically hinged at the opening. The camera rises smoothly with the stem while the east-facing window remains screen right. Cold blue pre-dawn illumination, warm white internal glow, restrained specular highlights. End with the two amber halves open and one glass stem upright. No lettering in the scene.",
+      "audio": "Soft glass creak and the room's quiet wind; one gentle rising tone. No spoken words."
+    },
+    {
+      "id": "S03",
+      "purpose": "Payoff: a small object changes the whole room",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "seed",
+        "observatory"
+      ],
+      "depends_on": [
+        "S02"
+      ],
+      "transition": "cut",
+      "state_in": {
+        "seed": "open",
+        "light": "pre-dawn"
+      },
+      "state_out": {
+        "seed": "open",
+        "light": "sunrise"
+      },
+      "prompt": "Wide symmetrical view inside the circular dark teal copper observatory. The open amber glass seed and its single upright glass stem sit at the center of the sandstone floor. As sunrise enters the east-facing window at screen right, the stem refracts a delicate constellation of warm dots across the dome. The camera pulls back slowly to reveal the entire room, with no people or added objects. The amber halves stay open and the stem remains singular. Hold the final composition calmly for the last two seconds. No lettering in the scene.",
+      "audio": "Wind softens; a single sustained glass note resolves gently. No dialogue. Leave a quiet tail for the edit."
+    }
+  ]
+}

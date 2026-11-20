@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("wiki")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Active Flow knowledge
+    order:
+      - file.name
+      - type
+      - confidence
+      - updated
+    groupBy:
+      property: type
+      direction: ASC

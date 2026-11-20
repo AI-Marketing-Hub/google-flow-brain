@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "tests": 104,
+  "evidence": "offline-unit-regressions",
+  "details": "reports/domain-tests.json"
+}

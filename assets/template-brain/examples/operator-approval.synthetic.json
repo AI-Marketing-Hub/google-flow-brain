@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "synthetic-operator-example",
+  "synthetic": true,
+  "status": "draft",
+  "authority": "not-approved",
+  "user_message": "",
+  "project_url": "https://flow.google.com/project/00000000-0000-4000-8000-000000000000",
+  "plan_file": "production-plan.json",
+  "plan_file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "preflight_file": "preflight.json",
+  "preflight_file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "plan_semantic_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "max_credits": 24,
+  "retry_limit": 0,
+  "shots": [
+    {
+      "id": "S01",
+      "take": "T01",
+      "prompt_file": "prompts/S01.txt",
+      "prompt_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "quoted_credits": null,
+      "profile": {
+        "media": "Video",
+        "type": "Ingredients",
+        "modelLabel": "Omni 1.2 Flash",
+        "aspect": "16:9",
+        "resolution": "720p",
+        "duration": 8,
+        "outputs": 1
+      },
+      "references": [
+        {
+          "file": "assets/reference.png",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "native_media_id": null
+        }
+      ]
+    }
+  ]
+}

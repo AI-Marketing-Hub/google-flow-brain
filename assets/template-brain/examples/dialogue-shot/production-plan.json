@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "title": "One line, one speaker",
+  "surface": "flow-web",
+  "target_runtime": 8,
+  "credit_budget": 24,
+  "profile": {
+    "model": "omni-flash-1.2",
+    "plan": "pro",
+    "aspect": "16:9",
+    "resolution": "720p"
+  },
+  "assets": {
+    "mara": {
+      "type": "image",
+      "status": "planned",
+      "description": "Fictional adult Mara, short dark curls, green canvas coat, small brass key in right hand"
+    },
+    "doorway": {
+      "type": "image",
+      "status": "planned",
+      "description": "Blue timber doorway, brass lock on screen right, soft afternoon light from screen left"
+    },
+    "voice": {
+      "type": "audio",
+      "status": "planned",
+      "description": "A Flow preset voice to be selected and reviewed in the actual account; no personal voice cloning"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "Deliver the supplied line naturally",
+      "mode": "references",
+      "duration": 8,
+      "outputs": 1,
+      "edit_duration": 8,
+      "references": [
+        "mara",
+        "doorway"
+      ],
+      "transition": "cut",
+      "state_in": {},
+      "state_out": {},
+      "prompt": "Medium close shot of fictional adult Mara with short dark curls and a green canvas coat standing inside the blue timber doorway. She looks just beside the lens and says exactly: \"One small idea can change the whole room.\" A still camera, soft afternoon light from screen left, one natural pause after the sentence. Keep her face, coat, and doorway consistent. No subtitles or added speakers.",
+      "audio": "One speaker delivers the exact supplied sentence in a calm conversational tone. Quiet room tone. No music. Listen to the full result before acceptance.",
+      "voice_reference": "voice"
+    }
+  ],
+  "approved_copy": "One small idea can change the whole room."
+}

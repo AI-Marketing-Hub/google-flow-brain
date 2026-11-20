@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "verified": "2026-11-13",
+  "refresh_due": "2026-11-20",
+  "items": [
+    {
+      "id": "project-grid",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "project-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "grid-filters",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "add-media-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-video",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-video-frames",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-image",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-model-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "image-model-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "project-settings",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "ingredient-picker-ready",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "character-builder-empty",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-editor",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-download-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-editor-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tools-templates",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tools-community",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tool-internal-apps",
+      "status": "unavailable",
+      "scope": "The existing personal tool shell was seen, but sandboxed app-frame inspection failed. No inner-widget completeness claim."
+    },
+    {
+      "id": "agent-conversation",
+      "status": "documented",
+      "scope": "Entry button observed. No new conversation or Agent submission was created."
+    },
+    {
+      "id": "collection-editor",
+      "status": "documented",
+      "scope": "Creation entry points observed. No collection was created to inspect later states."
+    },
+    {
+      "id": "avatar-and-custom-voice",
+      "status": "unavailable",
+      "scope": "Not inspected in this cohort; no account, likeness, or voice setup performed."
+    },
+    {
+      "id": "scene-assembly-edits",
+      "status": "documented",
+      "scope": "Video timeline controls observed; arranging, trimming, and saving a new scene were not exercised."
+    },
+    {
+      "id": "image-editor",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "image-download-menu",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "account-panel",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "existing-tool-shell",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    }
+  ]
+}

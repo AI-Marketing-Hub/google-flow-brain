@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "evidence_class": "live-Flow-profile-and-blocked-helper-check",
+  "observed_at": "2026-11-13T16:22:01.169Z",
+  "profile": {
+    "media": "Video",
+    "type": "Ingredients",
+    "modelLabel": "Omni 1.2 Flash",
+    "aspect": "16:9",
+    "resolution": "720p",
+    "duration": 8,
+    "outputs": 1
+  },
+  "quote": 24,
+  "dry_run_file_verified": true,
+  "live_input_blocked": true,
+  "live_dispatch_blocked": true,
+  "browser_input_actions": 0,
+  "generate_clicks": 0
+}

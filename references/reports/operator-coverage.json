@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "scope": "All semantic interactive controls in the selected retained stable surfaces, with shared project chrome deduplicated; not every possible Flow state",
+  "verified": "2026-11-13",
+  "controls": {
+    "total": 313,
+    "status": {
+      "observed": 313
+    },
+    "impact": {
+      "navigate": 60,
+      "account-write": 36,
+      "read": 67,
+      "draft-input": 107,
+      "unknown": 20,
+      "credit-spend": 7,
+      "destructive": 5,
+      "asset-upload": 3,
+      "publication": 8
+    }
+  },
+  "shortcuts": {
+    "total": 29,
+    "status": {
+      "documented": 26,
+      "tested": 3
+    }
+  },
+  "tools": {
+    "metadata_entries": 73,
+    "collections": {
+      "templates": 34,
+      "community": 39
+    },
+    "invocation_status": {
+      "not-tested": 73
+    }
+  },
+  "surfaces": [
+    {
+      "id": "project-grid",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "project-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "grid-filters",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "add-media-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-video",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-video-frames",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "settings-image",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-model-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "image-model-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "project-settings",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "ingredient-picker-ready",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "character-builder-empty",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-editor",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-download-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "video-editor-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tools-templates",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tools-community",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "tool-internal-apps",
+      "status": "unavailable",
+      "scope": "The existing personal tool shell was seen, but sandboxed app-frame inspection failed. No inner-widget completeness claim."
+    },
+    {
+      "id": "agent-conversation",
+      "status": "documented",
+      "scope": "Entry button observed. No new conversation or Agent submission was created."
+    },
+    {
+      "id": "collection-editor",
+      "status": "documented",
+      "scope": "Creation entry points observed. No collection was created to inspect later states."
+    },
+    {
+      "id": "avatar-and-custom-voice",
+      "status": "unavailable",
+      "scope": "Not inspected in this cohort; no account, likeness, or voice setup performed."
+    },
+    {
+      "id": "scene-assembly-edits",
+      "status": "documented",
+      "scope": "Video timeline controls observed; arranging, trimming, and saving a new scene were not exercised."
+    },
+    {
+      "id": "image-editor",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "image-download-menu",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "account-panel",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "existing-tool-shell",
+      "status": "observed",
+      "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    }
+  ],
+  "runtime": {
+    "version": 1,
+    "live_input_enabled": false,
+    "live_dispatch_enabled": false,
+    "reason": "An unplanned generation occurred during a draft-entry test. The input path is blocked pending root-cause investigation and separately authorized controlled validation.",
+    "evidence_class": "Observed incident; cause unestablished",
+    "verified": "2026-11-13",
+    "private_evidence": "Retained in the operator-upgrade project. Do not infer a general service behavior from one event."
+  },
+  "all_flow_controls_verified": false,
+  "limits": [
+    "One dated desktop UI cohort; no promise of future or account-gated controls",
+    "Tool metadata is observed; tool internals and generation behavior remain untested",
+    "Browser helpers have offline adversarial tests; live input and dispatch are blocked after an unplanned generation"
+  ]
+}

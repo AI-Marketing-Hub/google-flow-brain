@@ -1,0 +1,9 @@
+{
+  "repo": "crisng95/flowkit",
+  "sha": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+  "commit_date": "2026-11-04T15:45:44Z",
+  "message": "Merge pull request #80 from avometre/feat/turkish-language\n\nfeat(i18n): add Turkish language support to dashboard",
+  "retrieved": "2026-11-13",
+  "url": "https://github.com/crisng95/flowkit/commit/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+  "review_scope": "Selected source and documentation files only; no execution"
+}

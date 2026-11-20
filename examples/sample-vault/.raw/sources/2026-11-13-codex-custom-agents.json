@@ -1,0 +1,12 @@
+{
+  "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+  "retrieved": "2026-11-13",
+  "capture_kind": "Source-grounded summary after fetching the official page",
+  "observations": [
+    "Project-scoped custom agents use standalone TOML files under .codex/agents/.",
+    "Each definition requires name, description, and developer_instructions.",
+    "Custom agents inherit the parent's permissions, provider, and MCP servers; those are not granted by the role file.",
+    "Omitting model and reasoning overrides preserves inherited settings."
+  ],
+  "verification_scope": "Documentation and TOML syntax; not a live native-agent spawn"
+}

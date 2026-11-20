@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "evidence_class": "live-Flow-page-bound-blocked-helper-calls",
+  "input_blocked": true,
+  "dispatch_blocked": true,
+  "dry_run_file_verified": true,
+  "snapshots_unchanged": true,
+  "browser_input_actions": 0,
+  "generate_clicks": 0,
+  "credit_spend": 0,
+  "limits": "This verifies the blocked runtime path and a passive UI read, not live typing or generation behavior."
+}

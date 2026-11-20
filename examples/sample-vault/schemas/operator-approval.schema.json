@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bounded operator approval v1",
+  "type": "object",
+  "required": [
+    "version",
+    "id",
+    "status",
+    "authority",
+    "user_message",
+    "project_url",
+    "plan_file",
+    "plan_file_sha256",
+    "preflight_file",
+    "preflight_file_sha256",
+    "plan_semantic_sha256",
+    "max_credits",
+    "retry_limit",
+    "shots"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "consumed"
+      ]
+    },
+    "authority": {
+      "enum": [
+        "not-approved",
+        "explicit-user"
+      ]
+    },
+    "user_message": {
+      "type": "string"
+    },
+    "project_url": {
+      "type": "string",
+      "pattern": "^https://flow\\.google\\.com/project/[a-f0-9-]+$"
+    },
+    "plan_file": {
+      "type": "string"
+    },
+    "plan_file_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "preflight_file": {
+      "type": "string"
+    },
+    "preflight_file_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "plan_semantic_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "max_credits": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "retry_limit": {
+      "const": 0
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "take",
+          "prompt_file",
+          "prompt_sha256",
+          "quoted_credits",
+          "profile",
+          "references"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "take": {
+            "type": "string",
+            "minLength": 1
+          },
+          "prompt_file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "prompt_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "quoted_credits": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "profile": {
+            "type": "object",
+            "required": [
+              "media",
+              "type",
+              "modelLabel",
+              "aspect",
+              "resolution",
+              "duration",
+              "outputs"
+            ],
+            "properties": {
+              "media": {
+                "const": "Video"
+              },
+              "type": {
+                "const": "Ingredients"
+              },
+              "modelLabel": {
+                "const": "Omni 1.2 Flash"
+              },
+              "aspect": {
+                "enum": [
+                  "16:9",
+                  "9:16"
+                ]
+              },
+              "resolution": {
+                "enum": [
+                  "360p",
+                  "720p"
+                ]
+              },
+              "duration": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 15
+              },
+              "outputs": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              }
+            },
+            "additionalProperties": false
+          },
+          "references": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "file",
+                "sha256",
+                "native_media_id"
+              ],
+              "properties": {
+                "file": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "native_media_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "instructions": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "authority": {
+            "const": "explicit-user"
+          },
+          "user_message": {
+            "minLength": 1
+          },
+          "synthetic": {
+            "const": false
+          },
+          "max_credits": {
+            "type": "number",
+            "minimum": 0
+          },
+          "shots": {
+            "items": {
+              "properties": {
+                "quoted_credits": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "references": {
+                  "items": {
+                    "properties": {
+                      "native_media_id": {
+                        "type": "string",
+                        "pattern": "^[a-f0-9-]+$"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

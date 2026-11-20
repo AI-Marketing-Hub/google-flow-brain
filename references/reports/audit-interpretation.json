@@ -1,0 +1,43 @@
+{
+  "base_score": 99,
+  "anatomy_score": 80,
+  "anatomy_grade": "SS",
+  "unpassed_items": [
+    {
+      "id": "C4.3",
+      "finding": ">5 dead wikilinks (first: Flow Views.base)",
+      "interpretation": "The generator checker indexes Markdown stems and treats valid Base and Canvas targets as dead. The canonical resolver and separate portable Obsidian scanner both report zero dead or ambiguous targets."
+    },
+    {
+      "id": "C7.3",
+      "finding": "SKILL.md frontmatter missing allowed-tools",
+      "interpretation": "The cross-host skill has no allowed-tools field. Native wrappers inherit actual host permissions and do not grant additional tools."
+    },
+    {
+      "id": "C7.4",
+      "finding": "safety language missing: read-only",
+      "interpretation": "The rubric requires the literal read-only in SKILL.md or safety-gates.md. The canonical agent preserves assessment-only reviews, while this authorized repair and future requested production preparation permit local writes."
+    },
+    {
+      "id": "C7.5",
+      "finding": "google-flow-secretary.md missing read-order grounding",
+      "interpretation": "The legacy secretary file is a compatibility pointer. The Flow Studio contract owns the read order, source grounding, uncertainty, and permission boundaries."
+    },
+    {
+      "id": "C8.1",
+      "finding": "avg note length 48.7 < 80 across 144 notes",
+      "interpretation": "The rubric requires an average of 80 lines and includes generated copies in its count. Curated notes remain concise; no content was added solely to satisfy length."
+    },
+    {
+      "id": "C8.2",
+      "finding": "avg wikilinks/note 5.6 < 8 across 144 notes",
+      "interpretation": "The rubric requires eight wikilinks per note and includes generated copies. The active graph uses relevant visible links, has zero orphans, and reaches every note in at most two hops."
+    },
+    {
+      "id": "C8.13",
+      "finding": "Claim Verification Flow.md missing failure modes section",
+      "interpretation": "The rubric requires named generic development and fan-out playbooks plus exact section headings. Flow-specific workflows retain triggers, prerequisites, outputs, gates, failure handling, and preservation rules; generic unused workflows were archived."
+    }
+  ],
+  "claim": "These are generator rubric outcomes, not live Flow or creative acceptance results"
+}

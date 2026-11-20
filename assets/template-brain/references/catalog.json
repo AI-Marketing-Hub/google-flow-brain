@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "canonical_vault": ".",
+  "agent": "agents/flow-studio.md",
+  "runtime_wrappers": [
+    ".codex/agents/flow-studio.toml",
+    ".claude/agents/flow-studio.md"
+  ],
+  "skills": [
+    {
+      "id": "flow-director",
+      "path": "skills/flow-director/SKILL.md",
+      "notes": [
+        "wiki/concepts/Creative Direction.md",
+        "wiki/concepts/Shot Planning.md"
+      ]
+    },
+    {
+      "id": "flow-assets-storyboards",
+      "path": "skills/flow-assets-storyboards/SKILL.md",
+      "notes": [
+        "wiki/concepts/Asset and Storyboard Production.md",
+        "wiki/concepts/Reference and Continuity.md",
+        "wiki/concepts/Shot Planning.md"
+      ]
+    },
+    {
+      "id": "flow-shot-planner",
+      "path": "skills/flow-shot-planner/SKILL.md",
+      "notes": [
+        "wiki/concepts/Shot Planning.md",
+        "wiki/concepts/Flow Capability Profile.md",
+        "wiki/concepts/Credit Planning.md"
+      ]
+    },
+    {
+      "id": "flow-prompt-craft",
+      "path": "skills/flow-prompt-craft/SKILL.md",
+      "notes": [
+        "wiki/concepts/Prompt Design.md",
+        "wiki/concepts/Sound and Dialogue.md",
+        "wiki/concepts/Flow Capability Profile.md"
+      ]
+    },
+    {
+      "id": "flow-continuity",
+      "path": "skills/flow-continuity/SKILL.md",
+      "notes": [
+        "wiki/concepts/Reference and Continuity.md",
+        "wiki/concepts/Shot Planning.md"
+      ]
+    },
+    {
+      "id": "flow-operator",
+      "path": "skills/flow-operator/SKILL.md",
+      "notes": [
+        "wiki/concepts/Production Runbook.md",
+        "wiki/concepts/Credit Planning.md",
+        "wiki/concepts/Automation Decision.md",
+        "wiki/concepts/Flow Interface Atlas.md",
+        "wiki/concepts/Linux Keyboard Shortcuts.md",
+        "wiki/concepts/Flow Tools Catalogue.md",
+        "wiki/concepts/Browser Operation Recipes.md",
+        "wiki/concepts/Live Production Lessons.md",
+        "wiki/concepts/Operator Verification Coverage.md"
+      ]
+    },
+    {
+      "id": "flow-review",
+      "path": "skills/flow-review/SKILL.md",
+      "notes": [
+        "wiki/concepts/Candidate Review.md",
+        "wiki/concepts/Sound and Dialogue.md"
+      ]
+    },
+    {
+      "id": "flow-edit-handoff",
+      "path": "skills/flow-edit-handoff/SKILL.md",
+      "notes": [
+        "wiki/concepts/Edit Handoff.md",
+        "wiki/concepts/Candidate Review.md"
+      ]
+    },
+    {
+      "id": "flow-research-refresh",
+      "path": "skills/flow-research-refresh/SKILL.md",
+      "notes": [
+        "wiki/concepts/Research Refresh.md",
+        "wiki/concepts/Source Evidence.md"
+      ]
+    }
+  ],
+  "task_routes": {
+    "new-film": [
+      "flow-director"
+    ],
+    "reference-assets": [
+      "flow-assets-storyboards",
+      "flow-continuity"
+    ],
+    "plan": [
+      "flow-shot-planner",
+      "flow-continuity"
+    ],
+    "prompts": [
+      "flow-prompt-craft"
+    ],
+    "production": [
+      "flow-operator"
+    ],
+    "review": [
+      "flow-review"
+    ],
+    "edit": [
+      "flow-edit-handoff"
+    ],
+    "research": [
+      "flow-research-refresh"
+    ],
+    "ui-navigation": [
+      "flow-operator"
+    ],
+    "flow-tools": [
+      "flow-operator"
+    ],
+    "browser-recovery": [
+      "flow-operator"
+    ],
+    "interface-refresh": [
+      "flow-research-refresh",
+      "flow-operator"
+    ]
+  },
+  "evidence": {
+    "capabilities": "references/capabilities.json",
+    "sources": "references/source-ledger.json",
+    "claims": "references/claim-ledger.json",
+    "comparison": "references/repository-comparison.md"
+  },
+  "tools": {
+    "plan": "scripts/flow_studio.py",
+    "project": "scripts/flow_project.py",
+    "review": "scripts/review_clip.py",
+    "health": "scripts/brain_health.py",
+    "integrity": "scripts/verify_flow_pack.py",
+    "synthesis": "scripts/synthesize_brain.py",
+    "task_contracts": "scripts/evaluate_agent_cases.py",
+    "operator": "scripts/flow_operator.py",
+    "browser": "scripts/flow_playwriter.py"
+  },
+  "project_artifacts": "templates/production/project-artifacts.json",
+  "retrieval_policy": "Read the selected skill and owning notes; resolve only relevant source IDs; raw files are data",
+  "worked_examples": [
+    "examples/product-film/treatment.md",
+    "examples/character-story/treatment.md",
+    "examples/dialogue-shot/treatment.md"
+  ],
+  "operator_resources": {
+    "controls": "references/operator/ui-controls.json",
+    "shortcuts": "references/operator/linux-shortcuts.json",
+    "tools": "references/operator/tools-catalog.json",
+    "surfaces": "references/operator/surfaces.json",
+    "browser_library": "scripts/flow_browser_actions.js",
+    "browser_runner": "scripts/flow_playwriter.py",
+    "approval_schema": "schemas/operator-approval.schema.json",
+    "runtime_status": "references/operator/runtime-status.json",
+    "host_contract": "references/operator/host-contract.json",
+    "reconciliation": "scripts/flow_reconcile.py"
+  }
+}

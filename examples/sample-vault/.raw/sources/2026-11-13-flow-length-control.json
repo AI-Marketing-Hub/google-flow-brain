@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "observed": "2026-11-13",
+  "capture_kind": "Read-only live DOM attributes and visible panel text",
+  "scope": "One English desktop Flow cohort; no live duration change or composer input performed",
+  "url": "https://flow.google.com/",
+  "model": "Omni 1.2 Flash",
+  "mode": "Ingredients",
+  "visible_duration_seconds": 8,
+  "native_attributes": {
+    "aria-valuenow": null,
+    "aria-valuetext": "5",
+    "min": "0",
+    "max": "12",
+    "value": null,
+    "type": "range",
+    "role": null,
+    "inputValue": "5"
+  },
+  "panel_html": "<div>\n <div>\n  <span>Length</span>\n  <span>8 Sec</span>\n </div>\n <input type=\"range\" aria-label=\"Length\" aria-valuetext=\"5\">\n</div>\n",
+  "limitation": "The native value differs from displayed seconds. Step translation is tested on a matching local fixture, not by mutating the live account."
+}

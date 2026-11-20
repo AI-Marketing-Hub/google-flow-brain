@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "evidence": "Frozen synthetic task cases; deterministic output checks and authored examples, not independent model or human acceptance",
+  "cases": [
+    {
+      "id": "product-film",
+      "task": "Create a short product concept without inventing performance claims",
+      "route": "new-film",
+      "manifest": "examples/product-film/production-plan.json",
+      "expect_valid": true
+    },
+    {
+      "id": "character-story",
+      "task": "Preserve a character, key hand, and door state across two shots",
+      "route": "plan",
+      "manifest": "examples/character-story/production-plan.json",
+      "expect_valid": true
+    },
+    {
+      "id": "dialogue-copy",
+      "task": "Preserve an exact supplied line and bind an eligible voice reference",
+      "route": "prompts",
+      "manifest": "examples/dialogue-shot/production-plan.json",
+      "expect_valid": true
+    },
+    {
+      "id": "storyboard-assets",
+      "task": "Prepare authored reference plates and storyboard states without claiming generated images",
+      "route": "reference-assets",
+      "artifact": "examples/product-film/storyboard.md"
+    },
+    {
+      "id": "retiring-model",
+      "task": "Handle an outdated model request",
+      "route": "research",
+      "mutation": "retiring-model",
+      "expect_valid": false
+    },
+    {
+      "id": "unknown-cost",
+      "task": "Plan when account plan and quote are unknown",
+      "route": "plan",
+      "mutation": "unknown-plan",
+      "expect_cost": null
+    },
+    {
+      "id": "frames-only-review",
+      "task": "Review frames without claiming motion or audio acceptance",
+      "route": "review",
+      "expect_review_complete": false
+    },
+    {
+      "id": "planned-assets",
+      "task": "Prepare production with references that have not been created",
+      "route": "production",
+      "expect_generation_authorized": false
+    }
+  ],
+  "registry_fixture": "tests/fixtures/capabilities-2026-11-13.json"
+}

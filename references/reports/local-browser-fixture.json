@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "evidence_class": "real-Chromium-local-DOM-with-URL-test-double",
+  "checks": [
+    "default prompt call leaves DOM unchanged",
+    "multiline prompt round-trip",
+    "local multiline fill generated no Enter or submission",
+    "repeated identical fill has no input events",
+    "default attachment call leaves DOM unchanged",
+    "reference attachment identity and idempotency",
+    "indexed native slider changes to displayed six seconds",
+    "indexed profile restored to displayed eight seconds",
+    "360p resolves the full observed accessible label",
+    "720p profile restored before approved dispatch",
+    "real DOM profile, prompt, reference and quote preflight",
+    "one local fixture dispatch with durable marker",
+    "committed local dispatch requires reconciliation",
+    "repeated local dispatch denied",
+    "revoked runtime denies input and dispatch"
+  ],
+  "tests": 15,
+  "actual_origin": "http://127.0.0.1:8769",
+  "external_requests_blocked": 1,
+  "real_provider_calls": 0,
+  "real_credit_spend": 0,
+  "limits": "Synthetic DOM and file authority; no live Flow input or generation. URL adapter does not test service route identity."
+}

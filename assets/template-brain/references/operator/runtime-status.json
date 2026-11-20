@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "live_input_enabled": false,
+  "live_dispatch_enabled": false,
+  "reason": "An unplanned generation occurred during a draft-entry test. The input path is blocked pending root-cause investigation and separately authorized controlled validation.",
+  "evidence_class": "Observed incident; cause unestablished",
+  "verified": "2026-11-13",
+  "private_evidence": "Retained in the operator-upgrade project. Do not infer a general service behavior from one event."
+}

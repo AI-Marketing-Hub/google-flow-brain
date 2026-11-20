@@ -1,0 +1,40 @@
+{
+  "exit_code": 0,
+  "result": {
+    "passed": true,
+    "evidence": "offline-local",
+    "as_of": "2026-11-13",
+    "historical_replay": false,
+    "source_records": 65,
+    "source_roles": {
+      "background": 30,
+      "claim-evidence": 32,
+      "licensing": 3
+    },
+    "raw_files": 57,
+    "original_raw_files_preserved": 56,
+    "claims": 25,
+    "skills": 9,
+    "native_definition": "schema and syntax verified; live discovery not exercised",
+    "graph": {
+      "passed": true,
+      "evidence": "offline-local",
+      "wiki_notes": 57,
+      "body_edges": 352,
+      "orphans": [],
+      "unreachable": [],
+      "max_hops_from_index": 2,
+      "dead_links": [],
+      "ambiguous_links": [],
+      "self_links": [],
+      "duplicate_body_links": [],
+      "skills": 9,
+      "errors": []
+    },
+    "errors": [],
+    "account_verified": false,
+    "video_generated": false,
+    "human_accepted": false,
+    "network_calls": false
+  }
+}

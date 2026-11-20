@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "title": "Mara finds the light",
+  "surface": "flow-web",
+  "target_runtime": 12,
+  "credit_budget": 36,
+  "profile": {
+    "model": "omni-flash-1.2",
+    "plan": "pro",
+    "aspect": "16:9",
+    "resolution": "720p"
+  },
+  "assets": {
+    "mara": {
+      "type": "image",
+      "status": "planned",
+      "description": "Fictional adult Mara, short dark curls, green canvas coat, small brass key in right hand"
+    },
+    "doorway": {
+      "type": "image",
+      "status": "planned",
+      "description": "Blue timber doorway, brass lock on screen right, soft afternoon light from screen left"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "A small choice opens a possibility",
+      "mode": "references",
+      "duration": 6,
+      "outputs": 1,
+      "edit_duration": 6,
+      "references": [
+        "mara",
+        "doorway"
+      ],
+      "transition": "cut",
+      "state_in": {
+        "key": "right hand",
+        "door": "closed"
+      },
+      "state_out": {
+        "key": "right hand",
+        "door": "open"
+      },
+      "prompt": "Medium close shot of fictional adult Mara with short dark curls and a green canvas coat at the blue timber doorway. She holds a small brass key in her right hand, unlocks the brass lock at screen right, and pushes the door open with her left hand. The camera stays on the same side of the doorway. Soft afternoon light enters from screen left. End with the door open and key still in her right hand.",
+      "audio": "Quiet room tone and the small lock click where visible. No added dialogue or score."
+    },
+    {
+      "id": "S02",
+      "purpose": "Pay off the reveal while preserving identity",
+      "mode": "references",
+      "duration": 6,
+      "outputs": 1,
+      "edit_duration": 6,
+      "references": [
+        "mara",
+        "doorway"
+      ],
+      "depends_on": [
+        "S01"
+      ],
+      "transition": "match",
+      "state_in": {
+        "key": "right hand",
+        "door": "open"
+      },
+      "state_out": {
+        "key": "right hand",
+        "door": "open"
+      },
+      "prompt": "Reverse medium shot from inside the open blue timber doorway. Fictional adult Mara has short dark curls, a green canvas coat, and a small brass key still held in her right hand. She looks toward a warm pool of light on the floor and smiles once. The camera makes a gentle push toward her face. Keep the doorway open, the key visible, and the coat unchanged. One quiet physical action.",
+      "audio": "Quiet room tone and the small lock click where visible. No added dialogue or score."
+    }
+  ]
+}

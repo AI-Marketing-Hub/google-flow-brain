@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "history_unchanged": true,
+  "media_cards": 6,
+  "composer_empty": true,
+  "generate_disabled": true,
+  "composer_inputs": 0,
+  "generate_clicks": 0,
+  "controlled_input_approval": "pending",
+  "limits": "Read-only live inspection; no generation or composer entry tested"
+}

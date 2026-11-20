@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "verified": "2026-11-13",
+  "refresh_due": "2026-11-20",
+  "scope": "All 29 rows of the official Linux shortcut table, with individual live-test status",
+  "items": [
+    {
+      "id": "delete-selected",
+      "name": "delete selected",
+      "keys": [
+        "Delete",
+        "Backspace"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "destructive",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "ingredient-menu",
+      "name": "ingredient menu",
+      "keys": [
+        "@"
+      ],
+      "contexts": [
+        "Promptbox"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "preview",
+      "name": "preview",
+      "keys": [
+        "Space"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "next-asset",
+      "name": "next asset",
+      "keys": [
+        "ArrowRight"
+      ],
+      "contexts": [
+        "Edit View"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "previous-asset",
+      "name": "previous asset",
+      "keys": [
+        "ArrowLeft"
+      ],
+      "contexts": [
+        "Edit View",
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "next-history",
+      "name": "next history",
+      "keys": [
+        "ArrowDown"
+      ],
+      "contexts": [
+        "Edit View",
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "previous-history",
+      "name": "previous history",
+      "keys": [
+        "ArrowUp"
+      ],
+      "contexts": [
+        "Edit View"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "download",
+      "name": "download",
+      "keys": [
+        "Control+d"
+      ],
+      "contexts": [
+        "Edit View",
+        "Grid"
+      ],
+      "impact": "read",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "close-editor",
+      "name": "close editor",
+      "keys": [
+        "Escape"
+      ],
+      "contexts": [
+        "Edit View"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "copy-assets",
+      "name": "copy assets",
+      "keys": [
+        "Control+c"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "paste-assets",
+      "name": "paste assets",
+      "keys": [
+        "Control+v"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "account-write",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "return-grid",
+      "name": "return grid",
+      "keys": [
+        "u",
+        "Escape"
+      ],
+      "contexts": [
+        "Edit View"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "open-editor",
+      "name": "open editor",
+      "keys": [
+        "Enter"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "group-assets",
+      "name": "group assets",
+      "keys": [
+        "Control+g"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "account-write",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "grid-large",
+      "name": "grid large",
+      "keys": [
+        "="
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "grid-small",
+      "name": "grid small",
+      "keys": [
+        "-"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "grid-reset",
+      "name": "grid reset",
+      "keys": [
+        "0"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "view-toggle",
+      "name": "view toggle",
+      "keys": [
+        "Shift+g"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "filter-images",
+      "name": "filter images",
+      "keys": [
+        "Shift+i"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "filter-videos",
+      "name": "filter videos",
+      "keys": [
+        "Shift+v"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "tested",
+      "source_ids": [
+        "flow-shortcuts-linux",
+        "flow-ui-operator"
+      ],
+      "live_evidence": [
+        "shortcut-videos"
+      ],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "The Videos filter chip appeared",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "filter-uploads",
+      "name": "filter uploads",
+      "keys": [
+        "Shift+u"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "draft-input",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "upload",
+      "name": "upload",
+      "keys": [
+        "Control+u"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "asset-upload",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "focus-search",
+      "name": "focus search",
+      "keys": [
+        "Control+f"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "next-frame",
+      "name": "next frame",
+      "keys": [
+        "Shift+ArrowRight"
+      ],
+      "contexts": [
+        "Video Edit View"
+      ],
+      "impact": "navigate",
+      "status": "tested",
+      "source_ids": [
+        "flow-shortcuts-linux",
+        "flow-ui-operator"
+      ],
+      "live_evidence": [
+        "shortcut-next-frame"
+      ],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Paused video advanced from timecode 00:00:00 to 00:00:01",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "previous-frame",
+      "name": "previous frame",
+      "keys": [
+        "Shift+ArrowLeft"
+      ],
+      "contexts": [
+        "Video Edit View"
+      ],
+      "impact": "navigate",
+      "status": "tested",
+      "source_ids": [
+        "flow-shortcuts-linux",
+        "flow-ui-operator"
+      ],
+      "live_evidence": [
+        "shortcut-previous-frame"
+      ],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Paused video returned from 00:00:01 to 00:00:00",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "open-search",
+      "name": "open search",
+      "keys": [
+        "/"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "grid-focus",
+      "name": "grid focus",
+      "keys": [
+        "Escape"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "navigate",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "undo",
+      "name": "undo",
+      "keys": [
+        "Control+z"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "account-write",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    },
+    {
+      "id": "redo",
+      "name": "redo",
+      "keys": [
+        "Control+Shift+z"
+      ],
+      "contexts": [
+        "Grid"
+      ],
+      "impact": "account-write",
+      "status": "documented",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "live_evidence": [],
+      "precondition": "Focus belongs to the stated Flow view; editable fields and browser chrome must not intercept the key",
+      "expected_result": "Verify the documented action in the active view",
+      "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "status": "domain-adapted",
+  "domain": "Google Flow production planning and review",
+  "generic_only": false,
+  "input_schemas": [
+    {
+      "path": "schemas/production-plan.schema.json",
+      "name": "Flow web production plan v1"
+    },
+    {
+      "path": "schemas/review.schema.json",
+      "name": "Operator-supplied review identity and observations"
+    },
+    {
+      "path": "schemas/operator-approval.schema.json",
+      "name": "Non-authorizing draft and exact approved browser run"
+    }
+  ],
+  "importers": [
+    {
+      "path": "scripts/flow_studio.py",
+      "entrypoint": "load_json"
+    }
+  ],
+  "synthesis_modules": [
+    {
+      "path": "scripts/flow_studio.py",
+      "entrypoint": "validate",
+      "limits": "Declared plan only; no live media or account interpretation"
+    },
+    {
+      "path": "scripts/review_clip.py",
+      "entrypoint": "review",
+      "limits": "Operator-supplied ratings and observation declarations"
+    },
+    {
+      "path": "scripts/flow_operator.py",
+      "entrypoint": "coverage",
+      "limits": "Offline metadata lookup and validation; runtime gate is reported separately"
+    },
+    {
+      "path": "scripts/flow_reconcile.py",
+      "entrypoint": "reconcile",
+      "limits": "Private operator-reported result and billing only; no account request or authority grant"
+    }
+  ],
+  "report_renderers": [
+    {
+      "path": "scripts/flow_studio.py",
+      "entrypoint": "render"
+    }
+  ],
+  "fixtures": [
+    {
+      "path": "examples/production-plan.json",
+      "evidence": "synthetic"
+    },
+    {
+      "path": "examples/review-empty.json",
+      "evidence": "no data"
+    }
+  ],
+  "tests": [
+    {
+      "path": "tests/test_flow_studio.py",
+      "scope": "Domain validation and evidence boundaries"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "scope": "Offline CLI and vault pipeline"
+    },
+    {
+      "path": "tests/test_repairs.py",
+      "scope": "Reviewed defect regressions and canonical graph"
+    },
+    {
+      "path": "scripts/evaluate_agent_cases.py",
+      "scope": "Eight deterministic frozen task contracts; no independent model evaluation"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "scope": "Installed runtime commands"
+    },
+    {
+      "path": "tests/test_operator.py",
+      "scope": "Operator provenance, unsafe selector, freshness, cost and approval-draft checks"
+    },
+    {
+      "path": "tests/test_browser_actions.js",
+      "scope": "Mock browser only: hashes, authority, budget, dispatch reservations and blocked live paths"
+    },
+    {
+      "path": "tests/test_reconciliation.py",
+      "scope": "Known-billing evidence, marker identity, pending project attempts, no authority changes, and idempotent offline CLI"
+    }
+  ],
+  "credentials_required": false,
+  "network_calls": false,
+  "execution_support": false,
+  "browser_actions": {
+    "path": "scripts/flow_browser_actions.js",
+    "live_input_enabled": false,
+    "live_dispatch_enabled": false,
+    "status_resource": "references/operator/runtime-status.json",
+    "limits": "No safe live input claim; incident recorded privately"
+  }
+}

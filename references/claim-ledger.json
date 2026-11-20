@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "claims": [
+    {
+      "id": "forward-models",
+      "claim": "Current Flow help recommends Omni Flash 1.2 and Veo 3.1 Lite for future projects",
+      "source_ids": [
+        "flow-models"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Documented, not account observed"
+    },
+    {
+      "id": "veo-retirement",
+      "claim": "Veo Extend retired November 5; Fast, Quality, and Omni 1.1 retire December 5, 2026",
+      "source_ids": [
+        "flow-models",
+        "flow-credits"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Current official schedule"
+    },
+    {
+      "id": "omni-duration",
+      "claim": "Omni 1.2 length limits depend on plan and extension is subscriber-only",
+      "source_ids": [
+        "flow-models"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Recorded in capabilities.json"
+    },
+    {
+      "id": "lite-modes",
+      "claim": "Veo Lite reference generation is 8 seconds; edit and extend are unsupported",
+      "source_ids": [
+        "flow-models"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Product matrix"
+    },
+    {
+      "id": "credit-model",
+      "claim": "Credit estimates depend on generated duration, resolution and output count",
+      "source_ids": [
+        "flow-credits"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Dated estimate, excluding unmodeled operations"
+    },
+    {
+      "id": "image-quota",
+      "claim": "Image operations have daily per-model quotas separate from monthly credits",
+      "source_ids": [
+        "flow-images"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No account quota observed"
+    },
+    {
+      "id": "references",
+      "claim": "Flow supports frames, ingredients and named asset references",
+      "source_ids": [
+        "flow-create"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Actual asset resolution unverified"
+    },
+    {
+      "id": "voice-references",
+      "claim": "Flow voice references are documented for Omni ingredients generation",
+      "source_ids": [
+        "flow-create"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No arbitrary cloning inference"
+    },
+    {
+      "id": "agent-confirmation",
+      "claim": "Flow Agent has a confirmation-before-generation setting",
+      "source_ids": [
+        "flow-agent"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No setting changed"
+    },
+    {
+      "id": "edit-history",
+      "claim": "Flow retains edited clip history and supports saving frames and arranging scenes",
+      "source_ids": [
+        "flow-edit"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No signed-in session inspected"
+    },
+    {
+      "id": "data",
+      "claim": "Google describes data collection and a product-improvement control",
+      "source_ids": [
+        "flow-data"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No account policy conclusion"
+    },
+    {
+      "id": "regional",
+      "claim": "Features can vary by region and subscription",
+      "source_ids": [
+        "flow-regions",
+        "flow-models"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No region inferred from timezone"
+    },
+    {
+      "id": "api-migration",
+      "claim": "Gemini API video guide reports Veo preview shutdown October 22, 2026",
+      "source_ids": [
+        "gemini-video"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "API only, not Flow or enterprise parity"
+    },
+    {
+      "id": "prompt-elements",
+      "claim": "Official model guides describe framing, subject, environment, motion, style and sound",
+      "source_ids": [
+        "veo-prompt",
+        "omni-prompt"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No performance guarantee"
+    },
+    {
+      "id": "storyboard",
+      "claim": "Omni prompt guide describes a storyboard-conditioned video workflow",
+      "source_ids": [
+        "omni-prompt"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No frame-accurate timing guarantee"
+    },
+    {
+      "id": "official-conflict",
+      "claim": "Some retiring Quality duration and older Omni extension descriptions conflict across official pages",
+      "source_ids": [
+        "flow-models",
+        "flow-credits",
+        "omni-prompt"
+      ],
+      "confidence": "CONTESTED",
+      "limitation": "Use current product help and account check"
+    },
+    {
+      "id": "repo-static",
+      "claim": "All four requested repositories were assessed using selected pinned files",
+      "source_ids": [
+        "crisng95-flowkit-readme-md",
+        "ffroliva-gflow-cli-readme-md",
+        "kodelyx-flow-agent-readme-md",
+        "agbelemi-google-flow-scripting-skill-readme-md"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Static scope only; not whole-repo audit"
+    },
+    {
+      "id": "flowkit-drift",
+      "claim": "Flowkit architecture, capture docs, model inventory and batch implementation show different migration stages",
+      "source_ids": [
+        "crisng95-flowkit-architecture-md",
+        "crisng95-flowkit-extension-background-js",
+        "crisng95-flowkit-docs-capture-md",
+        "crisng95-flowkit-agent-services-flow-batch-py",
+        "crisng95-flowkit-agent-models-json"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Exact files cited in comparison"
+    },
+    {
+      "id": "gflow-candidate",
+      "claim": "Prefer gflow-cli as the first automation trial after web baseline",
+      "source_ids": [
+        "ffroliva-gflow-cli-docs-project-status-md",
+        "ffroliva-gflow-cli-known-issues-md",
+        "ffroliva-gflow-cli-src-gflow-cli-cli-models-py",
+        "ffroliva-gflow-cli-src-gflow-cli-mcp-server-py"
+      ],
+      "confidence": "PRACTITIONER",
+      "limitation": "Conditional recommendation; no local install or account test"
+    },
+    {
+      "id": "flow-go-source",
+      "claim": "Flow-agent delegates to bundled binaries and links a separately available public Go source repository",
+      "source_ids": [
+        "kodelyx-flow-agent-flow-agent-flow-agent-engine-py",
+        "kodelyx-flow-agent-flow-agent-bin-readme-md",
+        "flow-go-readme-md"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "No binary-to-source reproducibility established"
+    },
+    {
+      "id": "script-drift",
+      "claim": "The July scripting-skill matrix predates current retirements and new Omni 1.2 limits",
+      "source_ids": [
+        "agbelemi-google-flow-scripting-skill-reference-flow-features-md",
+        "agbelemi-google-flow-scripting-skill-scripts-validate-py",
+        "flow-models"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Source and validator inspected, not executed"
+    },
+    {
+      "id": "optional-conventions",
+      "claim": "Fixed word counts, panel layouts and beat grids are optional craft conventions",
+      "source_ids": [
+        "crisng95-flowkit-skills-fk-camera-guide-md",
+        "agbelemi-google-flow-scripting-skill-readme-md",
+        "agbelemi-google-flow-scripting-skill-core-flow-continuity-auditor-md"
+      ],
+      "confidence": "PRACTITIONER",
+      "limitation": "No official mandate found in reviewed guides"
+    },
+    {
+      "id": "scorecard",
+      "claim": "Weighted candidate review and threshold are local editorial preferences",
+      "source_ids": [
+        "local-review-method"
+      ],
+      "confidence": "PRACTITIONER",
+      "limitation": "No measured quality or uplift"
+    },
+    {
+      "id": "offline-boundary",
+      "claim": "Local tools prepare plans and summarize review records without submitting generation",
+      "source_ids": [
+        "local-adapter"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Verified by local tests and source inspection"
+    },
+    {
+      "id": "native-agent-registration",
+      "claim": "Project-scoped Codex custom agents can be defined in .codex/agents/ using name, description, and developer_instructions; permissions are inherited",
+      "source_ids": [
+        "codex-custom-agents"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Official schema and local TOML parse only; host discovery and live spawning not exercised"
+    },
+    {
+      "id": "operator-shortcuts",
+      "claim": "Google documents Linux shortcuts with distinct grid, prompt, and editor contexts",
+      "source_ids": [
+        "flow-shortcuts-linux"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Only the explicitly marked subset has a live action test"
+    },
+    {
+      "id": "operator-tools",
+      "claim": "Flow Tools can generate credit-consuming media into the active project; sharing exposes tool code, name, and thumbnail",
+      "source_ids": [
+        "flow-tools"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Individual tool cost, internals, and output quality remain untested"
+    },
+    {
+      "id": "operator-gallery",
+      "claim": "The retained gallery snapshots contain 34 template cards and 39 community cards",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Visible dated catalogue metadata in one cohort, not a global catalogue or a quality endorsement"
+    },
+    {
+      "id": "operator-template-side-effect",
+      "claim": "Selecting Storyboard Studio from Templates created a personal remix during one observed assessment",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "confidence": "PRACTITIONER",
+      "limitation": "Observed once; other template click behavior is not established"
+    },
+    {
+      "id": "operator-case-limits",
+      "claim": "A no-mouth instruction did not prevent an added mouth in one of three generated Homies takes",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "confidence": "PRACTITIONER",
+      "limitation": "Single case and sampled frames; no causal comparison or generalized failure rate"
+    },
+    {
+      "id": "operator-duration-index",
+      "claim": "The observed Length control displayed 8 Sec while its native inputValue was 5 over a 0..12 range",
+      "source_ids": [
+        "flow-duration-live"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "One dated cohort; no live duration mutation performed. The native value must not be interpreted directly as seconds."
+    }
+  ],
+  "supporting_documents": {
+    "repository-comparison": "references/repository-comparison.md",
+    "local-review-method": "scripts/review_clip.py",
+    "local-adapter": "scripts/flow_studio.py"
+  }
+}

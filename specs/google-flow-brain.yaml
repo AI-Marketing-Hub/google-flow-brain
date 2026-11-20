@@ -1,0 +1,55 @@
+spec_version: 2
+slug: "google-flow-brain"
+title: "Google Flow Studio Brain"
+domain: "Google Flow filmmaking, current model capabilities, creative direction, continuity, production planning, automation assessment, and video quality review"
+buyer: "Daniel Agrici and AI Marketing Hub collaborators creating compelling videos with Google Flow"
+owner: "Daniel Agrici"
+repo_url: ""
+license_name: "Private working pack; upstream notices retained"
+research_refresh_cadence: "Weekly for capabilities and repository compatibility; recheck model, cost, and account access before every production run"
+workflows:
+  - "Research current official Flow capabilities and pin upstream evidence"
+  - "Turn a brief into an executable shot plan and continuity bible"
+  - "Write self-contained model-aware prompts and storyboard instructions"
+  - "Validate duration, references, budget, and shot dependencies offline"
+  - "Review candidate clips and assemble a documented edit handoff"
+raw_sources:
+  - "Dated official Google Flow help and DeepMind guides"
+  - "Pinned files from the four user-selected public repositories"
+  - "Synthetic production manifests and negative fixtures"
+enrichment_sources:
+  - "Official Google Flow Help"
+  - "Official DeepMind prompting guides"
+  - "Official Gemini API documentation for clearly separated API comparison"
+deliverables:
+  - "Source-cited Flow knowledge vault"
+  - "Current capability and retirement registry"
+  - "Four-repository evidence comparison"
+  - "Portable filmmaking skills"
+  - "Offline production planner and review scorecard"
+refusal_rules:
+  - "No generation, upload, installation, account changes, or credit spending without explicit authorization"
+  - "No credentials, cookies, session tokens, or personal browser profiles in artifacts"
+  - "No claims of live Flow verification or best video quality from offline checks"
+  - "No unsupported private endpoint treated as an official Google API"
+safety_risks:
+  - "Model retirements, frontend migration, and stale automation assumptions"
+  - "Duplicate generation after uncertain submission"
+  - "Identity drift and misleading product or documentary imagery"
+  - "Confusing account access with documented capability"
+playbook_steps:
+  - "Brief and creative direction"
+  - "Capability and reference preflight"
+  - "Shot design and continuity"
+  - "Prompt package and budget review"
+  - "Candidate review and edit handoff"
+audit_focus:
+  - "Provenance and freshness"
+  - "Model-specific duration and mode validation"
+  - "Unknown costs remain unknown"
+  - "No paid retry without reconciliation"
+next_action_signals:
+  - "Current source coverage"
+  - "Offline pipeline acceptance"
+  - "Account capability verification"
+  - "Human visual and listening review"

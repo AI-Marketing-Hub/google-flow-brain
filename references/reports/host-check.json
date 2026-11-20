@@ -1,0 +1,7 @@
+{
+  "playwriter_version": "0.11.0",
+  "scoped_readdirSync": true,
+  "nested_element_handles_verified": true,
+  "trial_and_bounded_click_verified": true,
+  "real_provider_calls": 0
+}

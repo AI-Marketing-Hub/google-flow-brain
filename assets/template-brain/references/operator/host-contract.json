@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "verified": "2026-11-20",
+  "playwriter_package_version": "0.12.0",
+  "browser_host": "Flatpak Brave (extension jfeammnjpkecdekppnclgkkffahnhfhe)",
+  "scope": "Observed local Playwriter extension sandbox; not a promise about other versions or hosts",
+  "node_fs_required": [
+    "existsSync",
+    "realpathSync",
+    "statSync",
+    "readFileSync",
+    "writeFileSync",
+    "appendFileSync",
+    "mkdirSync",
+    "unlinkSync",
+    "readdirSync"
+  ],
+  "exclusive_lock": "Project-wide writeFileSync(path,data,{flag:wx}) reservation shared with the offline reconciliation CLI",
+  "module_imports": [
+    "node:fs",
+    "node:path",
+    "node:crypto"
+  ],
+  "local_browser_fixture": {
+    "entry": "tests/prepare_browser_fixture.js",
+    "runner": "tests/run_browser_fixture.js",
+    "html": "tests/fixtures/operator-browser.html",
+    "real_origin": "http://127.0.0.1:8769",
+    "patchright": false,
+    "network": "all non-localhost requests aborted",
+    "service_url": "test double only, never a real Flow tab"
+  },
+  "limits": [
+    "Live Flow prompt entry and dispatch remain blocked",
+    "No native Codex or Claude agent invocation exercised"
+  ],
+  "browser_methods_required": [
+    "Locator.elementHandle",
+    "Page.evaluate with nested ElementHandles",
+    "ElementHandle.click with trial and bounded timeout",
+    "Locator.evaluate for displayed Length seconds"
+  ],
+  "duration_control": {
+    "source_id": "flow-duration-live",
+    "visible_seconds": 8,
+    "native_index": 5,
+    "native_min": 0,
+    "native_max": 12,
+    "reader": "Prefer nearby visible Length seconds; reject an unlabeled indexed range",
+    "live_mutation_tested": false
+  }
+}

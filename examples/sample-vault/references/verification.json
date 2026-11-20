@@ -1,0 +1,8 @@
+{
+  "scope": "distribution snapshot",
+  "current_tree_verified": false,
+  "instructions": "Run scripts/brain_health.py and scripts/verify_flow_pack.py in this snapshot. Full build and portable-lint reports belong to the canonical package.",
+  "account_verified": false,
+  "video_generated": false,
+  "human_accepted": false
+}

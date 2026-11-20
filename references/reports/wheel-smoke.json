@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "evidence": "offline-real-wheel",
+  "commands": [
+    "health",
+    "verify",
+    "preflight caller-relative plan",
+    "operator validate",
+    "operator coverage"
+  ],
+  "private_data_excluded": true
+}

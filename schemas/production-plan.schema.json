@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline Flow web production plan",
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "surface",
+    "profile",
+    "shots"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "surface": {
+      "const": "flow-web"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "target_runtime": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "credit_budget": {
+      "type": "number",
+      "minimum": 0
+    },
+    "profile": {
+      "type": "object",
+      "required": [
+        "model",
+        "aspect",
+        "resolution"
+      ],
+      "properties": {
+        "model": {
+          "enum": [
+            "omni-flash-1.2",
+            "veo-3.1-lite"
+          ]
+        },
+        "plan": {
+          "enum": [
+            "free",
+            "plus",
+            "pro",
+            "ultra",
+            "unknown"
+          ],
+          "default": "unknown"
+        },
+        "aspect": {
+          "enum": [
+            "16:9",
+            "9:16"
+          ]
+        },
+        "resolution": {
+          "enum": [
+            "360p",
+            "720p"
+          ]
+        }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "description",
+          "status",
+          "type"
+        ],
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "planned",
+              "ready"
+            ]
+          },
+          "file": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "type": {
+            "enum": [
+              "image",
+              "video",
+              "audio"
+            ]
+          },
+          "duration": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "video"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "duration"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "ready"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "file",
+                "sha256"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "purpose",
+          "duration",
+          "prompt",
+          "audio"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "outputs": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "edit_duration": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "overlap": {
+            "type": "number",
+            "minimum": 0
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mode": {
+            "enum": [
+              "text",
+              "first-frame",
+              "first-last",
+              "references",
+              "edit",
+              "extend"
+            ]
+          },
+          "references": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "depends_on": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "transition": {
+            "enum": [
+              "cut",
+              "match",
+              "continuous",
+              "reset"
+            ]
+          },
+          "state_in": {
+            "type": "object"
+          },
+          "state_out": {
+            "type": "object"
+          },
+          "reset_reason": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "string",
+            "minLength": 1
+          },
+          "end_frame": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_video": {
+            "type": "string",
+            "minLength": 1
+          },
+          "voice_reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_in": {
+            "type": "number",
+            "minimum": 0
+          },
+          "output_in": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "retry_limit": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "stop_conditions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "description": "Structural reference. scripts/flow_studio.py enforces cross-field mode, duration, budget, continuity, and dependency semantics. No account execution support."
+}

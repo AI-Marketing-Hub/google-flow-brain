@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "scope": "Narrow 0.3.3 duration reader/guard delta; baseline broader review is independent-review.json",
+  "source_module": "scripts/flow_browser_actions.js",
+  "sha256": "266fd3d41b10e9c70881578e267010a538940eaf23ac401d47beb61e1935ce8d",
+  "mock_tests": 46,
+  "evidence_class": "independent-local-duration-review",
+  "live_mutations_performed": false,
+  "unreadable_indexed_controls_rejected": true,
+  "remaining_limit": "No successful live duration adjustment or generation established"
+}

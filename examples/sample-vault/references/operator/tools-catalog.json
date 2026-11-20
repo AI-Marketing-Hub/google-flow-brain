@@ -1,0 +1,1979 @@
+{
+  "version": 1,
+  "verified": "2026-11-13",
+  "refresh_due": "2026-11-20",
+  "scope": "Visible cards in the retained dated Templates and Community galleries; metadata only",
+  "items": [
+    {
+      "id": "templates-simple-sketch",
+      "name": "Simple Sketch",
+      "native_label": "Simple Sketch",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Google",
+      "description": "Turn any drawing into a stylized image",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-scene-explorer",
+      "name": "Scene Explorer",
+      "native_label": "Scene Explorer",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Google",
+      "description": "Explore visuals for scenes based on an initial location",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-mockup",
+      "name": "Mockup",
+      "native_label": "Mockup",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Google",
+      "description": "Comp your image into different environments",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-image-editor",
+      "name": "Image Editor",
+      "native_label": "Image Editor",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Google",
+      "description": "Transform objects, add text and adjust image sizing",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-shot-explorer",
+      "name": "Shot Explorer",
+      "native_label": "Shot Explorer",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Google",
+      "description": "See your scene from new angles",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-mask-magic",
+      "name": "Mask Magic",
+      "native_label": "Mask Magic",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Arden Schager, Google",
+      "description": "Perform selective image edits using segmentation",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-converge",
+      "name": "Converge",
+      "native_label": "Converge",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Chris Maestas",
+      "description": "Render your sketches",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-grid-architect",
+      "name": "Grid Architect",
+      "native_label": "Grid Architect",
+      "collection": "templates",
+      "category": "Image",
+      "author": "Henry Daubrez",
+      "description": "Create image grids and extract individual images from them",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-shader-effects",
+      "name": "Shader Effects",
+      "native_label": "Shader Effects",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Google",
+      "description": "Apply customizable filters to your media",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-type-overlays",
+      "name": "Type Overlays",
+      "native_label": "Type Overlays",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Google",
+      "description": "Add animated text to your videos",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-pixelbento",
+      "name": "pixelBento",
+      "native_label": "pixelBento",
+      "collection": "templates",
+      "category": "Video",
+      "author": "L\u00e1szl\u00f3 Gaal",
+      "description": "Apply post-processing effects like lo-fi and glitch",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-poster-designer",
+      "name": "Poster Designer",
+      "native_label": "Poster Designer",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Heysu Oh and Kaloyan Kolev, Google",
+      "description": "Create animated posters from your media",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-video-sketch",
+      "name": "Video Sketch",
+      "native_label": "Video Sketch",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Google",
+      "description": "Animate drawings on top of your videos",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-transition-machine",
+      "name": "Transition Machine",
+      "native_label": "Transition Machine",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Scotch Johnson, Google",
+      "description": "Generate seamless transitions between your videos",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-weirdcore",
+      "name": "Weirdcore",
+      "native_label": "Weirdcore",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Kaloyan Kolev, Google",
+      "description": "Fry, chop, melt and distort your videos",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-video-resizer",
+      "name": "Video Resizer",
+      "native_label": "Video Resizer",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Google",
+      "description": "Resize your videos into any aspect ratio",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-stringout-creator",
+      "name": "Stringout Creator",
+      "native_label": "Stringout Creator",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Google",
+      "description": "Stitch multiple video clips together",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-video-granulator",
+      "name": "Video Granulator",
+      "native_label": "Video Granulator",
+      "collection": "templates",
+      "category": "Video",
+      "author": "Arden Schager, Google",
+      "description": "Play your videos like an instrument",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-character-x-ray",
+      "name": "Character X-Ray",
+      "native_label": "Character X-Ray",
+      "collection": "templates",
+      "category": "Prompting",
+      "author": "MetaPuppet",
+      "description": "Develop your characters and their backstory",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-style-writer",
+      "name": "Style Writer",
+      "native_label": "Style Writer",
+      "collection": "templates",
+      "category": "Prompting",
+      "author": "Google",
+      "description": "Turn your mood board into a style prompt",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-storyboard-studio",
+      "name": "Storyboard Studio",
+      "native_label": "Storyboard Studio",
+      "collection": "templates",
+      "category": "Prompting",
+      "author": "Google",
+      "description": "Write a script, create the cast, and visualize a storyboard",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "unavailable",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": true
+    },
+    {
+      "id": "templates-prompt-tree",
+      "name": "Prompt Tree",
+      "native_label": "Prompt Tree",
+      "collection": "templates",
+      "category": "Prompting",
+      "author": "Scotch Johnson, Google",
+      "description": "Organize prompts using a branching structure for precise edits",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-story-sketch",
+      "name": "Story Sketch",
+      "native_label": "Story Sketch",
+      "collection": "templates",
+      "category": "Prompting",
+      "author": "Google",
+      "description": "Create storyboards that follow any visual style",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-frame-deconstructor",
+      "name": "Frame Deconstructor",
+      "native_label": "Frame Deconstructor",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Shashwath Santosh and Alan Yam, Google",
+      "description": "Deconstruct videos and gifs to create 3D sculptures",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-blob-tracking",
+      "name": "Blob Tracking",
+      "native_label": "Blob Tracking",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Arden Schager, Google",
+      "description": "Generate futuristic tracking effects",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-depthwarp-4d",
+      "name": "DepthWarp 4D",
+      "native_label": "DepthWarp 4D",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Sam Lawton, Google",
+      "description": "See your video in a new dimension",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-webcam-set",
+      "name": "Webcam Set",
+      "native_label": "Webcam Set",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Google",
+      "description": "Drop yourself into footage",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-datamosh",
+      "name": "Datamosh",
+      "native_label": "Datamosh",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Kaloyan Kolev, Google",
+      "description": "Add datamoshing effects to your videos",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-3d-model-visualizer",
+      "name": "3D Model Visualizer",
+      "native_label": "3D Model Visualizer",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Filip Havlena, Google",
+      "description": "Use a 3D model to guide your image generation",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-scout360",
+      "name": "Scout360",
+      "native_label": "Scout360",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "PJ Ace",
+      "description": "Capture a 360 degree environment from an image",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-ribbit",
+      "name": "Ribbit",
+      "native_label": "Ribbit",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Kat Zhang",
+      "description": "Perform videos live as the beat drives playback",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-whisk",
+      "name": "Whisk",
+      "native_label": "Whisk",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Google",
+      "description": "Use images as prompts to visualize your ideas",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-pose-text",
+      "name": "Pose Text",
+      "native_label": "Pose Text",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Alan Yam, Google",
+      "description": "Add text labels that track a character in your video",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "templates-3d-face-swap",
+      "name": "3D Face Swap",
+      "native_label": "3D Face Swap",
+      "collection": "templates",
+      "category": "Experimental",
+      "author": "Google",
+      "description": "Swap your face with virtual characters Google Flow can make mistakes, so double check it",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-character-poster",
+      "name": "Character Poster",
+      "native_label": "Character Poster",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "James Gerde",
+      "description": "Transform simple story ideas into cohesive, gallery-worthy social visuals.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-character-arc",
+      "name": "Character Arc",
+      "native_label": "Character Arc",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Anurag Tiwari",
+      "description": "Identity-consistent character aging.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-pixel-machine",
+      "name": "Pixel Machine",
+      "native_label": "Pixel Machine",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Anurag Tiwari",
+      "description": "Retro image styling playground.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-lucid-glass",
+      "name": "Lucid Glass",
+      "native_label": "Lucid Glass",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Ezra Paulekas",
+      "description": "Digital optical instrument that recreates complex glass refractions, optical blooms, and light refractions.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-pocket-studio",
+      "name": "Pocket Studio",
+      "native_label": "Pocket Studio",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Ryan McCoy",
+      "description": "Transform talking heads into professional multicam edits with AI lighting and background replacement.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-mondo-sonico",
+      "name": "Mondo S\u00f3nico",
+      "native_label": "Mondo S\u00f3nico",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Ricardo Villavicencio, Sebasti\u00e1n Carvallo",
+      "description": "Professional sound design studio now featuring cross-layer fade synchronization for Ambiance, Foley, and SFX.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-swissflow-studio",
+      "name": "SwissFlow Studio",
+      "native_label": "SwissFlow Studio",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Hashem Al-Ghaili",
+      "description": "Turn your scripts into clean, professional Swiss-style typography animations without any complex keyframing.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-surface",
+      "name": "Surface",
+      "native_label": "Surface",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Vojtek Morsztyn",
+      "description": "High-fidelity architectural material lab and cinematic staging tool.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-captioncast",
+      "name": "CaptionCast",
+      "native_label": "CaptionCast",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Jay Pirabakaran",
+      "description": "Turn videos into viral-ready content with AI captions, smart styling, and multi-language support.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-collagemotion-pro",
+      "name": "CollageMotion Pro",
+      "native_label": "CollageMotion Pro",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Hashem Al-Ghaili",
+      "description": "Create stylized collage-art videos with AI-powered script generation and narrative controls.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-thumbnailforge",
+      "name": "ThumbnailForge",
+      "native_label": "ThumbnailForge",
+      "collection": "community",
+      "category": "Spotlight creatives",
+      "author": "Jay Pirabakaran",
+      "description": "Create photorealistic, scroll-stopping thumbnails for every platform in seconds.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-b-2-illustrator",
+      "name": "B-2 Illustrator",
+      "native_label": "B-2 Illustrator",
+      "collection": "community",
+      "category": "Image",
+      "author": "B2\ud83d\ude3c",
+      "description": "Generate editorial graphic novel illustrations with stick-figure protagonists.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-background-remover",
+      "name": "Background Remover",
+      "native_label": "Background Remover",
+      "collection": "community",
+      "category": "Image",
+      "author": "Keera",
+      "description": "Remove image backgrounds instantly with a transparent output.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-bouquet-note-studio",
+      "name": "Bouquet & Note Studio",
+      "native_label": "Bouquet & Note Studio",
+      "collection": "community",
+      "category": "Image",
+      "author": "Maxai",
+      "description": "Create custom flower bouquets and heartfelt notes for any occasion.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-brand-carousel-builder",
+      "name": "Brand Carousel Builder",
+      "native_label": "Brand Carousel Builder",
+      "collection": "community",
+      "category": "Image",
+      "author": "Exterly.io",
+      "description": "Create high-fidelity branded slide carousels for social media.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-car-showdown",
+      "name": "Car Showdown",
+      "native_label": "Car Showdown",
+      "collection": "community",
+      "category": "Image",
+      "author": "KareemAfterWork",
+      "description": "Create cinematic car duos with stylized lighting and custom POVs.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-character-persona-generator",
+      "name": "Character Persona Generator",
+      "native_label": "Character Persona Generator",
+      "collection": "community",
+      "category": "Image",
+      "author": "MrRobotX",
+      "description": "Generate 22+ consistent character portraits from a reference image across multiple angles.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-comicgen-studio",
+      "name": "ComicGen Studio",
+      "native_label": "ComicGen Studio",
+      "collection": "community",
+      "category": "Image",
+      "author": "Brinsley",
+      "description": "Professional full-bleed comic generator with interactive speech bubble and SFX overlay system.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-doodle-logo-architect",
+      "name": "Doodle Logo Architect",
+      "native_label": "Doodle Logo Architect",
+      "collection": "community",
+      "category": "Image",
+      "author": "Janith Anjana",
+      "description": "Sketch your logo ideas and transform them into professional brands with AI",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-editorial-jewelry-studio",
+      "name": "Editorial Jewelry Studio",
+      "native_label": "Editorial Jewelry Studio",
+      "collection": "community",
+      "category": "Image",
+      "author": "aditya shukla",
+      "description": "Professional jewelry campaign simulator with automated AI Quality Control and smart retries.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-elite-designer-collective",
+      "name": "Elite Designer Collective",
+      "native_label": "Elite Designer Collective",
+      "collection": "community",
+      "category": "Image",
+      "author": "nuraiza siddiq",
+      "description": "An AI roundtable of five world-class designers refining your creative prompts.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-emote-crafter-pro",
+      "name": "Emote Crafter Pro",
+      "native_label": "Emote Crafter Pro",
+      "collection": "community",
+      "category": "Image",
+      "author": "Rotti",
+      "description": "Professional character sprite engine with Plutchik wheel and special emote grid.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-face-morph",
+      "name": "Face Morph",
+      "native_label": "Face Morph",
+      "collection": "community",
+      "category": "Image",
+      "author": "Nuwan Shilpa Hennayake",
+      "description": "Change Facial Expressions using AI",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-fashion-grid-analyzer",
+      "name": "Fashion Grid Analyzer",
+      "native_label": "Fashion Grid Analyzer",
+      "collection": "community",
+      "category": "Image",
+      "author": "Zuhal Mughni",
+      "description": "Analyze costumes from photos and generate a structured 16:9 grid layout of every part.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-gridcraft",
+      "name": "GridCraft",
+      "native_label": "GridCraft",
+      "collection": "community",
+      "category": "Image",
+      "author": "Queen Usouwa",
+      "description": "GridCraft is a lightweight visual utility that lets users upload multiple images and instantly arrange them into clean, customizable grid layouts. Designed for speed and simplicity, it includes drag-and-drop uploads, automatic grid generation, adjustable spacing, borders, backgrounds, image positioning, and high-resolution exports. Ideal for creating social media collages, mood boards, product showcases, contact sheets, portfolios, and marketing assets, the tool provides a fast, browser-based workflow with real-time previews and professional-quality results-no design software required.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-luzrelighting",
+      "name": "LuzRelighting",
+      "native_label": "LuzRelighting",
+      "collection": "community",
+      "category": "Image",
+      "author": "Dany",
+      "description": "Relight your scenes by clicking where you want the light source to be.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-manga-architect-pro",
+      "name": "Manga Architect Pro",
+      "native_label": "Manga Architect Pro",
+      "collection": "community",
+      "category": "Image",
+      "author": "Stormy",
+      "description": "Generate KDP-ready manga projects with print-specification covers and margins. Create and save characters for use later.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-retro-term-80",
+      "name": "RETRO-TERM 80",
+      "native_label": "RETRO-TERM 80",
+      "collection": "community",
+      "category": "Image",
+      "author": "Matthew Wyatt",
+      "description": "Brutalist terminal with magnetic distortion and phosphor matrix effects.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-text-effect",
+      "name": "Text Effect",
+      "native_label": "Text Effect",
+      "collection": "community",
+      "category": "Image",
+      "author": "inxstudio",
+      "description": "Generate stylized text renders inspired by your sample media",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-vector-sticker-studio",
+      "name": "Vector Sticker Studio",
+      "native_label": "Vector Sticker Studio",
+      "collection": "community",
+      "category": "Image",
+      "author": "Glenn B",
+      "description": "V2 - Create die-cut stickers from your own images, with smart cutout, a wide variety of styles, plus a style sampler.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-8-bit-quest",
+      "name": "8-Bit Quest",
+      "native_label": "8-Bit Quest",
+      "collection": "community",
+      "category": "Video",
+      "author": "Trollceratops",
+      "description": "Transform your videos into retro 8-bit adventure game cinematics.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-ai-subtitle-generator-automatically-add-subtitles-to-videos",
+      "name": "AI Subtitle Generator - Automatically Add Subtitles to Videos",
+      "native_label": "AI Subtitle Generator \u2013 Automatically Add Subtitles to Videos",
+      "collection": "community",
+      "category": "Video",
+      "author": "Classic_Ai_Apps",
+      "description": "**AI Subtitle Generator** automatically converts speech in your videos into accurate subtitles using advanced AI speech recognition. Upload any video and generate captions in seconds with automatic timing, punctuation, and synchronization. Edit subtitles, customize fonts and styles, and export in popular formats like SRT or embed captions directly into your video. Perfect for YouTube, TikTok, Instagram Reels, online courses, presentations, and business videos. Save time, improve accessibility, increase viewer engagement, and reach a wider audience with fast, accurate, AI-powered subtitles.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-director-camera-path-vector-board",
+      "name": "Director Camera & Path Vector Board",
+      "native_label": "Director Camera & Path Vector Board",
+      "collection": "community",
+      "category": "Video",
+      "author": "adcraftai",
+      "description": "Visual trajectory brush with professional director camera and physics parameter controls.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-lumina-filter-studiol",
+      "name": "Lumina Filter StudioL",
+      "native_label": "Lumina Filter StudioL",
+      "collection": "community",
+      "category": "Video",
+      "author": "AJEET PAL",
+      "description": "Professional image filtering with real-time effects and intensity controls",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-lyricflow",
+      "name": "LyricFlow",
+      "native_label": "LyricFlow",
+      "collection": "community",
+      "category": "Video",
+      "author": "MAHENDER TOMAR",
+      "description": "Generate AI music videos and high-quality audio from your lyrics",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-screen-script",
+      "name": "Screen Script",
+      "native_label": "Screen Script",
+      "collection": "community",
+      "category": "Video",
+      "author": "Zach M",
+      "description": "Professional screenplay editor with real-time formatting, block selection, and AI assist.",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-geovisualizer",
+      "name": "GeoVisualizer",
+      "native_label": "GeoVisualizer",
+      "collection": "community",
+      "category": "Experimental",
+      "author": "eteek",
+      "description": "Identify locations in your media and generate cinematic drone orbits",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-mars-blueprint-architect",
+      "name": "Mars Blueprint Architect",
+      "native_label": "Mars Blueprint Architect",
+      "collection": "community",
+      "category": "Experimental",
+      "author": "Sridhar",
+      "description": "Architect Martian colonies using a simplified structural stencil library",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    },
+    {
+      "id": "community-void-velocity",
+      "name": "Void Velocity",
+      "native_label": "Void Velocity",
+      "collection": "community",
+      "category": "Experimental",
+      "author": "Joker",
+      "description": "High-octane arcade jumper with neon aesthetics and aggressive synthetic beats. Google Flow can make mistakes, so double check it",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-11-13",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false
+    }
+  ]
+}

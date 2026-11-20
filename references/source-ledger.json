@@ -1,0 +1,1446 @@
+{
+  "version": 1,
+  "status": "researched",
+  "domain": "Google Flow filmmaking",
+  "refresh_cadence": "Weekly and before spending",
+  "sources": [
+    {
+      "id": "flow-home",
+      "title": "Google Flow landing page",
+      "url": "https://flow.google.com/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Sign-in landing only; no account access proven"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background"
+    },
+    {
+      "id": "flow-start",
+      "title": "Get started with Google Flow",
+      "url": "https://support.google.com/flow/answer/16353333?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Access requirements, supported browser, watermark and failure behavior"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background"
+    },
+    {
+      "id": "flow-models",
+      "title": "Flow models and supported features",
+      "url": "https://support.google.com/flow/answer/16352836?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Current model/mode matrix and retirement dates"
+      ],
+      "supports_claims": [
+        "forward-models",
+        "veo-retirement",
+        "omni-duration",
+        "lite-modes",
+        "regional",
+        "official-conflict",
+        "script-drift"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-credits",
+      "title": "Manage Flow credits",
+      "url": "https://support.google.com/flow/answer/16526234?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Duration-based credit rates and per-output billing"
+      ],
+      "supports_claims": [
+        "veo-retirement",
+        "credit-model",
+        "official-conflict"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-create",
+      "title": "Create videos in Flow",
+      "url": "https://support.google.com/flow/answer/16353334?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Frames, visual references, character references and voice-reference restrictions"
+      ],
+      "supports_claims": [
+        "references",
+        "voice-references"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-edit",
+      "title": "Edit videos and build scenes",
+      "url": "https://support.google.com/flow/answer/16935718?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Omni extension, edit history, saved frames and Scenebuilder"
+      ],
+      "supports_claims": [
+        "edit-history"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence",
+      "supplementary_captures": [
+        ".raw/sources/2026-11-13-operator-official-facts.json"
+      ]
+    },
+    {
+      "id": "flow-agent",
+      "title": "Use the Google Flow Agent",
+      "url": "https://support.google.com/flow/answer/17093911?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Agent instructions and confirmation settings"
+      ],
+      "supports_claims": [
+        "agent-confirmation"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-images",
+      "title": "Create and edit images",
+      "url": "https://support.google.com/flow/answer/16729550?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Image references and separate daily quotas"
+      ],
+      "supports_claims": [
+        "image-quota"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-tools",
+      "title": "Create and manage Tools",
+      "url": "https://support.google.com/flow/answer/17104535?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Reusable Flow tool workflows"
+      ],
+      "supports_claims": [
+        "operator-tools"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence",
+      "supplementary_captures": [
+        ".raw/sources/2026-11-13-operator-official-facts.json"
+      ]
+    },
+    {
+      "id": "flow-projects",
+      "title": "Projects, assets and collections",
+      "url": "https://support.google.com/flow/answer/16935308?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Project organization and collections"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background",
+      "supplementary_captures": [
+        ".raw/sources/2026-11-13-operator-official-facts.json"
+      ]
+    },
+    {
+      "id": "flow-data",
+      "title": "Manage data in Flow",
+      "url": "https://support.google.com/flow/answer/17025472?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Data use and product-improvement control"
+      ],
+      "supports_claims": [
+        "data"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-regions",
+      "title": "Where Flow is available",
+      "url": "https://support.google.com/flow/answer/16353544?hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Regional feature restrictions; account location not inferred"
+      ],
+      "supports_claims": [
+        "regional"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "omni-overview",
+      "title": "Gemini Omni overview",
+      "url": "https://deepmind.google/models/gemini-omni/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Model capability overview rather than Flow entitlements"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background"
+    },
+    {
+      "id": "omni-prompt",
+      "title": "Gemini Omni prompt guide",
+      "url": "https://deepmind.google/models/gemini-omni/prompt-guide/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Prompting, multimodal references, storyboards and conversational edits"
+      ],
+      "supports_claims": [
+        "prompt-elements",
+        "storyboard",
+        "official-conflict"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "veo-prompt",
+      "title": "Veo prompt guide",
+      "url": "https://deepmind.google/models/veo/prompt-guide/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Framing, subject, scene, action, style and audio prompt elements"
+      ],
+      "supports_claims": [
+        "prompt-elements"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "gemini-video",
+      "title": "Gemini API video generation",
+      "url": "https://aistudio.google.com/docs/video",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "API-only migration: Veo preview shutdown and Omni 1.2"
+      ],
+      "supports_claims": [
+        "api-migration"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "veo-lite-card",
+      "title": "Veo 3.1 Lite model card",
+      "url": "https://deepmind.google/models/model-cards/veo-3-1-lite/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Model description and documented limitations"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background"
+    },
+    {
+      "id": "flow-controls-history",
+      "title": "Flow creative controls announcement",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Documentation; account behavior unverified",
+      "claims": [
+        "Historical August 2026 announcement, subordinate to current help"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
+      "capture_kind": "Browser text extract, not full HTML mirror",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-readme-md",
+      "title": "crisng95/flowkit: README.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "repo-static"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-license",
+      "title": "crisng95/flowkit: LICENSE",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/LICENSE",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/LICENSE",
+      "capture_kind": "Pinned repository text",
+      "role": "licensing"
+    },
+    {
+      "id": "crisng95-flowkit-architecture-md",
+      "title": "crisng95/flowkit: ARCHITECTURE.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/ARCHITECTURE.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flowkit-drift"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/ARCHITECTURE.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-skills-fk-pipeline-md",
+      "title": "crisng95/flowkit: skills/fk-pipeline.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/skills/fk-pipeline.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-pipeline.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-skills-fk-camera-guide-md",
+      "title": "crisng95/flowkit: skills/fk-camera-guide.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/skills/fk-camera-guide.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "optional-conventions"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-camera-guide.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-skills-fk-character-bible-md",
+      "title": "crisng95/flowkit: skills/fk-character-bible.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/skills/fk-character-bible.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-character-bible.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-skills-fk-review-video-md",
+      "title": "crisng95/flowkit: skills/fk-review-video.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/skills/fk-review-video.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-review-video.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-skills-fk-scriptwriter-md",
+      "title": "crisng95/flowkit: skills/fk-scriptwriter.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/skills/fk-scriptwriter.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-scriptwriter.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-agent-models-json",
+      "title": "crisng95/flowkit: agent/models.json",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/agent/models.json",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flowkit-drift"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/agent/models.json",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-extension-manifest-json",
+      "title": "crisng95/flowkit: extension/manifest.json",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/extension/manifest.json",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/extension/manifest.json",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-extension-background-js",
+      "title": "crisng95/flowkit: extension/background.js",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/extension/background.js",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flowkit-drift"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/extension/background.js",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-agent-config-py",
+      "title": "crisng95/flowkit: agent/config.py",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/agent/config.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/agent/config.py",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "crisng95-flowkit-docs-capture-md",
+      "title": "crisng95/flowkit: docs/CAPTURE.md",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/docs/CAPTURE.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flowkit-drift"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/docs/CAPTURE.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "crisng95-flowkit-agent-services-flow-batch-py",
+      "title": "crisng95/flowkit: agent/services/flow_batch.py",
+      "url": "https://github.com/crisng95/flowkit/blob/bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc/agent/services/flow_batch.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned crisng95/flowkit file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flowkit-drift"
+      ],
+      "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
+      "raw_path": ".raw/upstream/crisng95__flowkit/agent/services/flow_batch.py",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-readme-md",
+      "title": "ffroliva/gflow-cli: README.md",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "repo-static"
+      ],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-license",
+      "title": "ffroliva/gflow-cli: LICENSE",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/LICENSE",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/LICENSE",
+      "capture_kind": "Pinned repository text",
+      "role": "licensing"
+    },
+    {
+      "id": "ffroliva-gflow-cli-docs-project-status-md",
+      "title": "ffroliva/gflow-cli: docs/PROJECT_STATUS.md",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/docs/PROJECT_STATUS.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "gflow-candidate"
+      ],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/PROJECT_STATUS.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-known-issues-md",
+      "title": "ffroliva/gflow-cli: KNOWN_ISSUES.md",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/KNOWN_ISSUES.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "gflow-candidate"
+      ],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/KNOWN_ISSUES.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-docs-mcp-md",
+      "title": "ffroliva/gflow-cli: docs/MCP.md",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/docs/MCP.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/MCP.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "ffroliva-gflow-cli-src-gflow-cli-mcp-server-py",
+      "title": "ffroliva/gflow-cli: src/gflow_cli/mcp/server.py",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/src/gflow_cli/mcp/server.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "gflow-candidate"
+      ],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/server.py",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-docs-configuration-md",
+      "title": "ffroliva/gflow-cli: docs/CONFIGURATION.md",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/docs/CONFIGURATION.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/CONFIGURATION.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "ffroliva-gflow-cli-pyproject-toml",
+      "title": "ffroliva/gflow-cli: pyproject.toml",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/pyproject.toml",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/pyproject.toml",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "ffroliva-gflow-cli-src-gflow-cli-cli-models-py",
+      "title": "ffroliva/gflow-cli: src/gflow_cli/cli_models.py",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/src/gflow_cli/cli_models.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "gflow-candidate"
+      ],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/cli_models.py",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "ffroliva-gflow-cli-src-gflow-cli-mcp-resources-py",
+      "title": "ffroliva/gflow-cli: src/gflow_cli/mcp/resources.py",
+      "url": "https://github.com/ffroliva/gflow-cli/blob/96339be1b59f6cd1963c28cf076c317f89c37525/src/gflow_cli/mcp/resources.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned ffroliva/gflow-cli file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
+      "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/resources.py",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-readme-md",
+      "title": "kodelyx/flow-agent: README.md",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "repo-static"
+      ],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-agent-pyproject-toml",
+      "title": "kodelyx/flow-agent: flow-agent/pyproject.toml",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-agent/pyproject.toml",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/pyproject.toml",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-extension-background-js",
+      "title": "kodelyx/flow-agent: flow-extension/background.js",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-extension/background.js",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-extension/background.js",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-extension-manifest-json",
+      "title": "kodelyx/flow-agent: flow-extension/manifest.json",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-extension/manifest.json",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-extension/manifest.json",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-docs-architecture-md",
+      "title": "kodelyx/flow-agent: docs/ARCHITECTURE.md",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/docs/ARCHITECTURE.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/docs/ARCHITECTURE.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-agent-flow-agent-engine-py",
+      "title": "kodelyx/flow-agent: flow-agent/flow_agent/engine.py",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-agent/flow_agent/engine.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flow-go-source"
+      ],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/engine.py",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-agent-flow-agent-api-py",
+      "title": "kodelyx/flow-agent: flow-agent/flow_agent/api.py",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-agent/flow_agent/api.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/api.py",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-agent-flow-agent-mcp-server-py",
+      "title": "kodelyx/flow-agent: flow-agent/flow_agent/mcp_server.py",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-agent/flow_agent/mcp_server.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/mcp_server.py",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "kodelyx-flow-agent-flow-agent-bin-readme-md",
+      "title": "kodelyx/flow-agent: flow-agent/bin/README.md",
+      "url": "https://github.com/kodelyx/flow-agent/blob/7d7abdd4da1a43954e49603dc2b9214229d891c6/flow-agent/bin/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned kodelyx/flow-agent file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "flow-go-source"
+      ],
+      "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
+      "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/bin/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-readme-md",
+      "title": "agbelemi/google-flow-scripting-skill: README.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "repo-static",
+        "optional-conventions"
+      ],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-license",
+      "title": "agbelemi/google-flow-scripting-skill: LICENSE",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/LICENSE",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/LICENSE",
+      "capture_kind": "Pinned repository text",
+      "role": "licensing"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-reference-flow-features-md",
+      "title": "agbelemi/google-flow-scripting-skill: reference/FLOW-FEATURES.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/reference/FLOW-FEATURES.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "script-drift"
+      ],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/FLOW-FEATURES.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-scripts-validate-py",
+      "title": "agbelemi/google-flow-scripting-skill: scripts/validate.py",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/scripts/validate.py",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "script-drift"
+      ],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/scripts/validate.py",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-core-flow-continuity-auditor-md",
+      "title": "agbelemi/google-flow-scripting-skill: core/flow-continuity-auditor.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/core/flow-continuity-auditor.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [
+        "optional-conventions"
+      ],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-continuity-auditor.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-core-flow-story-architect-md",
+      "title": "agbelemi/google-flow-scripting-skill: core/flow-story-architect.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/core/flow-story-architect.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-story-architect.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-core-flow-asset-manager-md",
+      "title": "agbelemi/google-flow-scripting-skill: core/flow-asset-manager.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/core/flow-asset-manager.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-asset-manager.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-formats-flow-ads-md",
+      "title": "agbelemi/google-flow-scripting-skill: formats/flow-ads.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/formats/flow-ads.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/formats/flow-ads.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "agbelemi-google-flow-scripting-skill-reference-verification-md",
+      "title": "agbelemi/google-flow-scripting-skill: reference/VERIFICATION.md",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill/blob/6e97dbb280c8349b7757210c061888817e0cbd1f/reference/VERIFICATION.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Static artifact inspection; no upstream code executed",
+      "claims": [
+        "Pinned agbelemi/google-flow-scripting-skill file supports repository assessment within its static review scope"
+      ],
+      "supports_claims": [],
+      "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
+      "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/VERIFICATION.md",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "flow-go-readme-md",
+      "title": "kodelyx/flow-go: README.md",
+      "url": "https://github.com/kodelyx/flow-go/blob/70ec73861091267dd1f57184bcf809a922bea85b/README.md",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Bounded linked-source supplement; no binary provenance verification",
+      "claims": [
+        "Linked engine source exists and has a Go module and build entrypoints; no reproducible binary mapping established"
+      ],
+      "supports_claims": [
+        "flow-go-source"
+      ],
+      "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
+      "raw_path": ".raw/upstream/kodelyx__flow-go/README.md",
+      "capture_kind": "Pinned repository text",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-go-flow-go-go-mod",
+      "title": "kodelyx/flow-go: flow-go/go.mod",
+      "url": "https://github.com/kodelyx/flow-go/blob/70ec73861091267dd1f57184bcf809a922bea85b/flow-go/go.mod",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Bounded linked-source supplement; no binary provenance verification",
+      "claims": [
+        "Linked engine source exists and has a Go module and build entrypoints; no reproducible binary mapping established"
+      ],
+      "supports_claims": [],
+      "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
+      "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/go.mod",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "flow-go-flow-go-makefile",
+      "title": "kodelyx/flow-go: flow-go/Makefile",
+      "url": "https://github.com/kodelyx/flow-go/blob/70ec73861091267dd1f57184bcf809a922bea85b/flow-go/Makefile",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Bounded linked-source supplement; no binary provenance verification",
+      "claims": [
+        "Linked engine source exists and has a Go module and build entrypoints; no reproducible binary mapping established"
+      ],
+      "supports_claims": [],
+      "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
+      "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/Makefile",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "flow-go-flow-go-main-go",
+      "title": "kodelyx/flow-go: flow-go/main.go",
+      "url": "https://github.com/kodelyx/flow-go/blob/70ec73861091267dd1f57184bcf809a922bea85b/flow-go/main.go",
+      "source_type": "supporting",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Bounded linked-source supplement; no binary provenance verification",
+      "claims": [
+        "Linked engine source exists and has a Go module and build entrypoints; no reproducible binary mapping established"
+      ],
+      "supports_claims": [],
+      "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
+      "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/main.go",
+      "capture_kind": "Pinned repository text",
+      "role": "background"
+    },
+    {
+      "id": "codex-custom-agents",
+      "title": "Codex project-scoped custom agents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-12-13",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Runtime definition schema; native discovery/spawn not exercised",
+      "claims": [
+        "Codex project custom agents use TOML role files and inherit parent tools and permissions"
+      ],
+      "supports_claims": [
+        "native-agent-registration"
+      ],
+      "role": "claim-evidence",
+      "raw_path": ".raw/sources/2026-11-13-codex-custom-agents.json",
+      "capture_kind": "Source-grounded summary after official fetch"
+    },
+    {
+      "id": "flow-shortcuts-linux",
+      "title": "Flow Linux keyboard shortcuts",
+      "url": "https://support.google.com/flow/answer/17069754?co=GENIE.UserAgentPlatform%3DLinux&hl=en",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Official shortcut table, re-read on the retrieval date; individual live tests are separately marked",
+      "claims": [
+        "Google documents Linux shortcuts with distinct grid, prompt, and editor contexts"
+      ],
+      "supports_claims": [
+        "operator-shortcuts"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-operator-official-facts.json",
+      "capture_kind": "Short factual paraphrase, not a full-page mirror",
+      "role": "claim-evidence"
+    },
+    {
+      "id": "flow-ui-operator",
+      "title": "Dated Flow operator UI and tool-gallery observations",
+      "url": "https://flow.google.com/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "One signed-in desktop cohort. Sanitized label observations and bounded first-party session facts; not universal account or tool-execution evidence; an explicitly labeled supplemental file contains transcribed prior same-session control subsets",
+      "claims": [
+        "The retained gallery snapshots contain 34 template cards and 39 community cards",
+        "Selecting Storyboard Studio from Templates created a personal remix during one observed assessment",
+        "A no-mouth instruction did not prevent an added mouth in one of three generated Homies takes"
+      ],
+      "supports_claims": [
+        "operator-gallery",
+        "operator-template-side-effect",
+        "operator-case-limits"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-flow-operator-ui.json",
+      "capture_kind": "Sanitized factual observation",
+      "role": "claim-evidence",
+      "supplementary_captures": [
+        ".raw/sources/2026-11-13-operator-session-field-notes.json"
+      ]
+    },
+    {
+      "id": "flow-duration-live",
+      "title": "Live Flow Length control value and displayed seconds",
+      "url": "https://flow.google.com/",
+      "source_type": "official",
+      "retrieved": "2026-11-13",
+      "date": "2026-11-13",
+      "last_verified": "2026-11-13",
+      "refresh_due": "2026-11-20",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Read-only DOM observation in one English desktop account cohort; not a cross-account mapping guarantee",
+      "claims": [
+        "The observed Length control displayed 8 Sec while its native inputValue was 5 over a 0..12 range"
+      ],
+      "supports_claims": [
+        "operator-duration-index"
+      ],
+      "raw_path": ".raw/sources/2026-11-13-flow-length-control.json",
+      "capture_kind": "Read-only live DOM attributes and visible panel text",
+      "role": "claim-evidence"
+    }
+  ]
+}

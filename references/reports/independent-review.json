@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "evidence_class": "independent-Codex-local-adversarial-review",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "independent_review",
+  "evaluated": "2026-11-13T14:10:29.599055+00:00",
+  "scope": "Read-only code, metadata, wrapper, mock and temporary-file review; no live browser or provider action",
+  "checks": {
+    "mock_browser": 42,
+    "operator_python": 21,
+    "reconciliation_python": 10,
+    "controls": 313,
+    "shortcuts": 29,
+    "tool_metadata": 73
+  },
+  "reviewed_module_hashes": {
+    "scripts/flow_browser_actions.js": "89d9e2fd28fe52211557ea741ff0b3d05f2ca7916ef1918c6d7b653bd60b754b",
+    "scripts/flow_operator.py": "b2d492faedbd9a3870048ed1d7a86e87185a4f87d75d8f9e76d8c5306ddb263c",
+    "scripts/flow_reconcile.py": "2110626f78fa26f14bab4ea7bec205b8394206b908d2bd198013b1e5097c6aa5"
+  },
+  "findings_resolved": [
+    "late project permission revocation",
+    "cross-shot and new-receipt pending bypass",
+    "incomplete returned history",
+    "model 360p exact name",
+    "permissive possible-mutation metadata",
+    "invented and missing selector names",
+    "malformed completed media IDs",
+    "final sequential-read drift",
+    "current reference insertion"
+  ],
+  "remaining_limits": [
+    "Live input and dispatch remain blocked",
+    "Coherent DOM read and later browser/service action are not atomic",
+    "Reconciliation is operator-reported evidence",
+    "Native host agent invocation and Tool execution/costs are unverified"
+  ],
+  "primary_agent_owns_real_browser_and_package_results": true
+}

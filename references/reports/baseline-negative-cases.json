@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "evidence_class": "offline-legacy-code-negative-regressions",
+  "baseline_backup_sha256": "561819aff80101f9e77ac51fa4604c1d22a969be73fe709e912c5bd60c1c1269",
+  "real_provider_calls": 0,
+  "results": [
+    {
+      "case": "string project authorization cannot permit a dispatch",
+      "baseline_version": "0.3.0",
+      "expected_regression_reproduced": true,
+      "exit_code": 1,
+      "result": "AssertionError [ERR_ASSERTION]: Missing expected rejection.\n    at async <baseline-fixture>/tests/test_browser_actions.js:54:83\n    at async withFixture (<baseline-fixture>/tests/test_browser_actions.js:53:61)\n    at async denied (<baseline-fixture>/tests/test_browser_actions.js:54:42)\n    at async test (<baseline-fixture>/tests/test_browser_actions.js:12:77)\n    at async <baseline-fixture>/tests/test_browser_actions.js:83:3 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: /approval is absent/,\n  operator: 'rejects',\n  diff: 'simple'\n}\n"
+    },
+    {
+      "case": "revoking dispatch during an observation prevents the click",
+      "baseline_version": "0.3.0",
+      "expected_regression_reproduced": true,
+      "exit_code": 1,
+      "result": "AssertionError [ERR_ASSERTION]: Missing expected rejection.\n    at async <baseline-fixture>/tests/test_browser_actions.js:87:5\n    at async withFixture (<baseline-fixture>/tests/test_browser_actions.js:53:61)\n    at async test (<baseline-fixture>/tests/test_browser_actions.js:12:77)\n    at async <baseline-fixture>/tests/test_browser_actions.js:84:3 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: /Live dispatch is blocked/,\n  operator: 'rejects',\n  diff: 'simple'\n}\n"
+    },
+    {
+      "case": "receipt changes during preparation prevent dispatch",
+      "baseline_version": "0.3.0",
+      "expected_regression_reproduced": true,
+      "exit_code": 1,
+      "result": "AssertionError [ERR_ASSERTION]: Missing expected rejection.\n    at async <baseline-fixture>/tests/test_browser_actions.js:92:5\n    at async withFixture (<baseline-fixture>/tests/test_browser_actions.js:53:61)\n    at async test (<baseline-fixture>/tests/test_browser_actions.js:12:77)\n    at async <baseline-fixture>/tests/test_browser_actions.js:89:3 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: /Approval changed/,\n  operator: 'rejects',\n  diff: 'simple'\n}\n"
+    },
+    {
+      "case": "download requires expected media identity before any browser work",
+      "baseline_version": "0.3.0",
+      "expected_regression_reproduced": true,
+      "exit_code": 1,
+      "result": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Expected media identity/. Input:\n\n'Error: Wrong editor asset'\n\n    at async <baseline-fixture>/tests/test_browser_actions.js:95:5\n    at async withFixture (<baseline-fixture>/tests/test_browser_actions.js:53:61)\n    at async test (<baseline-fixture>/tests/test_browser_actions.js:12:77)\n    at async <baseline-fixture>/tests/test_browser_actions.js:94:3 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: Error: Wrong editor asset\n      at Object.downloadOriginal (evalmachine.<anonymous>:256:61)\n      at <baseline-fixture>/tests/test_browser_actions.js:95:31\n      at withFixture (<baseline-fixture>/tests/test_browser_actions.js:53:67)\n      at <baseline-fixture>/tests/test_browser_actions.js:94:89\n      at test (<baseline-fixture>/tests/test_browser_actions.js:12:83)\n      at <baseline-fixture>/tests/test_browser_actions.js:94:9,\n  expected: /Expected media identity/,\n  operator: 'rejects',\n  diff: 'simple'\n}\n"
+    }
+  ]
+}

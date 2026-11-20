@@ -1,0 +1,52 @@
+[
+  {
+    "path": "SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-assets-storyboards/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-continuity/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-director/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-edit-handoff/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-operator/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-prompt-craft/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-research-refresh/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-review/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  },
+  {
+    "path": "skills/flow-shot-planner/SKILL.md",
+    "exit_code": 0,
+    "result": "Skill is valid!\n"
+  }
+]

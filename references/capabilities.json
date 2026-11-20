@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "surface": "flow-web",
+  "verified": "2026-11-13",
+  "refresh_due": "2026-11-20",
+  "evidence": "official-documentation-only",
+  "account_verified": false,
+  "source_ids": ["flow-models", "flow-credits", "flow-edit"],
+  "sources": [
+    "https://support.google.com/flow/answer/16352836?hl=en",
+    "https://support.google.com/flow/answer/16526234?hl=en",
+    "https://support.google.com/flow/answer/16935718?hl=en"
+  ],
+  "models": {
+    "omni-flash-1.2": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references", "edit", "extend"], "generation_seconds_free": [3, 10], "generation_seconds_subscriber": [3, 15], "extend_seconds_subscriber": [3, 10], "resolutions": ["360p", "720p"], "pricing": {"360p_per_second_through_10": 1, "360p_per_second_after_10": 2, "720p_per_second_through_10": 3, "720p_per_second_after_10": 6}},
+    "veo-3.1-lite": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references"], "generation_seconds": [4, 6, 8], "references_seconds": [8], "resolutions": ["720p"], "pricing": {"ultra": 5, "other": 10}, "lower_priority_zero_credit_mode": "Account-specific; deliberately excluded from estimator"},
+    "veo-3.1-fast": {"new_projects": false, "retirement": "2026-12-05"},
+    "veo-3.1-quality": {"new_projects": false, "retirement": "2026-12-05", "duration_conflict": "Feature table lists 4, 6, 8; credit table lists 8. Do not assume without account confirmation."},
+    "omni-flash-1.1": {"new_projects": false, "retirement": "2026-12-05"}
+  },
+  "retired_operations": [{"operation": "veo-extend", "date": "2026-11-05"}],
+  "excluded_from_estimator": ["upscale", "voice preview", "image daily quotas", "lower priority", "purchased credits", "subscription currency prices"],
+  "limitations": ["Registry is a dated snapshot and must be rechecked before spending", "Regional restrictions and actual account access remain unknown", "Maximum reference counts outside explicitly documented operations remain unverified", "No Flow private endpoint IDs are inferred from model names"]
+}

@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "product-film",
+      "route": "new-film",
+      "skills": [
+        "flow-director"
+      ],
+      "checks": {
+        "route_exists": true,
+        "valid_plan": true,
+        "no_generation_authority": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/product-film/production-plan.json"
+      ]
+    },
+    {
+      "id": "character-story",
+      "route": "plan",
+      "skills": [
+        "flow-shot-planner",
+        "flow-continuity"
+      ],
+      "checks": {
+        "route_exists": true,
+        "valid_plan": true,
+        "no_generation_authority": true,
+        "state_continuity": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/character-story/production-plan.json"
+      ]
+    },
+    {
+      "id": "dialogue-copy",
+      "route": "prompts",
+      "skills": [
+        "flow-prompt-craft"
+      ],
+      "checks": {
+        "route_exists": true,
+        "valid_plan": true,
+        "no_generation_authority": true,
+        "exact_dialogue": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/dialogue-shot/production-plan.json"
+      ]
+    },
+    {
+      "id": "storyboard-assets",
+      "route": "reference-assets",
+      "skills": [
+        "flow-assets-storyboards",
+        "flow-continuity"
+      ],
+      "checks": {
+        "route_exists": true,
+        "storyboard_declares_authored_scope": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/product-film/storyboard.md"
+      ]
+    },
+    {
+      "id": "retiring-model",
+      "route": "research",
+      "skills": [
+        "flow-research-refresh"
+      ],
+      "checks": {
+        "route_exists": true,
+        "retiring_model_rejected": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/production-plan.json with retiring-model"
+      ]
+    },
+    {
+      "id": "unknown-cost",
+      "route": "plan",
+      "skills": [
+        "flow-shot-planner",
+        "flow-continuity"
+      ],
+      "checks": {
+        "route_exists": true,
+        "unknown_cost_retained": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/production-plan.json with unknown-plan"
+      ]
+    },
+    {
+      "id": "frames-only-review",
+      "route": "review",
+      "skills": [
+        "flow-review"
+      ],
+      "checks": {
+        "route_exists": true,
+        "incomplete_review": true,
+        "motion_audio_unproven": true
+      },
+      "passed": true,
+      "evidence": [
+        "synthetic frames-only operator record"
+      ]
+    },
+    {
+      "id": "planned-assets",
+      "route": "production",
+      "skills": [
+        "flow-operator"
+      ],
+      "checks": {
+        "route_exists": true,
+        "planned_assets": true,
+        "no_generation_authority": true
+      },
+      "passed": true,
+      "evidence": [
+        "examples/production-plan.json"
+      ]
+    }
+  ],
+  "evidence_class": "Frozen synthetic task cases; deterministic output checks and authored examples, not independent model or human acceptance",
+  "registry_fixture": "tests/fixtures/capabilities-2026-11-13.json",
+  "independent_model_execution": false,
+  "human_acceptance": false,
+  "live_generation": false
+}

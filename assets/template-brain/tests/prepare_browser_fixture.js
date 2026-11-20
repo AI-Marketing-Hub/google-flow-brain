@@ -1,0 +1,28 @@
+/* Run through Playwriter in a fresh non-Patchright session, then load the operator library. */
+const fixtureFs = require('node:fs');
+const fixturePath = require('node:path');
+const fixtureOs = require('node:os');
+const fixtureCrypto = require('node:crypto');
+state.fixturePhase=0;state.fixtureChecks=[];
+state.fixtureRoot = fixturePath.join(fixtureOs.tmpdir(), 'flow-real-browser-fixture-' + fixtureCrypto.randomUUID());
+fixtureFs.mkdirSync(state.fixtureRoot);
+const save = (name, value) => fixtureFs.writeFileSync(fixturePath.join(state.fixtureRoot,name), typeof value === 'string' ? value : JSON.stringify(value));
+const hash = bytes => fixtureCrypto.createHash('sha256').update(bytes).digest('hex');
+state.fixtureReference = {file:'reference.png',sha256:hash('synthetic reference bytes'),native_media_id:'11111111-1111-4111-8111-111111111111'};
+state.fixturePrompt = 'A synthetic local scene.\n\nSound: Quiet room tone.\n';
+state.fixtureProfile = {media:'Video',type:'Ingredients',modelLabel:'Omni 1.2 Flash',aspect:'16:9',resolution:'720p',duration:8,outputs:1};
+state.fixtureProjectUrl = 'https://flow.google.com/project/00000000-0000-4000-8000-000000000000';
+save('reference.png','synthetic reference bytes');save('prompt.txt',state.fixturePrompt);
+save('production-plan.json',{version:1,profile:{model:'omni-flash-1.2',aspect:'16:9',resolution:'720p'},assets:{ref:state.fixtureReference},shots:[{id:'S01',mode:'references',duration:8,outputs:1,references:['ref'],prompt:'A synthetic local scene.',audio:'Quiet room tone.'}]});
+save('preflight.json',{valid:true,plan_sha256:'b'.repeat(64)});save('project.json',{generation_authorized:true,approval_consumed:false,reconciliation_required:false});
+save('approval.json',{version:1,id:'synthetic-local-browser-approval',status:'approved',authority:'explicit-user',user_message:'Synthetic fixture only; no live provider authority',project_url:state.fixtureProjectUrl,retry_limit:0,plan_file:'production-plan.json',plan_file_sha256:hash(fixtureFs.readFileSync(fixturePath.join(state.fixtureRoot,'production-plan.json'))),preflight_file:'preflight.json',preflight_file_sha256:hash(fixtureFs.readFileSync(fixturePath.join(state.fixtureRoot,'preflight.json'))),plan_semantic_sha256:'b'.repeat(64),max_credits:24,shots:[{id:'S01',take:'T01',prompt_file:'prompt.txt',prompt_sha256:hash(state.fixturePrompt),quoted_credits:24,references:[state.fixtureReference],profile:state.fixtureProfile}]});
+fixtureFs.mkdirSync(fixturePath.join(state.fixtureRoot,'pack/references/operator'),{recursive:true});
+save('pack/references/catalog.json',{});save('pack/references/operator/runtime-status.json',{live_input_enabled:true,live_dispatch_enabled:true});
+state.flowBrainRoot=fixturePath.join(state.fixtureRoot,'pack');
+state.fixtureLocalUrl='http://127.0.0.1:8769/operator-browser.html';
+state.page=await context.newPage();
+state.fixtureBlockedRequests=0;
+await state.page.route('**/*', route=>{if(new URL(route.request().url()).origin==='http://127.0.0.1:8769')return route.continue();state.fixtureBlockedRequests++;return route.abort();});
+await state.page.goto(state.fixtureLocalUrl,{waitUntil:'domcontentloaded'});
+console.log(await snapshot({page:state.page,showDiffSinceLastCall:false}));
+console.log(await getLatestLogs({page:state.page,sinceLastCall:true}));

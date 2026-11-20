@@ -1,0 +1,10 @@
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "_attachments",
+  "useMarkdownLinks": false,
+  "userIgnoreFilters": [
+    "assets/template-brain/",
+    "examples/sample-vault/",
+    "projects/"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "google-flow-brain-marketplace",
+  "owner": {
+    "name": "Daniel Agrici"
+  },
+  "metadata": {
+    "description": "Google Flow Studio Brain template and skill layer",
+    "version": "0.3.3"
+  },
+  "plugins": [
+    {
+      "name": "google-flow-brain",
+      "source": "./",
+      "description": "Obsidian brain for Google Flow filmmaking, current model capabilities, creative direction, continuity, production planning, automation assessment, and video quality review.",
+      "version": "0.3.3",
+      "author": {
+        "name": "Daniel Agrici"
+      },
+      "license": "Private working pack; upstream notices retained",
+      "category": "google-flow",
+      "tags": [
+        "obsidian",
+        "brain",
+        "google-flow"
+      ],
+      "keywords": [
+        "google-flow-brain",
+        "google-flow",
+        "obsidian"
+      ]
+    }
+  ]
+}

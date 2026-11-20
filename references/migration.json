@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "date": "2026-11-13",
+  "canonical_vault": ".",
+  "previous_vault": "assets/template-brain",
+  "backup_file": "20261113T015533-pre-repair.tar.gz",
+  "backup_sha256": "efcb8923935802ca4ba2502a057a8a7128078a30d703cbc6131045046c71c9cf",
+  "retired_notes_archive": "2026-11-13-retired-generator-notes.tar.gz",
+  "raw_baseline_manifest": "references/baseline-raw-manifest.json",
+  "original_source_bytes_preserved": true,
+  "exports": "Generated only; root owns all curated knowledge"
+}

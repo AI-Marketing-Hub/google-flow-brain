@@ -1,0 +1,13 @@
+{
+  "package_version": "0.3.3",
+  "evaluated": "2026-11-13T16:35:52.477534+00:00",
+  "exit_code": 0,
+  "command": [
+    "claude",
+    "plugin",
+    "validate",
+    "."
+  ],
+  "result": "Validating marketplace manifest: <pack>/.claude-plugin/marketplace.json\n\nValidating plugin: <pack>/CLAUDE.md\n\n\u26a0 Found 1 warning:\n\n  \u276f root: CLAUDE.md at the plugin root is not loaded as project context. To ship context with your plugin, use a skill (skills/<name>/SKILL.md) instead.\n\nPlugin directory checks for <pack>. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.\n\n\u26a0 Found 1 plugin directory warning:\n\n  \u276f .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.\n    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.\n\nAbout these checks:\n\n  \u276f This folder also holds a marketplace manifest. The plugin directory treats such a folder as a plugin, so these checks cover only the plugin in this folder. To check another plugin that the marketplace lists, run validate on that plugin's folder.\n\nThese plugin directory checks do not change the result below.\n\nThe directory also runs a safety scan and a policy review that this command does not.\n\n\u2139 Advice (does not change the verdict):\n\n  \u276f <pack>/README.md: This README has no line that installs \"google-flow-brain\" from a marketplace. Add the install line, which works in one step on Claude Code 2.1.275 or later. In it, replace <owner>/<repo> with the repository that holds the marketplace.\n      /plugin install google-flow-brain --marketplace <owner>/<repo>\n\n\u2714 Validation passed with warnings\n",
+  "native_agent_invocation_tested": false
+}

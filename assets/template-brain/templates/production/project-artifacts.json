@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "stage_order": ["brief", "treatment", "assets", "storyboard", "planning", "preflight", "approval", "generation", "review", "edit", "acceptance"],
+  "artifacts": {
+    "brief": "brief.md",
+    "treatment": "treatment.md",
+    "assets": "assets.json",
+    "storyboard": "storyboard.md",
+    "continuity": "continuity.json",
+    "manifest": "production-plan.json",
+    "preflight": "preflight.json",
+    "packet": "production-packet.md",
+    "account_preflight": "account-preflight.json",
+    "approval": "approval-receipt.json",
+    "submissions": "submissions.jsonl",
+    "reviews": "reviews/",
+    "edit": "edit-decision-list.json",
+    "continuation": "CONTINUE.md"
+  },
+  "rules": ["Create artifacts when needed rather than claiming empty stages are complete", "Account observations and approvals are operator evidence, not inferred from local checks", "No credentials or browser state", "Private projects are excluded from installation and exports"]
+}

@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "observed_date": "2026-11-13",
+  "capture_kind": "First-party field notes, transcribed label subsets from same-session Playwriter outputs; not fresh full accessibility snapshots",
+  "scope": "Earlier image-generation and Tools-assessment observations; private identities, native object IDs, and balances omitted",
+  "surfaces": {
+    "image-editor": {
+      "capture_kind": "session-field-notes",
+      "labels": [
+        {
+          "role": "button",
+          "name": "Back button to go to previous page"
+        },
+        {
+          "role": "button",
+          "name": "Show asset info"
+        },
+        {
+          "role": "textbox",
+          "name": "Editable text"
+        },
+        {
+          "role": "button",
+          "name": "Favorite"
+        },
+        {
+          "role": "button",
+          "name": "Share media"
+        },
+        {
+          "role": "button",
+          "name": "Move to trash"
+        },
+        {
+          "role": "button",
+          "name": "Download media"
+        },
+        {
+          "role": "button",
+          "name": "Hide history"
+        },
+        {
+          "role": "button",
+          "name": "Done editing"
+        },
+        {
+          "role": "button",
+          "name": "Button to open image cropping menu"
+        },
+        {
+          "role": "textbox",
+          "name": "What do you want to change?"
+        },
+        {
+          "role": "button",
+          "name": "Add ingredients to the prompt box"
+        },
+        {
+          "role": "button",
+          "name": "Settings trigger"
+        },
+        {
+          "role": "button",
+          "name": "Start generation"
+        },
+        {
+          "role": "button",
+          "name": "Ingredient"
+        },
+        {
+          "role": "button",
+          "name": "Reuse prompt"
+        },
+        {
+          "role": "button",
+          "name": "Expand prompt"
+        }
+      ]
+    },
+    "image-download-menu": {
+      "capture_kind": "session-field-notes",
+      "labels": [
+        {
+          "role": "menuitem",
+          "name": "1K Original size"
+        },
+        {
+          "role": "menuitem",
+          "name": "2K Upscaled"
+        },
+        {
+          "role": "menuitem",
+          "name": "4K Upscaled"
+        }
+      ]
+    },
+    "account-panel": {
+      "capture_kind": "session-field-notes",
+      "labels": [
+        {
+          "role": "button",
+          "name": "Close account panel"
+        },
+        {
+          "role": "link",
+          "name": "Switch account"
+        },
+        {
+          "role": "link",
+          "name": "Account balance"
+        },
+        {
+          "role": "link",
+          "name": "Upgrade"
+        },
+        {
+          "role": "link",
+          "name": "Manage subscription"
+        },
+        {
+          "role": "button",
+          "name": "Sign out of all accounts"
+        },
+        {
+          "role": "switch",
+          "name": "Visible watermarking"
+        },
+        {
+          "role": "link",
+          "name": "Privacy"
+        },
+        {
+          "role": "link",
+          "name": "Terms of Service"
+        },
+        {
+          "role": "link",
+          "name": "Licenses"
+        }
+      ]
+    },
+    "existing-tool-shell": {
+      "capture_kind": "session-field-notes",
+      "labels": [
+        {
+          "role": "button",
+          "name": "Back"
+        },
+        {
+          "role": "button",
+          "name": "Edit icon"
+        },
+        {
+          "role": "textbox",
+          "name": "Editable text"
+        },
+        {
+          "role": "radio",
+          "name": "Tool"
+        },
+        {
+          "role": "radio",
+          "name": "Edit"
+        },
+        {
+          "role": "button",
+          "name": "Apply to be featured"
+        },
+        {
+          "role": "button",
+          "name": "Favorite"
+        },
+        {
+          "role": "button",
+          "name": "Share"
+        },
+        {
+          "role": "button",
+          "name": "More options"
+        },
+        {
+          "role": "button",
+          "name": "Done"
+        },
+        {
+          "role": "button",
+          "name": "Pin"
+        },
+        {
+          "role": "button",
+          "name": "Upgrade"
+        },
+        {
+          "role": "button",
+          "name": "Close"
+        },
+        {
+          "role": "button",
+          "name": "Debug Menu (Mock Error)"
+        },
+        {
+          "role": "button",
+          "name": "Close assistant"
+        },
+        {
+          "role": "textbox",
+          "name": "What do you want to create?"
+        },
+        {
+          "role": "button",
+          "name": "Start generation"
+        }
+      ]
+    }
+  }
+}

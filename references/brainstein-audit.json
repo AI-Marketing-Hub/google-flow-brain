@@ -1,0 +1,79 @@
+{
+  "audit_context": {
+    "as_of_date": "2026-11-13",
+    "historical_replay": false,
+    "source": "system-current-date"
+  },
+  "categories": {
+    "current_research": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "demo_determinism": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "docs": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "domain_adapters": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "exemplar_parity": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "installability": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "obsidian_vault_quality": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "packaging": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "product_clarity": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "safety_refusal_rules": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "source_citation": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "source_pack": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    },
+    "tests": {
+      "notes": [],
+      "ok": true,
+      "score": 100
+    }
+  },
+  "critical_failures": [],
+  "market_ready": true,
+  "score": 100,
+  "status": "market-ready",
+  "warnings": []
+}

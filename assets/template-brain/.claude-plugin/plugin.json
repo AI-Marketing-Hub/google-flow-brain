@@ -1,0 +1,21 @@
+{
+  "name": "google-flow-brain",
+  "version": "0.3.3",
+  "description": "Google Flow Studio Brain Obsidian brain for Google Flow filmmaking, current model capabilities, creative direction, continuity, production planning, automation assessment, and video quality review.",
+  "author": {
+    "name": "Daniel Agrici"
+  },
+  "license": "Private working pack; upstream notices retained",
+  "keywords": [
+    "google-flow-brain",
+    "obsidian",
+    "brain",
+    "google-flow"
+  ],
+  "skills": [
+    "./"
+  ],
+  "agents": [
+    "./agents/flow-studio.md"
+  ]
+}

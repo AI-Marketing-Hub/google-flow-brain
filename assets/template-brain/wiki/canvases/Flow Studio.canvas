@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "file",
+      "file": "wiki/concepts/Creative Direction.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "wiki/concepts/Asset and Storyboard Production.md",
+      "x": 380,
+      "y": 0,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "wiki/concepts/Reference and Continuity.md",
+      "x": 760,
+      "y": 0,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "wiki/concepts/Shot Planning.md",
+      "x": 1140,
+      "y": 0,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "wiki/concepts/Prompt Design.md",
+      "x": 0,
+      "y": 260,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "wiki/concepts/Production Runbook.md",
+      "x": 380,
+      "y": 260,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "wiki/concepts/Candidate Review.md",
+      "x": 760,
+      "y": 260,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n7",
+      "type": "file",
+      "file": "wiki/concepts/Edit Handoff.md",
+      "x": 1140,
+      "y": 260,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n8",
+      "type": "file",
+      "file": "wiki/concepts/Flow Capability Profile.md",
+      "x": 0,
+      "y": 520,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n9",
+      "type": "file",
+      "file": "wiki/concepts/Credit Planning.md",
+      "x": 380,
+      "y": 520,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n10",
+      "type": "file",
+      "file": "wiki/concepts/Research Refresh.md",
+      "x": 760,
+      "y": 520,
+      "width": 340,
+      "height": 210
+    },
+    {
+      "id": "n11",
+      "type": "file",
+      "file": "wiki/concepts/Source Evidence.md",
+      "x": 1140,
+      "y": 520,
+      "width": 340,
+      "height": 210
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "fromSide": "right",
+      "toNode": "n1",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n2",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n3",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n4",
+      "fromSide": "right",
+      "toNode": "n5",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n6",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n7",
+      "toSide": "left",
+      "toEnd": "arrow"
+    }
+  ]
+}

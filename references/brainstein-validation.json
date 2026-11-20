@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "local absolute path found in projects/homies-3d-comedy/reviews/H01-probe.json",
+    "local absolute path found in projects/homies-3d-comedy/reviews/H02-probe.json",
+    "local absolute path found in projects/homies-3d-comedy/reviews/H03-probe.json",
+    "local absolute path found in projects/homies-3d-comedy/source-authority.json"
+  ]
+}

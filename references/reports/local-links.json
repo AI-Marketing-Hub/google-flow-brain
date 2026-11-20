@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "documents": 135,
+  "local_path_links": 73,
+  "errors": [],
+  "scope": "owned visible inline Markdown path links; external URLs and heading anchors are not fetched or validated"
+}
