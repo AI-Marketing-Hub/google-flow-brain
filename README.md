@@ -4,11 +4,11 @@
 
 A ready-to-use brain for making better videos with Google Flow. It gives your AI agent (Claude Code, Codex, Gemini, Antigravity and others) a filmmaking director called Flow Studio, nine focused skills, a source-backed Obsidian knowledge vault, and local tools that turn an idea into a production packet you can take into Flow.
 
-Made for AI Marketing Hub Pro members. Private: please do not share or republish this repository.
+Free and open source under the MIT license. Built by Daniel Agrici for the AI Marketing Hub community. Independent, and not affiliated with Google.
 
 ## Who it is for
 
-The buyer is any member who wants a repeatable, evidence-backed way to plan, prompt, and review Google Flow videos instead of guessing shot by shot.
+Anyone who wants a repeatable, evidence-backed way to plan, prompt, and review Google Flow videos instead of guessing shot by shot.
 
 ## Quick start
 
@@ -53,7 +53,7 @@ Browser automation of Flow (`flow-operator`) is included for reference, but live
 
 ## Maturity
 
-Version 0.3.5. Checks you can run yourself:
+Version 0.3.6. Checks you can run yourself:
 
 ```bash
 python3 scripts/brain_health.py
@@ -65,6 +65,6 @@ python3 tests/test_runtime.py
 
 ## Credits
 
-Upstream notices for the reviewed open source projects are kept in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `licenses/`.
+Upstream notices for the reviewed open source projects are kept in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `licenses/`. Text copies of Google help pages and of repositories without a license are not included here; the source ledger keeps their links, dates and hashes.
 
 [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-hub-pro)

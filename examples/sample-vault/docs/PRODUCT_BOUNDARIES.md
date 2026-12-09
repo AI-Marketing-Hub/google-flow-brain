@@ -1,6 +1,6 @@
 # Product boundaries
 
-This private brain supports research, direction, shot planning, prompting, continuity, generation preparation, candidate review, and edit handoff for Google Flow.
+This brain supports research, direction, shot planning, prompting, continuity, generation preparation, candidate review, and edit handoff for Google Flow.
 
 Its executable domain tools are offline. They validate a declared plan and summarize supplied review records. They do not drive Flow, guarantee identity, read an account balance, or prove creative quality.
 

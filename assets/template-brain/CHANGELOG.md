@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.6 (2026-12-09)
+
+- First public release, under the MIT license. Replaced the members license and the private wording in the README, package metadata and notices.
+- Captured text of Google help pages is now withheld from the repository like the unlicensed upstream copies. Links, retrieval dates and hashes stay in the source ledger and raw manifest, and verification accepts the absent files.
+
 ## 0.3.5 (2026-12-09)
 
 - Refreshed the capability registry to 2026-12-09 with a 2026-12-16 refresh date. The planner had been refusing every plan since the previous window closed on 2026-11-20.

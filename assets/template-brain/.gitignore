@@ -26,7 +26,7 @@ site/.quartz/
 site/node_modules/
 site/public/
 
-# Member repository: upstream copies without a redistribution license (keep only the pin record)
+# Upstream copies without a redistribution license (keep only the pin record)
 **/.raw/upstream/kodelyx__*/*
 !**/.raw/upstream/kodelyx__*/PIN.json
 
@@ -34,3 +34,6 @@ site/public/
 .directory
 # Upstream extension source with an embedded third-party web API key (trips secret scanners)
 **/.raw/upstream/crisng95__flowkit/extension/background.js
+# Captured text of third-party web pages stays in the maintainer copy (hashes remain in the manifest)
+**/.raw/sources/*-official-batch-*.txt
+**/.raw/sources/*-official/

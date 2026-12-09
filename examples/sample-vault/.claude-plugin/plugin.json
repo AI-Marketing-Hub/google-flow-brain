@@ -1,11 +1,11 @@
 {
   "name": "google-flow-brain",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "Google Flow Studio Brain Obsidian brain for Google Flow filmmaking, current model capabilities, creative direction, continuity, production planning, automation assessment, and video quality review.",
   "author": {
     "name": "Daniel Agrici"
   },
-  "license": "AI Marketing Hub Pro members license (see LICENSE)",
+  "license": "MIT",
   "keywords": [
     "google-flow-brain",
     "obsidian",
