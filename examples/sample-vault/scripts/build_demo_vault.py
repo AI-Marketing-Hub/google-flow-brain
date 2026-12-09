@@ -23,8 +23,8 @@ def main(argv=None):
         if not report['valid']:
             raise SystemExit(json.dumps(report))
         report['historical_replay'] = True
-        (out / 'production-preflight.json').write_text(json.dumps(report, indent=2) + '\n')
-        (out / 'production-packet.md').write_text(render(report))
+        (out / 'production-preflight.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8', newline='\n')
+        (out / 'production-packet.md').write_text(render(report), encoding='utf-8', newline='\n')
     print(out)
 
 

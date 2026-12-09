@@ -14,7 +14,7 @@ from pathlib import Path
 
 
 REPO = Path(__file__).resolve().parent.parent
-TEXT_SUFFIXES = {".base", ".canvas", ".js", ".mjs", ".css", ".csv", ".html", ".json", ".md", ".py", ".sh", ".toml", ".txt", ".yaml", ".yml"}
+TEXT_SUFFIXES = {".base", ".canvas", ".cmd", ".js", ".mjs", ".css", ".csv", ".html", ".json", ".md", ".py", ".sh", ".toml", ".txt", ".yaml", ".yml"}
 SKIP_PARTS = {".git", ".pytest_cache", ".mypy_cache", ".ruff_cache", ".venv", "__pycache__", "build", "dist", "venv", "node_modules", ".quartz"}
 POLICY = json.loads((REPO / 'distribution-policy.json').read_text())
 SCAN_EXCEPTIONS = json.loads((REPO / 'references/release-scan-exceptions.json').read_text())['exceptions']

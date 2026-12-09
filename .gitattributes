@@ -1,0 +1,7 @@
+# Keep shell launchers and byte-verified exports consistent across checkouts.
+* text=auto eol=lf
+
+# Captured source bytes must never be normalized by Git.
+/.raw/** -text
+/assets/template-brain/.raw/** -text
+/examples/sample-vault/.raw/** -text

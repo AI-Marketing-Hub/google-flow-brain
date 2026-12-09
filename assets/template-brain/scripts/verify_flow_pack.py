@@ -127,7 +127,7 @@ def verify(root=ROOT, as_of=None):
     for path in root.rglob('*'):
         if not path.is_file() or not active_file(root, path) or 'licenses' in path.relative_to(root).parts:
             continue
-        if path.suffix not in {'.md', '.py', '.json', '.yaml', '.yml', '.svg', '.txt', '.toml', '.html', '.sh', '.ts', '.base', '.canvas', '.js', '.mjs'}:
+        if path.suffix not in {'.md', '.py', '.json', '.yaml', '.yml', '.svg', '.txt', '.toml', '.html', '.sh', '.cmd', '.ts', '.base', '.canvas', '.js', '.mjs'}:
             continue
         text = path.read_text()
         if chr(0x2013) in text or chr(0x2014) in text:
