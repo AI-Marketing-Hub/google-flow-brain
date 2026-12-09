@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "verified": "2026-11-13",
-  "refresh_due": "2026-11-20",
+  "verified": "2026-12-09",
+  "refresh_due": "2026-12-16",
   "scope": "All 29 rows of the official Linux shortcut table, with individual live-test status",
   "items": [
     {
@@ -569,5 +569,6 @@
       "expected_result": "Verify the documented action in the active view",
       "test_limit": "Key presence in official documentation is not a live test. Destructive, publishing, upload, and grouping shortcuts were not invoked."
     }
-  ]
+  ],
+  "refresh_note": "2026-12-09: official Linux table read again, 29 rows unchanged. Live tests were not repeated; each row keeps its dated status."
 }

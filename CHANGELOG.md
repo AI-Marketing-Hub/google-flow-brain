@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.5 (2026-12-09)
+
+- Refreshed the capability registry to 2026-12-09 with a 2026-12-16 refresh date. The planner had been refusing every plan since the previous window closed on 2026-11-20.
+- Added Nano Banana 3 and an image section to the registry: native 1K and 2K, up to 14 reference images, 0 credit image operations with daily per-model limits, upscale limits, the object editor, and the Image Extract and SVG Editor tools. Documentation only; the planner does not validate image work.
+- Recorded the Nano Banana Pro retirement on 2026-12-22, the lapsed December 5 video model retirements, and Omni upscale credit costs.
+- Added 22 dated captures under .raw/sources/2026-12-09-official/, two announcement sources, and seven claims. Earlier captures are unchanged.
+- Repeated the signed-in interface capture read-only on 2026-12-09. The control inventory is now 337 records (24 added, 24 marked unavailable after interface changes) and the tools catalogue 81 cards, including the eight Nano Banana 3 tools. The Interface Atlas gained a written description of the image editor object menu.
+- Both kodelyx repositories now return not found. Their 13 pinned source records are marked upstream-removed and kept as dated evidence; verify_flow_pack.py no longer requires a refresh for a capture whose upstream is gone.
+- Moved the date-pinned pack replays in the tests to 2026-12-09.
+
 ## 0.3.4 (2026-11-20)
 
 - First member distribution for AI Marketing Hub Pro, as a private GitHub repository with a member README, hero image, and members license.

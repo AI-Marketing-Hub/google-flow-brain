@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "verified": "2026-11-13",
-  "refresh_due": "2026-11-20",
+  "verified": "2026-12-09",
+  "refresh_due": "2026-12-16",
   "items": [
     {
       "id": "project-grid",
@@ -132,6 +132,36 @@
       "id": "existing-tool-shell",
       "status": "observed",
       "scope": "Transcribed label subset from earlier same-session output, not a complete new panel capture"
+    },
+    {
+      "id": "agent-settings",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "agent-image-defaults",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "agent-video-defaults",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "image-editor-object-selected",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "my-tools",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
+    },
+    {
+      "id": "help-menu",
+      "status": "observed",
+      "scope": "Named semantic controls captured; action-specific testing is separate"
     }
   ]
 }

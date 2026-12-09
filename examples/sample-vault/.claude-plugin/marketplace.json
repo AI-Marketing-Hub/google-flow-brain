@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Google Flow Studio Brain template and skill layer",
-    "version": "0.3.4"
+    "version": "0.3.5"
   },
   "plugins": [
     {
       "name": "google-flow-brain",
       "source": "./",
       "description": "Obsidian brain for Google Flow filmmaking, current model capabilities, creative direction, continuity, production planning, automation assessment, and video quality review.",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "author": {
         "name": "Daniel Agrici"
       },

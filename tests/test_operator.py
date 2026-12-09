@@ -32,12 +32,12 @@ class OperatorTests(unittest.TestCase):
         path.write_text(json.dumps(data))
 
     def check(self):
-        return flow_operator.validate_resources(self.root, date(2026, 11, 13))
+        return flow_operator.validate_resources(self.root, date(2026, 12, 9))
 
     def test_current_registry_and_all_evidence_types(self):
         result = self.check()
         self.assertTrue(result['passed'], result)
-        self.assertEqual(result['counts'], {'controls': 313, 'shortcuts': 29, 'tools': 73})
+        self.assertEqual(result['counts'], {'controls': 337, 'shortcuts': 29, 'tools': 81})
         self.assertFalse(result['browser_executed_by_this_check'])
 
     def test_dangling_source_fails(self):
@@ -66,7 +66,7 @@ class OperatorTests(unittest.TestCase):
         self.assertFalse(self.check()['passed'])
 
     def test_expiry_and_gate_types_fail(self):
-        self.assertFalse(flow_operator.validate_resources(self.root, date(2026, 11, 21))['passed'])
+        self.assertFalse(flow_operator.validate_resources(self.root, date(2026, 12, 17))['passed'])
         self.edit('runtime-status.json', lambda d: d.update(live_input_enabled='false'))
         self.assertFalse(self.check()['passed'])
 
@@ -84,7 +84,7 @@ class OperatorTests(unittest.TestCase):
         self.assertFalse(coverage['all_flow_controls_verified'])
         self.assertFalse(coverage['runtime']['live_input_enabled'])
         self.assertFalse(coverage['runtime']['live_dispatch_enabled'])
-        self.assertEqual(coverage['tools']['invocation_status'], {'not-tested': 73})
+        self.assertEqual(coverage['tools']['invocation_status'], {'not-tested': 81})
 
     def test_js_scan_exception_is_bound_to_exact_archived_bytes(self):
         rel = '.raw/upstream/crisng95__flowkit/extension/background.js'

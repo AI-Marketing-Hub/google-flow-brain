@@ -167,7 +167,7 @@ class BrainContractTests(unittest.TestCase):
             # Unreviewed captured text must not become owned notes or a prompt.
             (clone / result['staged_path']).write_text('[[Unreviewed target]] ' + chr(0x2014))
             self.assertTrue(brain_health.health(clone)['passed'])
-            self.assertTrue(verify_flow_pack.verify(clone, date(2026, 11, 13))['passed'])
+            self.assertTrue(verify_flow_pack.verify(clone, date(2026, 12, 9))['passed'])
 
     def test_original_raw_baseline_catches_manifest_rewrite(self):
         with tempfile.TemporaryDirectory(prefix='flow-baseline-test-') as tmp:
@@ -179,7 +179,7 @@ class BrainContractTests(unittest.TestCase):
             (clone / row['path']).write_bytes(b'changed source')
             row['sha256'] = hashlib.sha256(b'changed source').hexdigest()
             path.write_text(json.dumps(manifest))
-            report = verify_flow_pack.verify(clone, date(2026, 11, 13))
+            report = verify_flow_pack.verify(clone, date(2026, 12, 9))
             self.assertTrue(any('original source changed:' in e for e in report['errors']))
 
     def test_canonical_graph_has_visible_routes(self):
@@ -188,7 +188,7 @@ class BrainContractTests(unittest.TestCase):
         self.assertLessEqual(report['max_hops_from_index'], 2)
 
     def test_source_claim_links_are_reciprocal(self):
-        result = verify_flow_pack.verify(ROOT, date(2026, 11, 13))
+        result = verify_flow_pack.verify(ROOT, date(2026, 12, 9))
         self.assertTrue(result['passed'], result)
 
     def test_frozen_task_routes_cover_every_skill(self):

@@ -1,9 +1,233 @@
 {
   "version": 1,
-  "verified": "2026-11-13",
-  "refresh_due": "2026-11-20",
+  "verified": "2026-12-09",
+  "refresh_due": "2026-12-16",
   "scope": "Visible cards in the retained dated Templates and Community galleries; metadata only",
   "items": [
+    {
+      "id": "templates-svg-editor",
+      "name": "SVG Editor",
+      "native_label": "SVG Editor",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Transform images into SVG layers",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-image-extract",
+      "name": "Image Extract",
+      "native_label": "Image Extract",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Turn images into layers",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-parallax-poster",
+      "name": "Parallax Poster",
+      "native_label": "Parallax Poster",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Turn 2D posters into 2.5D scenes",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-blueprint-editor",
+      "name": "Blueprint Editor",
+      "native_label": "Blueprint Editor",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Redesign a space by editing its floorplan",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-image-brush",
+      "name": "Image Brush",
+      "native_label": "Image Brush",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Turn objects into brushes",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-collage",
+      "name": "Collage",
+      "native_label": "Collage",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Combine image cutouts to make collages",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-sticker-maker",
+      "name": "Sticker Maker",
+      "native_label": "Sticker Maker",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Design stickers on transparent backgrounds",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
+    {
+      "id": "templates-form-fill",
+      "name": "Form Fill",
+      "native_label": "Form Fill",
+      "collection": "templates",
+      "category": "Nano Banana 3 tools",
+      "author": "Google",
+      "description": "Fill an object with text and images",
+      "description_kind": "Creator-supplied gallery description, not an independent capability test",
+      "status": "observed",
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "observed_date": "2026-12-09",
+      "input_requirements": "Not inspected inside the tool",
+      "output_contract": "Not inspected inside the tool",
+      "native_tool_id": null,
+      "cost": {
+        "status": "unknown",
+        "credits": null,
+        "instruction": "Observe the tool-specific warning and quote before execution"
+      },
+      "invocation_status": "not-tested",
+      "internal_controls_status": "not-inspected",
+      "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
+    },
     {
       "id": "templates-simple-sketch",
       "name": "Simple Sketch",
@@ -17,7 +241,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -44,7 +268,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -71,7 +295,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -98,7 +322,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -125,7 +349,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -152,7 +376,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -179,7 +403,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -206,7 +430,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -233,7 +457,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -260,7 +484,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -280,14 +504,14 @@
       "native_label": "pixelBento",
       "collection": "templates",
       "category": "Video",
-      "author": "L\u00e1szl\u00f3 Gaal",
+      "author": "László Gaal",
       "description": "Apply post-processing effects like lo-fi and glitch",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -314,7 +538,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -341,7 +565,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -368,7 +592,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -395,7 +619,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -422,7 +646,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -449,7 +673,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -476,7 +700,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -503,7 +727,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -530,7 +754,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -557,7 +781,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -584,7 +808,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -611,7 +835,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -638,7 +862,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -665,7 +889,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -692,7 +916,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -719,7 +943,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -746,7 +970,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -773,7 +997,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -800,7 +1024,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -827,7 +1051,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -854,7 +1078,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -881,7 +1105,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -902,13 +1126,13 @@
       "collection": "templates",
       "category": "Experimental",
       "author": "Google",
-      "description": "Swap your face with virtual characters Google Flow can make mistakes, so double check it",
+      "description": "Swap your face with virtual characters",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -935,7 +1159,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -962,7 +1186,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -989,7 +1213,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1016,7 +1240,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1043,7 +1267,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1058,19 +1282,19 @@
       "opening_effect_observed": false
     },
     {
-      "id": "community-mondo-sonico",
-      "name": "Mondo S\u00f3nico",
-      "native_label": "Mondo S\u00f3nico",
+      "id": "community-mondo-s-nico",
+      "name": "Mondo Sónico",
+      "native_label": "Mondo Sónico",
       "collection": "community",
       "category": "Spotlight creatives",
-      "author": "Ricardo Villavicencio, Sebasti\u00e1n Carvallo",
+      "author": "Ricardo Villavicencio, Sebastián Carvallo",
       "description": "Professional sound design studio now featuring cross-layer fade synchronization for Ambiance, Foley, and SFX.",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1082,7 +1306,8 @@
       "invocation_status": "not-tested",
       "internal_controls_status": "not-inspected",
       "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
-      "opening_effect_observed": false
+      "opening_effect_observed": false,
+      "first_observed": "2026-12-09"
     },
     {
       "id": "community-swissflow-studio",
@@ -1097,7 +1322,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1124,7 +1349,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1151,7 +1376,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1178,7 +1403,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1205,7 +1430,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1225,14 +1450,14 @@
       "native_label": "B-2 Illustrator",
       "collection": "community",
       "category": "Image",
-      "author": "B2\ud83d\ude3c",
+      "author": "B2😼",
       "description": "Generate editorial graphic novel illustrations with stick-figure protagonists.",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1259,7 +1484,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1286,7 +1511,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1313,7 +1538,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1340,7 +1565,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1367,7 +1592,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1394,7 +1619,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1421,7 +1646,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1448,7 +1673,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1475,7 +1700,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1502,7 +1727,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1529,7 +1754,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1556,7 +1781,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1577,13 +1802,13 @@
       "collection": "community",
       "category": "Image",
       "author": "Queen Usouwa",
-      "description": "GridCraft is a lightweight visual utility that lets users upload multiple images and instantly arrange them into clean, customizable grid layouts. Designed for speed and simplicity, it includes drag-and-drop uploads, automatic grid generation, adjustable spacing, borders, backgrounds, image positioning, and high-resolution exports. Ideal for creating social media collages, mood boards, product showcases, contact sheets, portfolios, and marketing assets, the tool provides a fast, browser-based workflow with real-time previews and professional-quality results-no design software required.",
+      "description": "Prompt text removed",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1610,7 +1835,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1631,13 +1856,13 @@
       "collection": "community",
       "category": "Image",
       "author": "Stormy",
-      "description": "Generate KDP-ready manga projects with print-specification covers and margins. Create and save characters for use later.",
+      "description": "Prompt text removed",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1664,7 +1889,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1691,7 +1916,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1712,13 +1937,13 @@
       "collection": "community",
       "category": "Image",
       "author": "Glenn B",
-      "description": "V2 - Create die-cut stickers from your own images, with smart cutout, a wide variety of styles, plus a style sampler.",
+      "description": "Prompt text removed",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1745,7 +1970,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1762,17 +1987,17 @@
     {
       "id": "community-ai-subtitle-generator-automatically-add-subtitles-to-videos",
       "name": "AI Subtitle Generator - Automatically Add Subtitles to Videos",
-      "native_label": "AI Subtitle Generator \u2013 Automatically Add Subtitles to Videos",
+      "native_label": "AI Subtitle Generator - Automatically Add Subtitles to Videos",
       "collection": "community",
       "category": "Video",
       "author": "Classic_Ai_Apps",
-      "description": "**AI Subtitle Generator** automatically converts speech in your videos into accurate subtitles using advanced AI speech recognition. Upload any video and generate captions in seconds with automatic timing, punctuation, and synchronization. Edit subtitles, customize fonts and styles, and export in popular formats like SRT or embed captions directly into your video. Perfect for YouTube, TikTok, Instagram Reels, online courses, presentations, and business videos. Save time, improve accessibility, increase viewer engagement, and reach a wider audience with fast, accurate, AI-powered subtitles.",
+      "description": "Prompt text removed",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1784,7 +2009,8 @@
       "invocation_status": "not-tested",
       "internal_controls_status": "not-inspected",
       "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
-      "opening_effect_observed": false
+      "opening_effect_observed": false,
+      "label_normalized": "The gallery label uses an en dash where this record has a hyphen"
     },
     {
       "id": "community-director-camera-path-vector-board",
@@ -1799,7 +2025,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1826,7 +2052,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1853,7 +2079,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1880,7 +2106,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1907,7 +2133,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1934,7 +2160,7 @@
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1955,13 +2181,13 @@
       "collection": "community",
       "category": "Experimental",
       "author": "Joker",
-      "description": "High-octane arcade jumper with neon aesthetics and aggressive synthetic beats. Google Flow can make mistakes, so double check it",
+      "description": "High-octane arcade jumper with neon aesthetics and aggressive synthetic beats.",
       "description_kind": "Creator-supplied gallery description, not an independent capability test",
       "status": "observed",
       "source_ids": [
         "flow-ui-operator"
       ],
-      "observed_date": "2026-11-13",
+      "observed_date": "2026-12-09",
       "input_requirements": "Not inspected inside the tool",
       "output_contract": "Not inspected inside the tool",
       "native_tool_id": null,
@@ -1975,5 +2201,8 @@
       "opening_behavior": "One Storyboard Studio template click created a personal remix; do not assume other cards are read-only",
       "opening_effect_observed": false
     }
+  ],
+  "removed_since_2026-11-13": [
+    "Mondo Sónico (community)"
   ]
 }

@@ -4,7 +4,7 @@ type: "concept"
 domain: "google-flow"
 status: "active"
 created: "2026-11-13"
-updated: "2026-11-13"
+updated: "2026-12-09"
 tags:
   - "domain/google-flow"
   - "type/concept"
@@ -55,6 +55,6 @@ For a deliberate cut, preserve the facts while allowing a new angle. A match cut
 
 ## Reference allocation
 
-Choose references for identity, setting, composition, style, or voice and state each role. Use the active account's supported count. Do not import a maximum from the API into Flow. If the reference set is crowded or contradictory, simplify it before spending.
+Choose references for identity, setting, composition, style, or voice and state each role. Use the active account's supported count. Flow help documents up to 14 reference images for Nano Banana 3 image generation; that number is not a video ingredient limit. Do not import a maximum from the API into Flow. If the reference set is crowded or contradictory, simplify it before spending.
 
 Related: [[wiki/concepts/Shot Planning.md|Shot Planning]], [[wiki/concepts/Prompt Design.md|Prompt Design]], [[wiki/concepts/Production Runbook.md|Production Runbook]], [[wiki/concepts/Candidate Review.md|Candidate Review]], [[wiki/concepts/Edit Handoff.md|Edit Handoff]], [[wiki/concepts/Flow Capability Profile.md|Flow Capability Profile]].

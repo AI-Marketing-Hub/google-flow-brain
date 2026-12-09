@@ -9,48 +9,60 @@
       "title": "Google Flow landing page",
       "url": "https://flow.google.com/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Sign-in landing only; no account access proven"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "background"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-home.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt"
+        }
+      ]
     },
     {
       "id": "flow-start",
       "title": "Get started with Google Flow",
       "url": "https://support.google.com/flow/answer/16353333?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Access requirements, supported browser, watermark and failure behavior"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "background"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-start.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt"
+        }
+      ]
     },
     {
       "id": "flow-models",
       "title": "Flow models and supported features",
       "url": "https://support.google.com/flow/answer/16352836?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -61,23 +73,32 @@
         "veo-retirement",
         "omni-duration",
         "lite-modes",
+        "nb3-flow",
+        "nb-pro-retirement",
+        "image-default-conflict",
         "regional",
         "official-conflict",
         "script-drift"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-models.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt"
+        }
+      ]
     },
     {
       "id": "flow-credits",
       "title": "Manage Flow credits",
       "url": "https://support.google.com/flow/answer/16526234?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -86,43 +107,56 @@
       "supports_claims": [
         "veo-retirement",
         "credit-model",
-        "official-conflict"
+        "video-upscale-cost"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-credits.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt"
+        }
+      ]
     },
     {
       "id": "flow-create",
       "title": "Create videos in Flow",
       "url": "https://support.google.com/flow/answer/16353334?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Frames, visual references, character references and voice-reference restrictions"
       ],
       "supports_claims": [
+        "image-default-conflict",
         "references",
         "voice-references"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-create.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt"
+        }
+      ]
     },
     {
       "id": "flow-edit",
       "title": "Edit videos and build scenes",
       "url": "https://support.google.com/flow/answer/16935718?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -131,11 +165,17 @@
       "supports_claims": [
         "edit-history"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
+      "raw_path": ".raw/sources/2026-12-09-official/flow-edit.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
       "role": "claim-evidence",
       "supplementary_captures": [
         ".raw/sources/2026-11-13-operator-official-facts.json"
+      ],
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-4.txt"
+        }
       ]
     },
     {
@@ -143,10 +183,10 @@
       "title": "Use the Google Flow Agent",
       "url": "https://support.google.com/flow/answer/17093911?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -155,40 +195,56 @@
       "supports_claims": [
         "agent-confirmation"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-agent.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt"
+        }
+      ]
     },
     {
       "id": "flow-images",
       "title": "Create and edit images",
       "url": "https://support.google.com/flow/answer/16729550?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Image references and separate daily quotas"
       ],
       "supports_claims": [
-        "image-quota"
+        "image-quota",
+        "nb-pro-retirement",
+        "image-editor",
+        "nb3-tools",
+        "image-upscale"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-images.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt"
+        }
+      ]
     },
     {
       "id": "flow-tools",
       "title": "Create and manage Tools",
       "url": "https://support.google.com/flow/answer/17104535?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -197,11 +253,17 @@
       "supports_claims": [
         "operator-tools"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
+      "raw_path": ".raw/sources/2026-12-09-official/flow-tools.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
       "role": "claim-evidence",
       "supplementary_captures": [
         ".raw/sources/2026-11-13-operator-official-facts.json"
+      ],
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
       ]
     },
     {
@@ -209,21 +271,27 @@
       "title": "Projects, assets and collections",
       "url": "https://support.google.com/flow/answer/16935308?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Project organization and collections"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
+      "raw_path": ".raw/sources/2026-12-09-official/flow-projects.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
       "role": "background",
       "supplementary_captures": [
         ".raw/sources/2026-11-13-operator-official-facts.json"
+      ],
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
       ]
     },
     {
@@ -231,10 +299,10 @@
       "title": "Manage data in Flow",
       "url": "https://support.google.com/flow/answer/17025472?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -243,19 +311,25 @@
       "supports_claims": [
         "data"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-data.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
+      ]
     },
     {
       "id": "flow-regions",
       "title": "Where Flow is available",
       "url": "https://support.google.com/flow/answer/16353544?hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -264,38 +338,50 @@
       "supports_claims": [
         "regional"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-regions.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
+      ]
     },
     {
       "id": "omni-overview",
       "title": "Gemini Omni overview",
       "url": "https://deepmind.google/models/gemini-omni/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Model capability overview rather than Flow entitlements"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "background"
+      "raw_path": ".raw/sources/2026-12-09-official/omni-overview.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-1.txt"
+        }
+      ]
     },
     {
       "id": "omni-prompt",
       "title": "Gemini Omni prompt guide",
       "url": "https://deepmind.google/models/gemini-omni/prompt-guide/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -306,19 +392,25 @@
         "storyboard",
         "official-conflict"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/omni-prompt.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-2.txt"
+        }
+      ]
     },
     {
       "id": "veo-prompt",
       "title": "Veo prompt guide",
       "url": "https://deepmind.google/models/veo/prompt-guide/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -327,19 +419,25 @@
       "supports_claims": [
         "prompt-elements"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/veo-prompt.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
+      ]
     },
     {
       "id": "gemini-video",
       "title": "Gemini API video generation",
       "url": "https://aistudio.google.com/docs/video",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
@@ -348,47 +446,65 @@
       "supports_claims": [
         "api-migration"
       ],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/gemini-video.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-5.txt"
+        }
+      ]
     },
     {
       "id": "veo-lite-card",
       "title": "Veo 3.1 Lite model card",
       "url": "https://deepmind.google/models/model-cards/veo-3-1-lite/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Model description and documented limitations"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "background"
+      "raw_path": ".raw/sources/2026-12-09-official/veo-lite-card.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt"
+        }
+      ]
     },
     {
       "id": "flow-controls-history",
       "title": "Flow creative controls announcement",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Documentation; account behavior unverified",
       "claims": [
         "Historical August 2026 announcement, subordinate to current help"
       ],
       "supports_claims": [],
-      "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt",
-      "capture_kind": "Browser text extract, not full HTML mirror",
-      "role": "background"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-controls-history.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-official-batch-3.txt"
+        }
+      ]
     },
     {
       "id": "crisng95-flowkit-readme-md",
@@ -397,8 +513,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -410,7 +526,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-license",
@@ -419,8 +536,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -430,7 +547,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/LICENSE",
       "capture_kind": "Pinned repository text",
-      "role": "licensing"
+      "role": "licensing",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-architecture-md",
@@ -439,8 +557,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -452,7 +570,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/ARCHITECTURE.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-skills-fk-pipeline-md",
@@ -461,8 +580,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -472,7 +591,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-pipeline.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-skills-fk-camera-guide-md",
@@ -481,8 +601,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -494,7 +614,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-camera-guide.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-skills-fk-character-bible-md",
@@ -503,8 +624,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -514,7 +635,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-character-bible.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-skills-fk-review-video-md",
@@ -523,8 +645,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -534,7 +656,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-review-video.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-skills-fk-scriptwriter-md",
@@ -543,8 +666,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -554,7 +677,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/skills/fk-scriptwriter.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-agent-models-json",
@@ -563,8 +687,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -576,7 +700,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/agent/models.json",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-extension-manifest-json",
@@ -585,8 +710,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -596,7 +721,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/extension/manifest.json",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-extension-background-js",
@@ -605,8 +731,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -618,7 +744,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/extension/background.js",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-agent-config-py",
@@ -627,8 +754,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -638,7 +765,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/agent/config.py",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-docs-capture-md",
@@ -647,8 +775,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -660,7 +788,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/docs/CAPTURE.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "crisng95-flowkit-agent-services-flow-batch-py",
@@ -669,8 +798,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -682,7 +811,8 @@
       "commit": "bef59ca40e5ebf5a68f2aaa58fccaa7708b1d9dc",
       "raw_path": ".raw/upstream/crisng95__flowkit/agent/services/flow_batch.py",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-readme-md",
@@ -691,8 +821,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -704,7 +834,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-license",
@@ -713,8 +844,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -724,7 +855,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/LICENSE",
       "capture_kind": "Pinned repository text",
-      "role": "licensing"
+      "role": "licensing",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-docs-project-status-md",
@@ -733,8 +865,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -746,7 +878,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/PROJECT_STATUS.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-known-issues-md",
@@ -755,8 +888,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -768,7 +901,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/KNOWN_ISSUES.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-docs-mcp-md",
@@ -777,8 +911,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -788,7 +922,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/MCP.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-src-gflow-cli-mcp-server-py",
@@ -797,8 +932,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -810,7 +945,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/server.py",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-docs-configuration-md",
@@ -819,8 +955,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -830,7 +966,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/docs/CONFIGURATION.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-pyproject-toml",
@@ -839,8 +976,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -850,7 +987,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/pyproject.toml",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-src-gflow-cli-cli-models-py",
@@ -859,8 +997,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -872,7 +1010,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/cli_models.py",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "ffroliva-gflow-cli-src-gflow-cli-mcp-resources-py",
@@ -881,8 +1020,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -892,7 +1031,8 @@
       "commit": "96339be1b59f6cd1963c28cf076c317f89c37525",
       "raw_path": ".raw/upstream/ffroliva__gflow-cli/src/gflow_cli/mcp/resources.py",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "kodelyx-flow-agent-readme-md",
@@ -914,7 +1054,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-agent-pyproject-toml",
@@ -934,7 +1077,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/pyproject.toml",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-extension-background-js",
@@ -954,7 +1100,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-extension/background.js",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-extension-manifest-json",
@@ -974,7 +1123,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-extension/manifest.json",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-docs-architecture-md",
@@ -994,7 +1146,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/docs/ARCHITECTURE.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-agent-flow-agent-engine-py",
@@ -1016,7 +1171,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/engine.py",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-agent-flow-agent-api-py",
@@ -1036,7 +1194,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/api.py",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-agent-flow-agent-mcp-server-py",
@@ -1056,7 +1217,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/flow_agent/mcp_server.py",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "kodelyx-flow-agent-flow-agent-bin-readme-md",
@@ -1078,7 +1242,10 @@
       "commit": "7d7abdd4da1a43954e49603dc2b9214229d891c6",
       "raw_path": ".raw/upstream/kodelyx__flow-agent/flow-agent/bin/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-readme-md",
@@ -1087,8 +1254,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1101,7 +1268,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-license",
@@ -1110,8 +1278,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1121,7 +1289,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/LICENSE",
       "capture_kind": "Pinned repository text",
-      "role": "licensing"
+      "role": "licensing",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-reference-flow-features-md",
@@ -1130,8 +1299,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1143,7 +1312,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/FLOW-FEATURES.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-scripts-validate-py",
@@ -1152,8 +1322,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1165,7 +1335,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/scripts/validate.py",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-core-flow-continuity-auditor-md",
@@ -1174,8 +1345,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1187,7 +1358,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-continuity-auditor.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-core-flow-story-architect-md",
@@ -1196,8 +1368,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1207,7 +1379,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-story-architect.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-core-flow-asset-manager-md",
@@ -1216,8 +1389,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1227,7 +1400,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/core/flow-asset-manager.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-formats-flow-ads-md",
@@ -1236,8 +1410,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1247,7 +1421,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/formats/flow-ads.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "agbelemi-google-flow-scripting-skill-reference-verification-md",
@@ -1256,8 +1431,8 @@
       "source_type": "supporting",
       "retrieved": "2026-11-13",
       "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Static artifact inspection; no upstream code executed",
       "claims": [
@@ -1267,7 +1442,8 @@
       "commit": "6e97dbb280c8349b7757210c061888817e0cbd1f",
       "raw_path": ".raw/upstream/agbelemi__google-flow-scripting-skill/reference/VERIFICATION.md",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: pinned blob fetched again; SHA256 equals the retained raw file. Later upstream commits were not reviewed."
     },
     {
       "id": "flow-go-readme-md",
@@ -1289,7 +1465,10 @@
       "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
       "raw_path": ".raw/upstream/kodelyx__flow-go/README.md",
       "capture_kind": "Pinned repository text",
-      "role": "claim-evidence"
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "flow-go-flow-go-go-mod",
@@ -1309,7 +1488,10 @@
       "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
       "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/go.mod",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "flow-go-flow-go-makefile",
@@ -1329,7 +1511,10 @@
       "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
       "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/Makefile",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "flow-go-flow-go-main-go",
@@ -1349,17 +1534,20 @@
       "commit": "70ec73861091267dd1f57184bcf809a922bea85b",
       "raw_path": ".raw/upstream/kodelyx__flow-go/flow-go/main.go",
       "capture_kind": "Pinned repository text",
-      "role": "background"
+      "role": "background",
+      "refresh_note": "2026-12-09: repository returned not found on GitHub. The pinned capture is retained as dated evidence and its verification dates were not advanced.",
+      "availability": "upstream-removed",
+      "availability_checked": "2026-12-09"
     },
     {
       "id": "codex-custom-agents",
       "title": "Codex project-scoped custom agents",
       "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-12-13",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Runtime definition schema; native discovery/spawn not exercised",
       "claims": [
@@ -1369,18 +1557,24 @@
         "native-agent-registration"
       ],
       "role": "claim-evidence",
-      "raw_path": ".raw/sources/2026-11-13-codex-custom-agents.json",
-      "capture_kind": "Source-grounded summary after official fetch"
+      "raw_path": ".raw/sources/2026-12-09-official/codex-custom-agents.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-codex-custom-agents.json"
+        }
+      ]
     },
     {
       "id": "flow-shortcuts-linux",
       "title": "Flow Linux keyboard shortcuts",
       "url": "https://support.google.com/flow/answer/17069754?co=GENIE.UserAgentPlatform%3DLinux&hl=en",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Official shortcut table, re-read on the retrieval date; individual live tests are separately marked",
       "claims": [
@@ -1389,36 +1583,52 @@
       "supports_claims": [
         "operator-shortcuts"
       ],
-      "raw_path": ".raw/sources/2026-11-13-operator-official-facts.json",
-      "capture_kind": "Short factual paraphrase, not a full-page mirror",
-      "role": "claim-evidence"
+      "raw_path": ".raw/sources/2026-12-09-official/flow-shortcuts-linux.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "claim-evidence",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-operator-official-facts.json"
+        }
+      ]
     },
     {
       "id": "flow-ui-operator",
       "title": "Dated Flow operator UI and tool-gallery observations",
       "url": "https://flow.google.com/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "One signed-in desktop cohort. Sanitized label observations and bounded first-party session facts; not universal account or tool-execution evidence; an explicitly labeled supplemental file contains transcribed prior same-session control subsets",
       "claims": [
-        "The retained gallery snapshots contain 34 template cards and 39 community cards",
+        "The retained 2026-12-09 gallery snapshots contain 42 template cards and 39 community cards",
         "Selecting Storyboard Studio from Templates created a personal remix during one observed assessment",
         "A no-mouth instruction did not prevent an added mouth in one of three generated Homies takes"
       ],
       "supports_claims": [
+        "nb3-flow",
+        "image-editor",
+        "nb3-tools",
         "operator-gallery",
         "operator-template-side-effect",
         "operator-case-limits"
       ],
-      "raw_path": ".raw/sources/2026-11-13-flow-operator-ui.json",
+      "raw_path": ".raw/sources/2026-12-09-flow-operator-ui.json",
       "capture_kind": "Sanitized factual observation",
       "role": "claim-evidence",
       "supplementary_captures": [
         ".raw/sources/2026-11-13-operator-session-field-notes.json"
+      ],
+      "refresh_note": "2026-12-09: read-only signed-in capture repeated through Playwriter; no prompt input and no generation.",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-flow-operator-ui.json"
+        }
       ]
     },
     {
@@ -1426,10 +1636,10 @@
       "title": "Live Flow Length control value and displayed seconds",
       "url": "https://flow.google.com/",
       "source_type": "official",
-      "retrieved": "2026-11-13",
-      "date": "2026-11-13",
-      "last_verified": "2026-11-13",
-      "refresh_due": "2026-11-20",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
       "confidence": "EVIDENCE-BASED",
       "scope": "Read-only DOM observation in one English desktop account cohort; not a cross-account mapping guarantee",
       "claims": [
@@ -1438,9 +1648,58 @@
       "supports_claims": [
         "operator-duration-index"
       ],
-      "raw_path": ".raw/sources/2026-11-13-flow-length-control.json",
+      "raw_path": ".raw/sources/2026-12-09-flow-length-control.json",
       "capture_kind": "Read-only live DOM attributes and visible panel text",
+      "role": "claim-evidence",
+      "refresh_note": "2026-12-09: read-only signed-in capture repeated through Playwriter; no prompt input and no generation.",
+      "previous_captures": [
+        {
+          "retrieved": "2026-11-13",
+          "raw_path": ".raw/sources/2026-11-13-flow-length-control.json"
+        }
+      ]
+    },
+    {
+      "id": "flow-nb3-launch",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-08",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Launch announcement; account behavior unverified",
+      "claims": [
+        "Nano Banana 3, a new image editor and eight Flow Tools announced for Flow on 2026-12-08"
+      ],
+      "supports_claims": [
+        "nb3-flow",
+        "image-editor"
+      ],
+      "raw_path": ".raw/sources/2026-12-09-official/flow-nb3-launch.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
       "role": "claim-evidence"
+    },
+    {
+      "id": "nb3-model",
+      "title": "Nano Banana 3 model announcement",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_type": "official",
+      "retrieved": "2026-12-09",
+      "date": "2026-12-08",
+      "last_verified": "2026-12-09",
+      "refresh_due": "2026-12-16",
+      "confidence": "EVIDENCE-BASED",
+      "scope": "Launch announcement; account behavior unverified",
+      "claims": [
+        "Model-level description across Google products; features vary by product"
+      ],
+      "supports_claims": [],
+      "raw_path": ".raw/sources/2026-12-09-official/nb3-model.txt",
+      "capture_kind": "Text extract from an unauthenticated HTTP GET, not a full HTML mirror",
+      "role": "background"
     }
-  ]
+  ],
+  "refresh_note": "2026-12-09 refresh: 20 official pages read again, 2 announcements added, 33 pinned repository files hash-checked, and the signed-in interface captured again read-only. 13 kodelyx records are marked upstream-removed because both repositories return not found; they keep their 2026-11-13 dates."
 }

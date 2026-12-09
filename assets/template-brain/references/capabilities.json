@@ -1,24 +1,43 @@
 {
   "version": 1,
   "surface": "flow-web",
-  "verified": "2026-11-13",
-  "refresh_due": "2026-11-20",
+  "verified": "2026-12-09",
+  "refresh_due": "2026-12-16",
   "evidence": "official-documentation-only",
   "account_verified": false,
-  "source_ids": ["flow-models", "flow-credits", "flow-edit"],
+  "source_ids": ["flow-models", "flow-credits", "flow-edit", "flow-images", "flow-nb3-launch"],
   "sources": [
     "https://support.google.com/flow/answer/16352836?hl=en",
     "https://support.google.com/flow/answer/16526234?hl=en",
-    "https://support.google.com/flow/answer/16935718?hl=en"
+    "https://support.google.com/flow/answer/16935718?hl=en",
+    "https://support.google.com/flow/answer/16729550?hl=en",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
   ],
   "models": {
-    "omni-flash-1.2": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references", "edit", "extend"], "generation_seconds_free": [3, 10], "generation_seconds_subscriber": [3, 15], "extend_seconds_subscriber": [3, 10], "resolutions": ["360p", "720p"], "pricing": {"360p_per_second_through_10": 1, "360p_per_second_after_10": 2, "720p_per_second_through_10": 3, "720p_per_second_after_10": 6}},
-    "veo-3.1-lite": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references"], "generation_seconds": [4, 6, 8], "references_seconds": [8], "resolutions": ["720p"], "pricing": {"ultra": 5, "other": 10}, "lower_priority_zero_credit_mode": "Account-specific; deliberately excluded from estimator"},
-    "veo-3.1-fast": {"new_projects": false, "retirement": "2026-12-05"},
-    "veo-3.1-quality": {"new_projects": false, "retirement": "2026-12-05", "duration_conflict": "Feature table lists 4, 6, 8; credit table lists 8. Do not assume without account confirmation."},
-    "omni-flash-1.1": {"new_projects": false, "retirement": "2026-12-05"}
+    "omni-flash-1.2": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references", "edit", "extend"], "generation_seconds_free": [3, 10], "generation_seconds_subscriber": [3, 15], "extend_seconds_subscriber": [3, 10], "resolutions": ["360p", "720p"], "pricing": {"360p_per_second_through_10": 1, "360p_per_second_after_10": 2, "720p_per_second_through_10": 3, "720p_per_second_after_10": 6}, "web_only_modes": ["first-frame", "first-last", "extend"], "extend_max_images": 3, "upscale": {"subscriber_only": true, "to_720p_or_1080p": {"credits_through_10s": 0, "credits_per_second_after_10": 1}, "to_4k": {"plans": ["ultra"], "credits_flat_through_10s": 50, "credits_per_second_after_10": 5}, "estimator": "excluded"}},
+    "veo-3.1-lite": {"new_projects": true, "modes": ["text", "first-frame", "first-last", "references"], "generation_seconds": [4, 6, 8], "references_seconds": [8], "resolutions": ["720p"], "pricing": {"ultra": 5, "other": 10}, "lower_priority_zero_credit_mode": "Documented for Ultra 20x subscribers and family plan managers only; deliberately excluded from estimator"},
+    "veo-3.1-fast": {"new_projects": false, "retirement": "2026-12-05", "listed_in_help_2026-12-09": false},
+    "veo-3.1-quality": {"new_projects": false, "retirement": "2026-12-05", "listed_in_help_2026-12-09": false},
+    "omni-flash-1.1": {"new_projects": false, "retirement": "2026-12-05", "listed_in_help_2026-12-09": false}
+  },
+  "image_models": {
+    "nano-banana-3": {"status": "current", "announced": "2026-12-08", "native_resolutions": ["1K", "2K"], "max_reference_images": 14, "daily_limit_1k": {"no_plan": 20, "plus_pro": 150, "ultra": 600}, "daily_limit_2k": {"no_plan": 0, "plus_pro": 75, "ultra": 300}, "exclusive_operations": ["remove background", "extract object as transparent PNG", "8K upscale from native 2K"]},
+    "nano-banana-2.1": {"status": "current", "shared_pool_with": "nano-banana-2-lite", "daily_limit_combined": {"no_plan": 400, "plus_pro": 1000, "ultra": 1000}},
+    "nano-banana-2-lite": {"status": "current", "shared_pool_with": "nano-banana-2.1", "daily_limit_combined": {"no_plan": 400, "plus_pro": 1000, "ultra": 1000}},
+    "nano-banana-pro": {"status": "retiring", "retirement": "2026-12-22", "plans": ["ultra"], "daily_limit": {"no_plan": 0, "plus_pro": 0, "ultra": 500}}
+  },
+  "image_operations": {
+    "credits": 0,
+    "credits_note": "Help states that all image generations and upscales currently cost 0 credits; daily per-model limits apply instead",
+    "upscale_daily_limits": {"2K": {"no_plan": 200, "plus_pro": 500, "ultra": 500}, "4K": {"no_plan": 0, "plus_pro": 0, "ultra": 200}, "8K": {"no_plan": 0, "plus_pro": 0, "ultra": 50, "requires": "native 2K Nano Banana 3 image, web only"}},
+    "uploaded_images_upscale": false,
+    "editor": {"max_queued_object_edits": 5, "batch_excluded": ["extract", "remove background"], "surface": "web only per the 2026-12-08 announcement"},
+    "tools": {"image-extract": {"model": "nano-banana-3", "max_layers": 6, "daily_calls": {"no_plan": 0, "plus_pro": 30, "ultra": 120}}, "svg-editor": {"model": "nano-banana-3", "daily_calls": {"no_plan": 0, "plus_pro": 15, "ultra": 60}}},
+    "limit_reset": "24 hours after the first generation with that model or shared pool; failed or blocked generations do not count",
+    "default_model_conflict": "The creation page names Nano Banana Pro as the default while the models page limits it to Ultra and retires it on 2026-12-22. Read the active model in the prompt box.",
+    "planner": "Documentation only. The local planner does not validate or count image operations."
   },
   "retired_operations": [{"operation": "veo-extend", "date": "2026-11-05"}],
   "excluded_from_estimator": ["upscale", "voice preview", "image daily quotas", "lower priority", "purchased credits", "subscription currency prices"],
-  "limitations": ["Registry is a dated snapshot and must be rechecked before spending", "Regional restrictions and actual account access remain unknown", "Maximum reference counts outside explicitly documented operations remain unverified", "No Flow private endpoint IDs are inferred from model names"]
+  "limitations": ["Registry is a dated snapshot and must be rechecked before spending", "Regional restrictions and actual account access remain unknown", "Maximum reference counts outside explicitly documented operations remain unverified", "No Flow private endpoint IDs are inferred from model names", "Retirement dates for Fast, Quality, and Omni 1.1 come from the 2026-11-13 captures; the 2026-12-09 pages no longer list those models", "Image model names and the Leaving Dec 22 label were observed in one Ultra account menu on 2026-12-09; limits, costs and other plans are documented only"]
 }

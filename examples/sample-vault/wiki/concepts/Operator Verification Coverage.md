@@ -4,7 +4,7 @@ type: "concept"
 domain: "google-flow"
 status: "active"
 created: "2026-11-13"
-updated: "2026-11-13"
+updated: "2026-12-09"
 tags:
   - "domain/google-flow"
   - "type/concept"
@@ -28,7 +28,7 @@ PRACTITIONER. Run `python3 scripts/flow_operator.py coverage` for current denomi
 
 Documented means an official page names the feature. Observed means its label or metadata was seen in the retained interface. Tested means a specific action and expected result were actually checked. Unavailable means the required surface could not be inspected. A disabled control can be observed without being executable.
 
-The catalogue covers all 73 visible Tools cards from the retained galleries. None has a tested invocation or known per-tool cost. This denominator must not turn into a claim that every inner button or creator promise is verified.
+The catalogue covers all 81 visible Tools cards from the galleries retained on 2026-12-09. None has a tested invocation or known per-tool cost. This denominator must not turn into a claim that every inner button or creator promise is verified.
 
 ## Remaining live work
 
@@ -39,6 +39,12 @@ The isolated Tool app frames could not be inspected reliably. Agent conversation
 Retain these limits alongside the navigation and original-download observations. Draft-entry, reference attachment, and profile checks are partial evidence and do not establish a safe live input path. Refresh after a material UI change, a changed label or mode, or the recorded refresh date. Report a drift rather than silently selecting a positional substitute.
 
 Related: [[wiki/concepts/Flow Interface Atlas.md|Flow Interface Atlas]], [[wiki/concepts/Flow Tools Catalogue.md|Flow Tools Catalogue]], [[wiki/concepts/Linux Keyboard Shortcuts.md|Linux Keyboard Shortcuts]].
+
+## Read-only refresh on 2026-12-09
+
+All 21 inventoried surfaces were opened again and the two Tools galleries were read in full. Menus and panels were opened and closed. The Image and Video mode, Frames and Ingredients, and Flow Agent toggles were switched and restored, and one object was selected and deselected in the image editor. No prompt text was entered, no Templates or Community card was opened, and Generate was not pressed. Asset, tool, and character counts were unchanged afterward.
+
+Ten of the saved snapshots lost their middle section to an output limit in the capture tool. The affected surfaces are flagged in the capture file; the menu and settings content at the end of each was retained. Nothing new was action-tested, so every added record is observed, not tested.
 
 ## Later controlled production evidence
 

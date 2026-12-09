@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "verified": "2026-11-13",
-  "refresh_due": "2026-11-20",
-  "scope": "All semantic interactive controls in the selected retained stable surfaces, with shared project chrome deduplicated; not every possible Flow state",
+  "verified": "2026-12-09",
+  "refresh_due": "2026-12-16",
+  "scope": "Semantic interactive controls in the selected retained surfaces, with shared project chrome deduplicated; not every possible Flow state. All 21 inventoried surfaces were read again on 2026-12-09; each record carries its own last_observed date and status.",
   "evidence_capture": ".raw/sources/2026-11-13-flow-operator-ui.json",
   "items": [
     {
@@ -31,12 +31,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -66,12 +67,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -102,12 +104,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -137,12 +140,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -172,12 +176,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -208,12 +213,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -244,12 +250,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -279,12 +286,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -314,12 +322,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -349,12 +358,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -384,12 +394,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -419,12 +430,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -454,12 +466,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -489,12 +502,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -524,12 +538,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -559,12 +574,13 @@
       ],
       "expected_result": "Existing-character view or an empty New character builder; the empty state opened the builder in this cohort",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -594,12 +610,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -629,12 +646,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -664,12 +682,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -700,12 +719,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -719,7 +739,7 @@
       "surfaces": [
         "project-grid"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "navigate",
       "allow_unapproved_action": true,
       "selector": {
@@ -742,7 +762,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Renamed: the link is now labeled Tools Create tool"
     },
     {
       "id": "project-grid-link-create-tool",
@@ -754,7 +776,7 @@
       "surfaces": [
         "project-grid"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "account-write",
       "allow_unapproved_action": false,
       "selector": {
@@ -778,7 +800,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Now a button inside the Tools link"
     },
     {
       "id": "project-grid-link-trash",
@@ -806,12 +830,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -841,12 +866,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -877,12 +903,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -912,12 +938,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -931,7 +958,7 @@
       "surfaces": [
         "project-grid"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "unknown",
       "allow_unapproved_action": false,
       "selector": {
@@ -955,7 +982,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Renamed to Flow Agent"
     },
     {
       "id": "project-grid-button-settings-trigger",
@@ -983,12 +1012,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -1019,12 +1048,13 @@
       ],
       "expected_result": "Potentially consumes credits or quota and creates media; only execute after bounded explicit approval",
       "evidence": [
-        "project-grid"
+        "composer-standard-20261209",
+        "project-grid-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "project-grid"
@@ -1056,12 +1086,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-menu"
+        "project-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -1091,12 +1121,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-menu"
+        "project-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -1127,12 +1157,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-menu"
+        "project-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -1162,12 +1192,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1198,12 +1228,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1234,12 +1264,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1270,12 +1300,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1306,12 +1336,12 @@
       ],
       "expected_result": "Existing-character view or an empty New character builder; the empty state opened the builder in this cohort",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1342,12 +1372,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1378,12 +1408,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1414,12 +1444,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1450,12 +1480,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1486,12 +1516,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1522,12 +1552,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1558,12 +1588,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1594,12 +1624,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1630,12 +1660,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1666,12 +1696,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1702,12 +1732,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1738,12 +1768,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1774,12 +1804,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1810,12 +1840,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1846,12 +1876,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1882,12 +1912,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1918,12 +1948,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1954,12 +1984,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -1990,12 +2020,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2026,12 +2056,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2062,12 +2092,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2098,12 +2128,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2134,12 +2164,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2171,12 +2201,12 @@
       ],
       "expected_result": "Clears the project grid filters; verify filter chips and results",
       "evidence": [
-        "grid-filters"
+        "grid-filters-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -2209,12 +2239,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "add-media-menu"
+        "add-media-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -2245,12 +2275,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "add-media-menu"
+        "add-media-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -2281,12 +2311,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "add-media-menu"
+        "add-media-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -2317,12 +2347,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "add-media-menu"
+        "add-media-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -2360,7 +2390,8 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "generation-settings-button-reuse-prompt",
@@ -2398,7 +2429,8 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative possible composer mutation; exact effect remains untested"
+      "classification_basis": "Conservative possible composer mutation; exact effect remains untested",
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "generation-settings-button-project-asset",
@@ -2433,7 +2465,8 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "generation-settings-radio-image",
@@ -2464,14 +2497,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2505,14 +2538,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2545,13 +2578,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2584,13 +2617,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2624,14 +2657,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2665,14 +2697,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2705,14 +2736,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -2744,13 +2775,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2783,13 +2814,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2822,13 +2853,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames"
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2862,14 +2893,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2903,14 +2934,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2944,14 +2975,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -2985,14 +3016,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3026,14 +3057,14 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video",
-        "settings-video-frames",
-        "settings-image"
+        "settings-image-20261209",
+        "settings-video-20261209",
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -3064,12 +3095,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video-frames"
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -3102,12 +3133,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video-frames"
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -3140,12 +3171,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-video-frames"
+        "settings-video-frames-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -3161,7 +3192,7 @@
       "surfaces": [
         "settings-image"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -3186,7 +3217,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "generation-settings-radio-1-1",
@@ -3198,7 +3231,7 @@
       "surfaces": [
         "settings-image"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -3223,7 +3256,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "generation-settings-radio-3-4",
@@ -3235,7 +3270,7 @@
       "surfaces": [
         "settings-image"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -3260,7 +3295,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "generation-settings-radio-low",
@@ -3289,12 +3326,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-image"
+        "settings-image-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3326,12 +3363,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-image"
+        "settings-image-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3363,12 +3400,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "settings-image"
+        "settings-image-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3401,13 +3438,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3440,13 +3477,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3478,12 +3515,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3515,12 +3552,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3553,13 +3590,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3592,13 +3628,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3630,13 +3665,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -3667,12 +3702,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3704,12 +3739,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3741,12 +3776,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3779,13 +3814,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3818,13 +3853,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3857,13 +3892,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3896,13 +3931,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -3935,13 +3970,13 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu",
-        "image-model-menu"
+        "image-model-menu-20261209",
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -3972,12 +4007,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -3993,7 +4028,7 @@
       "surfaces": [
         "video-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4019,7 +4054,9 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Model retired"
     },
     {
       "id": "model-menu-menuitem-veo-3-1-lite",
@@ -4048,12 +4085,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-model-menu"
+        "video-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -4069,7 +4106,7 @@
       "surfaces": [
         "video-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4095,7 +4132,9 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Model retired"
     },
     {
       "id": "model-menu-menuitem-veo-3-1-quality-leaving-dec-5",
@@ -4107,7 +4146,7 @@
       "surfaces": [
         "video-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4133,7 +4172,9 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Model retired"
     },
     {
       "id": "model-menu-radio-4-3",
@@ -4145,7 +4186,7 @@
       "surfaces": [
         "image-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4170,7 +4211,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "model-menu-radio-1-1",
@@ -4182,7 +4225,7 @@
       "surfaces": [
         "image-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4207,7 +4250,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "model-menu-radio-3-4",
@@ -4219,7 +4264,7 @@
       "surfaces": [
         "image-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
@@ -4244,7 +4289,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "disabled_observed": [],
-      "blocked_by_runtime_status": true
+      "blocked_by_runtime_status": true,
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Aspect ratio moved behind an Aspect ratio button"
     },
     {
       "id": "model-menu-radio-low",
@@ -4273,12 +4320,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "image-model-menu"
+        "image-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4310,12 +4357,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "image-model-menu"
+        "image-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4347,32 +4394,32 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "image-model-menu"
+        "image-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
     },
     {
       "id": "model-menu-menuitem-nano-banana-pro",
-      "name": "\ud83c\udf4c Nano Banana Pro",
-      "observed_label": "\ud83c\udf4c Nano Banana Pro",
+      "name": "🍌 Nano Banana Pro",
+      "observed_label": "🍌 Nano Banana Pro",
       "observed_labels": [
-        "\ud83c\udf4c Nano Banana Pro"
+        "🍌 Nano Banana Pro"
       ],
       "surfaces": [
         "image-model-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "draft-input",
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "\ud83c\udf4c Nano Banana Pro",
+        "name": "🍌 Nano Banana Pro",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "menuitem"
@@ -4393,14 +4440,16 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Label is now Nano Banana Pro Leaving Dec 22"
     },
     {
       "id": "model-menu-menuitem-nano-banana-2-lite",
-      "name": "\ud83c\udf4c Nano Banana 2 Lite",
-      "observed_label": "\ud83c\udf4c Nano Banana 2 Lite",
+      "name": "🍌 Nano Banana 2 Lite",
+      "observed_label": "🍌 Nano Banana 2 Lite",
       "observed_labels": [
-        "\ud83c\udf4c Nano Banana 2 Lite"
+        "🍌 Nano Banana 2 Lite"
       ],
       "surfaces": [
         "image-model-menu"
@@ -4410,7 +4459,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "\ud83c\udf4c Nano Banana 2 Lite",
+        "name": "🍌 Nano Banana 2 Lite",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "menuitem"
@@ -4422,12 +4471,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "image-model-menu"
+        "image-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -4435,10 +4484,10 @@
     },
     {
       "id": "model-menu-menuitem-nano-banana-2-1",
-      "name": "\ud83c\udf4c Nano Banana 2.1",
-      "observed_label": "\ud83c\udf4c Nano Banana 2.1",
+      "name": "🍌 Nano Banana 2.1",
+      "observed_label": "🍌 Nano Banana 2.1",
       "observed_labels": [
-        "\ud83c\udf4c Nano Banana 2.1"
+        "🍌 Nano Banana 2.1"
       ],
       "surfaces": [
         "image-model-menu"
@@ -4448,7 +4497,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "\ud83c\udf4c Nano Banana 2.1",
+        "name": "🍌 Nano Banana 2.1",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "menuitem"
@@ -4460,12 +4509,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "image-model-menu"
+        "image-model-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -4505,7 +4554,8 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "project-settings-button-reuse-prompt",
@@ -4543,7 +4593,8 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative possible composer mutation; exact effect remains untested"
+      "classification_basis": "Conservative possible composer mutation; exact effect remains untested",
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "project-settings-button-project-asset",
@@ -4578,7 +4629,8 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "project-settings-radio-grid",
@@ -4607,12 +4659,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4644,12 +4696,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4681,12 +4733,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4718,12 +4770,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4755,12 +4807,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4792,12 +4844,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -4828,12 +4880,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -4864,12 +4916,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -4900,12 +4952,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "project-settings"
+        "project-settings-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -4936,12 +4988,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -4972,12 +5024,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5007,12 +5059,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5042,12 +5094,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5077,12 +5129,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5112,12 +5164,12 @@
       ],
       "expected_result": "Existing-character view or an empty New character builder; the empty state opened the builder in this cohort",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5147,12 +5199,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5183,12 +5235,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5219,12 +5271,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -5256,12 +5308,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -5293,12 +5345,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5331,12 +5383,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5368,12 +5420,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5403,12 +5455,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5439,12 +5491,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -5476,12 +5528,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -5513,12 +5565,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "ingredient-picker-ready"
+        "ingredient-picker-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5550,12 +5602,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5586,12 +5638,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5622,12 +5674,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5660,12 +5712,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5698,12 +5750,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5736,12 +5788,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5774,12 +5826,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5812,12 +5864,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -5825,10 +5877,10 @@
     },
     {
       "id": "character-builder-empty-textbox-describe-your-character",
-      "name": "Describe your character\u2026",
-      "observed_label": "Describe your character\u2026",
+      "name": "Describe your character…",
+      "observed_label": "Describe your character…",
       "observed_labels": [
-        "Describe your character\u2026"
+        "Describe your character…"
       ],
       "surfaces": [
         "character-builder-empty"
@@ -5838,7 +5890,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "Describe your character\u2026",
+        "name": "Describe your character…",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "textbox"
@@ -5850,12 +5902,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5885,12 +5937,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "character-builder-empty"
@@ -5922,12 +5974,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5958,12 +6010,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -5994,12 +6046,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "character-builder-empty"
+        "character-builder-empty-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -6031,12 +6083,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6066,12 +6118,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6102,12 +6154,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6138,12 +6190,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6173,12 +6225,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6209,12 +6261,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6244,12 +6296,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6280,12 +6332,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -6318,12 +6370,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6353,12 +6405,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6388,12 +6440,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6423,12 +6475,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6458,12 +6510,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6493,12 +6545,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6528,12 +6580,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6563,12 +6615,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6599,12 +6651,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -6636,12 +6688,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6672,12 +6724,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6707,12 +6759,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-editor"
@@ -6744,12 +6796,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6779,12 +6831,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-editor"
@@ -6792,10 +6844,10 @@
     },
     {
       "id": "video-editor-textbox-describe-how-to-edit-this-video",
-      "name": "Describe how to edit this video\u2026",
-      "observed_label": "Describe how to edit this video\u2026",
+      "name": "Describe how to edit this video…",
+      "observed_label": "Describe how to edit this video…",
       "observed_labels": [
-        "Describe how to edit this video\u2026"
+        "Describe how to edit this video…"
       ],
       "surfaces": [
         "video-editor"
@@ -6805,7 +6857,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "Describe how to edit this video\u2026",
+        "name": "Describe how to edit this video…",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "textbox"
@@ -6817,12 +6869,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor"
+        "video-editor-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6836,7 +6888,7 @@
       "surfaces": [
         "video-editor"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -6859,7 +6911,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "The video editor shows the model as text, not a button"
     },
     {
       "id": "video-download-menu-button-back-button-to-go-to-previous-page",
@@ -6887,12 +6941,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6922,12 +6976,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6958,12 +7012,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -6994,12 +7048,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7029,12 +7083,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7065,12 +7119,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7100,12 +7154,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7136,12 +7190,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -7174,12 +7228,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7209,12 +7263,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7244,12 +7298,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7279,12 +7333,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7314,12 +7368,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7349,12 +7403,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7384,12 +7438,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7419,12 +7473,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7455,12 +7509,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -7492,12 +7546,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7528,12 +7582,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7563,12 +7617,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-download-menu"
@@ -7600,12 +7654,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7635,12 +7689,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-download-menu"
@@ -7648,10 +7702,10 @@
     },
     {
       "id": "video-download-menu-textbox-describe-how-to-edit-this-video",
-      "name": "Describe how to edit this video\u2026",
-      "observed_label": "Describe how to edit this video\u2026",
+      "name": "Describe how to edit this video…",
+      "observed_label": "Describe how to edit this video…",
       "observed_labels": [
-        "Describe how to edit this video\u2026"
+        "Describe how to edit this video…"
       ],
       "surfaces": [
         "video-download-menu"
@@ -7661,7 +7715,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "Describe how to edit this video\u2026",
+        "name": "Describe how to edit this video…",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "textbox"
@@ -7673,12 +7727,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7692,7 +7746,7 @@
       "surfaces": [
         "video-download-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -7715,7 +7769,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "The video editor shows the model as text, not a button"
     },
     {
       "id": "video-download-menu-menuitem-270p-animated-gif",
@@ -7743,12 +7799,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7778,12 +7834,12 @@
       ],
       "expected_result": "Downloads the original video; preserve selected asset identity and do not choose an upscale",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7814,21 +7870,21 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
     {
       "id": "video-download-menu-menuitem-4k-upscaled-50-credits",
-      "name": "4K Upscaled \u00b7 50 credits",
-      "observed_label": "4K Upscaled \u00b7 50 credits",
+      "name": "4K Upscaled · 50 credits",
+      "observed_label": "4K Upscaled · 50 credits",
       "observed_labels": [
-        "4K Upscaled \u00b7 50 credits"
+        "4K Upscaled · 50 credits"
       ],
       "surfaces": [
         "video-download-menu"
@@ -7838,7 +7894,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "4K Upscaled \u00b7 50 credits",
+        "name": "4K Upscaled · 50 credits",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "menuitem"
@@ -7850,12 +7906,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-download-menu"
+        "video-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7885,12 +7941,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7920,12 +7976,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7956,12 +8012,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -7992,12 +8048,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8027,12 +8083,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8063,12 +8119,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8098,12 +8154,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8134,12 +8190,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -8172,12 +8228,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8207,12 +8263,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8242,12 +8298,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8277,12 +8333,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8312,12 +8368,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8347,12 +8403,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8382,12 +8438,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8417,12 +8473,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8453,12 +8509,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
@@ -8490,12 +8546,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8526,12 +8582,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8561,12 +8617,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-editor-menu"
@@ -8598,12 +8654,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8633,12 +8689,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [
         "video-editor-menu"
@@ -8646,10 +8702,10 @@
     },
     {
       "id": "video-editor-menu-textbox-describe-how-to-edit-this-video",
-      "name": "Describe how to edit this video\u2026",
-      "observed_label": "Describe how to edit this video\u2026",
+      "name": "Describe how to edit this video…",
+      "observed_label": "Describe how to edit this video…",
       "observed_labels": [
-        "Describe how to edit this video\u2026"
+        "Describe how to edit this video…"
       ],
       "surfaces": [
         "video-editor-menu"
@@ -8659,7 +8715,7 @@
       "allow_unapproved_action": false,
       "selector": {
         "method": "getByRole",
-        "name": "Describe how to edit this video\u2026",
+        "name": "Describe how to edit this video…",
         "exact": true,
         "scope": "the named surface; require exactly one match",
         "role": "textbox"
@@ -8671,12 +8727,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8690,7 +8746,7 @@
       "surfaces": [
         "video-editor-menu"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -8713,7 +8769,9 @@
       ],
       "last_observed": "2026-11-13",
       "action_tested": false,
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "The video editor shows the model as text, not a button"
     },
     {
       "id": "video-editor-menu-menuitem-download-project",
@@ -8741,12 +8799,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8776,12 +8834,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8811,12 +8869,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8846,12 +8904,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8881,12 +8939,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8916,12 +8974,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8951,12 +9009,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -8986,12 +9044,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9022,12 +9080,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9058,12 +9116,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9093,12 +9151,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "video-editor-menu"
+        "video-editor-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9128,12 +9186,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-templates"
+        "tools-templates-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9164,12 +9222,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-templates"
+        "tools-templates-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9201,12 +9259,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-templates"
+        "tools-templates-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9238,12 +9296,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-templates"
+        "tools-templates-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9275,12 +9333,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-templates"
+        "tools-templates-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9310,12 +9368,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9346,12 +9404,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9383,12 +9441,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9420,12 +9478,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true
@@ -9440,7 +9498,7 @@
       "surfaces": [
         "tools-community"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "unknown",
       "allow_unapproved_action": false,
       "selector": {
@@ -9466,7 +9524,9 @@
       "action_tested": false,
       "disabled_observed": [],
       "blocked_by_runtime_status": true,
-      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Rotating gallery banner"
     },
     {
       "id": "tools-community-tab-slide-1",
@@ -9494,12 +9554,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9529,12 +9589,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9564,12 +9624,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9599,12 +9659,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9634,12 +9694,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9669,12 +9729,12 @@
       ],
       "expected_result": "Observe the resulting UI and verify the requested state before another action",
       "evidence": [
-        "tools-community"
+        "tools-community-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "disabled_observed": []
     },
@@ -9704,12 +9764,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9740,12 +9801,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9776,12 +9838,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9812,12 +9875,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9848,12 +9912,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9884,12 +9949,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9920,12 +9986,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9956,12 +10023,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -9993,12 +10061,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": [],
@@ -10015,7 +10084,7 @@
       "surfaces": [
         "image-editor"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -10039,7 +10108,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Replaced by the Crop tool button"
     },
     {
       "id": "image-editor-textbox-what-do-you-want-to-change",
@@ -10051,7 +10122,7 @@
       "surfaces": [
         "image-editor"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "unknown",
       "allow_unapproved_action": false,
       "selector": {
@@ -10075,7 +10146,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Replaced by the object edit prompt"
     },
     {
       "id": "image-editor-button-add-ingredients-to-the-prompt-box",
@@ -10103,12 +10176,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10123,7 +10196,7 @@
       "surfaces": [
         "image-editor"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -10147,7 +10220,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Not present in the image editor"
     },
     {
       "id": "image-editor-button-start-generation",
@@ -10175,12 +10250,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10211,12 +10286,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10248,12 +10324,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": [],
@@ -10286,12 +10363,13 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-editor"
+        "image-editor-20261209",
+        "image-editor-object-selected-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10330,7 +10408,8 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "image-download-menu-menuitem-2k-upscaled",
@@ -10366,7 +10445,8 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "not_reobserved": "2026-12-09: state-dependent control (hover or asset size) not present in this capture; the 2026-11-13 observation stands"
     },
     {
       "id": "image-download-menu-menuitem-4k-upscaled",
@@ -10394,12 +10474,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "image-download-menu"
+        "image-download-menu-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10430,12 +10510,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10466,12 +10546,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10503,12 +10583,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10539,12 +10619,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10575,12 +10655,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10611,12 +10691,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10647,12 +10727,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10683,12 +10763,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10719,12 +10799,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10755,12 +10835,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "account-panel"
+        "account-panel-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10791,12 +10871,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10827,12 +10907,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10863,12 +10943,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -10900,12 +10980,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": [],
@@ -10938,12 +11018,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": [],
@@ -10959,7 +11039,7 @@
       "surfaces": [
         "existing-tool-shell"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "publication",
       "allow_unapproved_action": false,
       "selector": {
@@ -10983,7 +11063,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Not present in the tool shell"
     },
     {
       "id": "existing-tool-shell-button-favorite",
@@ -11011,12 +11093,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11047,12 +11129,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11083,12 +11165,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11119,12 +11201,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11155,12 +11237,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11175,7 +11257,7 @@
       "surfaces": [
         "existing-tool-shell"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "account-write",
       "allow_unapproved_action": false,
       "selector": {
@@ -11199,7 +11281,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Now labeled Upgrade Tool"
     },
     {
       "id": "existing-tool-shell-button-close",
@@ -11211,7 +11295,7 @@
       "surfaces": [
         "existing-tool-shell"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "read",
       "allow_unapproved_action": true,
       "selector": {
@@ -11235,7 +11319,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Now labeled Close assistant"
     },
     {
       "id": "existing-tool-shell-button-debug-menu-mock-error",
@@ -11247,7 +11333,7 @@
       "surfaces": [
         "existing-tool-shell"
       ],
-      "status": "observed",
+      "status": "unavailable",
       "impact": "unknown",
       "allow_unapproved_action": false,
       "selector": {
@@ -11271,7 +11357,9 @@
       "last_observed": "2026-11-13",
       "action_tested": false,
       "evidence_class": "session-field-notes",
-      "disabled_observed": []
+      "disabled_observed": [],
+      "unavailable_checked": "2026-12-09",
+      "unavailable_note": "Not present in the tool shell"
     },
     {
       "id": "existing-tool-shell-button-close-assistant",
@@ -11299,12 +11387,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11335,12 +11423,12 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
@@ -11371,19 +11459,889 @@
       ],
       "expected_result": "Inspect the resulting state; no action success is established by this label record",
       "evidence": [
-        "existing-tool-shell"
+        "existing-tool-shell-20261209"
       ],
       "source_ids": [
         "flow-ui-operator"
       ],
-      "last_observed": "2026-11-13",
+      "last_observed": "2026-12-09",
       "action_tested": false,
       "evidence_class": "session-field-notes",
       "disabled_observed": []
+    },
+    {
+      "id": "model-menu-menuitem-veo-3-1-lite-lower-priority",
+      "name": "Veo 3.1 - Lite [Lower Priority]",
+      "observed_label": "Veo 3.1 - Lite [Lower Priority]",
+      "observed_labels": [
+        "Veo 3.1 - Lite [Lower Priority]"
+      ],
+      "surfaces": [
+        "video-model-menu"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "menuitem",
+        "scope": "the named surface; require exactly one match",
+        "name": "Veo 3.1 - Lite [Lower Priority]",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "video-model-menu-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "model-menu-menuitem-nano-banana-3",
+      "name": "🍌 Nano Banana 3",
+      "observed_label": "🍌 Nano Banana 3",
+      "observed_labels": [
+        "🍌 Nano Banana 3"
+      ],
+      "surfaces": [
+        "image-model-menu"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "menuitem",
+        "scope": "the named surface; require exactly one match",
+        "name": "🍌 Nano Banana 3",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-model-menu-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "model-menu-menuitem-nano-banana-pro-leaving-dec-22",
+      "name": "🍌 Nano Banana Pro Leaving Dec 22",
+      "observed_label": "🍌 Nano Banana Pro Leaving Dec 22",
+      "observed_labels": [
+        "🍌 Nano Banana Pro Leaving Dec 22"
+      ],
+      "surfaces": [
+        "image-model-menu"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "menuitem",
+        "scope": "the named surface; require exactly one match",
+        "name": "🍌 Nano Banana Pro Leaving Dec 22",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-model-menu-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "note": "Scheduled to retire 2026-12-22"
+    },
+    {
+      "id": "settings-image-button-aspect-ratio",
+      "name": "Aspect ratio",
+      "observed_label": "Aspect ratio: 16:9",
+      "observed_labels": [
+        "Aspect ratio: 16:9"
+      ],
+      "surfaces": [
+        "settings-image"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name_pattern": "Aspect ratio: .+"
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "settings-image-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "composer-button-flow-agent",
+      "name": "Flow Agent",
+      "observed_label": "Flow Agent",
+      "observed_labels": [
+        "Flow Agent"
+      ],
+      "surfaces": [
+        "project-grid"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Flow Agent",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "composer-standard-20261209",
+        "project-grid-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "note": "Toggles the prompt box between Agent mode and the standard model settings"
+    },
+    {
+      "id": "composer-button-agent-settings",
+      "name": "Agent settings",
+      "observed_label": "Agent settings",
+      "observed_labels": [
+        "Agent settings"
+      ],
+      "surfaces": [
+        "project-grid"
+      ],
+      "status": "observed",
+      "impact": "read",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Agent settings",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "project-grid-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "project-grid-link-tools-create-tool",
+      "name": "Tools Create tool",
+      "observed_label": "Tools Create tool",
+      "observed_labels": [
+        "Tools Create tool"
+      ],
+      "surfaces": [
+        "project-grid"
+      ],
+      "status": "observed",
+      "impact": "navigate",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "link",
+        "scope": "the named surface; require exactly one match",
+        "name": "Tools Create tool",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "project-grid-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "note": "Click the link text, not the nested Create tool button"
+    },
+    {
+      "id": "project-grid-button-create-tool",
+      "name": "Create tool",
+      "observed_label": "Create tool",
+      "observed_labels": [
+        "Create tool"
+      ],
+      "surfaces": [
+        "project-grid"
+      ],
+      "status": "observed",
+      "impact": "unknown",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Create tool",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "project-grid-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "agent-settings-button-image-defaults",
+      "name": "Image defaults",
+      "observed_label": "Image defaults 🍌 Nano Banana 3, 16:9, 2 outputs",
+      "observed_labels": [
+        "Image defaults 🍌 Nano Banana 3, 16:9, 2 outputs"
+      ],
+      "surfaces": [
+        "agent-settings"
+      ],
+      "status": "observed",
+      "impact": "read",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name_pattern": "Image defaults .+"
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "agent-settings-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "agent-settings-button-video-defaults",
+      "name": "Video defaults",
+      "observed_label": "Video defaults Omni 1.2 Flash, 16:9, 1 output",
+      "observed_labels": [
+        "Video defaults Omni 1.2 Flash, 16:9, 1 output"
+      ],
+      "surfaces": [
+        "agent-settings"
+      ],
+      "status": "observed",
+      "impact": "read",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name_pattern": "Video defaults .+"
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "agent-settings-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "agent-defaults-radio-nano-banana-3",
+      "name": "🍌 Nano Banana 3",
+      "observed_label": "🍌 Nano Banana 3",
+      "observed_labels": [
+        "🍌 Nano Banana 3"
+      ],
+      "surfaces": [
+        "agent-image-defaults"
+      ],
+      "status": "observed",
+      "impact": "account-write",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "radio",
+        "scope": "the named surface; require exactly one match",
+        "name": "🍌 Nano Banana 3",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "agent-image-defaults-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "agent-defaults-radio-omni-1-2-flash",
+      "name": "Omni 1.2 Flash",
+      "observed_label": "Omni 1.2 Flash",
+      "observed_labels": [
+        "Omni 1.2 Flash"
+      ],
+      "surfaces": [
+        "agent-video-defaults"
+      ],
+      "status": "observed",
+      "impact": "account-write",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "radio",
+        "scope": "the named surface; require exactly one match",
+        "name": "Omni 1.2 Flash",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "agent-video-defaults-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "project-settings-switch-detect-objects-toggle",
+      "name": "Detect objects toggle",
+      "observed_label": "Detect objects toggle",
+      "observed_labels": [
+        "Detect objects toggle"
+      ],
+      "surfaces": [
+        "project-settings"
+      ],
+      "status": "observed",
+      "impact": "account-write",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "switch",
+        "scope": "the named surface; require exactly one match",
+        "name": "Detect objects toggle",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "project-settings-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "image-editor-button-select",
+      "name": "Select",
+      "observed_label": "Select",
+      "observed_labels": [
+        "Select"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Select",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "image-editor-button-crop",
+      "name": "Crop",
+      "observed_label": "Crop",
+      "observed_labels": [
+        "Crop"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Crop",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "image-editor-button-edit",
+      "name": "Edit",
+      "observed_label": "Edit",
+      "observed_labels": [
+        "Edit"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Edit",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "note": "Also the first action in the object menu after an object is selected"
+    },
+    {
+      "id": "image-editor-button-animate",
+      "name": "Animate",
+      "observed_label": "Animate",
+      "observed_labels": [
+        "Animate"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "unknown",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Animate",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": []
+    },
+    {
+      "id": "image-editor-object-button-extract",
+      "name": "Extract",
+      "observed_label": "Extract",
+      "observed_labels": [
+        "Extract"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "account-write",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Extract",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-object-selected-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "note": "Help states Extract and Remove background run immediately on Nano Banana 3 and count against its daily limit"
+    },
+    {
+      "id": "image-editor-object-button-color",
+      "name": "Color",
+      "observed_label": "Color",
+      "observed_labels": [
+        "Color"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Color",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-object-selected-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested"
+    },
+    {
+      "id": "image-editor-object-button-remove",
+      "name": "Remove",
+      "observed_label": "Remove",
+      "observed_labels": [
+        "Remove"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Remove",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-object-selected-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "note": "Help describes this as a queued object removal; effect not tested"
+    },
+    {
+      "id": "image-editor-object-textbox-describe-changes",
+      "name": "Describe changes",
+      "observed_label": "Describe changes for the geometric animal illustration",
+      "observed_labels": [
+        "Describe changes for the geometric animal illustration"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "draft-input",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "textbox",
+        "scope": "the named surface; require exactly one match",
+        "name_pattern": "Describe changes for .+"
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-object-selected-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "blocked_by_runtime_status": true,
+      "classification_basis": "Conservative mutation classification from label and guarded workflow; exact action effects remain untested",
+      "note": "The label names the detected object"
+    },
+    {
+      "id": "image-editor-object-button-close",
+      "name": "Close",
+      "observed_label": "Close",
+      "observed_labels": [
+        "Close"
+      ],
+      "surfaces": [
+        "image-editor"
+      ],
+      "status": "observed",
+      "impact": "read",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "button",
+        "scope": "the named surface; require exactly one match",
+        "name": "Close",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-editor-object-selected-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "note": "Dismisses the object menu; observed to leave history unchanged"
+    },
+    {
+      "id": "image-download-menu-menuitem-2k-original-size",
+      "name": "2K Original size (2K)",
+      "observed_label": "2K Original size (2K)",
+      "observed_labels": [
+        "2K Original size (2K)"
+      ],
+      "surfaces": [
+        "image-download-menu"
+      ],
+      "status": "observed",
+      "impact": "read",
+      "allow_unapproved_action": true,
+      "selector": {
+        "method": "getByRole",
+        "role": "menuitem",
+        "scope": "the named surface; require exactly one match",
+        "name": "2K Original size (2K)",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-download-menu-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "note": "Shown for an image generated natively at 2K"
+    },
+    {
+      "id": "image-download-menu-menuitem-8k-upscaled",
+      "name": "8K Upscaled",
+      "observed_label": "8K Upscaled",
+      "observed_labels": [
+        "8K Upscaled"
+      ],
+      "surfaces": [
+        "image-download-menu"
+      ],
+      "status": "observed",
+      "impact": "unknown",
+      "allow_unapproved_action": false,
+      "selector": {
+        "method": "getByRole",
+        "role": "menuitem",
+        "scope": "the named surface; require exactly one match",
+        "name": "8K Upscaled",
+        "exact": true
+      },
+      "preconditions": [
+        "The named surface is active and stable",
+        "Resolve the runtime context; stop on zero or multiple matches"
+      ],
+      "expected_result": "Observe the resulting UI and verify the requested state before another action",
+      "evidence": [
+        "image-download-menu-20261209"
+      ],
+      "source_ids": [
+        "flow-ui-operator"
+      ],
+      "last_observed": "2026-12-09",
+      "action_tested": false,
+      "disabled_observed": [],
+      "note": "Upscales count against a daily limit; Ultra only per help"
     }
   ],
   "evidence_captures": [
     ".raw/sources/2026-11-13-flow-operator-ui.json",
-    ".raw/sources/2026-11-13-operator-session-field-notes.json"
+    ".raw/sources/2026-11-13-operator-session-field-notes.json",
+    ".raw/sources/2026-12-09-flow-operator-ui.json"
   ]
 }

@@ -5,7 +5,7 @@
 - [ ] `python3 -m compileall scripts google_flow_brain tests`
 - [ ] `python3 tests/test_pipeline.py`
 - [ ] `python3 scripts/build_demo_vault.py`
-- [ ] `python3 scripts/package_release.py --version 0.3.4`
+- [ ] `python3 scripts/package_release.py --version 0.3.5`
 
 ## Release Risk
 

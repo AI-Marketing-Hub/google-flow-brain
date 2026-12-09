@@ -4,7 +4,7 @@ type: "concept"
 domain: "google-flow"
 status: "active"
 created: "2026-11-13"
-updated: "2026-11-13"
+updated: "2026-12-09"
 tags:
   - "domain/google-flow"
   - "type/concept"
@@ -31,7 +31,7 @@ EVIDENCE-BASED. The authoritative dated pricing source is Google's [credit guide
 
 The local estimator uses a documentation snapshot. It cannot see the account, quota, model switches, promotions, lower-priority mode, or pending usage. Unknown plan means unknown estimated credits, not zero.
 
-The estimate covers the generated duration and output count in the manifest. It excludes retries, unused experiments outside the manifest, upscales, and any unmodeled service. Image generation has separate daily limits and should not be described as unlimited.
+The estimate covers the generated duration and output count in the manifest. It excludes retries, unused experiments outside the manifest, upscales, and any unmodeled service. Image generations and upscales cost 0 credits but have [daily limits](https://support.google.com/flow/answer/16729550?hl=en) per model and plan, so they are not unlimited. Omni upscales to 720p or 1080p cost 0 credits through 10 seconds for subscribers, and 4K is Ultra only at 50 credits through 10 seconds.
 
 ## Budget by experiment
 

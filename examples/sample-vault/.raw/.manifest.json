@@ -244,6 +244,102 @@
     {
       "path": ".raw/sources/2026-11-13-flow-length-control.json",
       "sha256": "55c6a29a4e2c872a8ae3aefa94b28a24be5359404f94781497a4e6c9b4348c67"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/codex-custom-agents.txt",
+      "sha256": "81e43b849c0e4b8afba78a53227080e8b92efbe46302075d43c41f9629a910d2"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-agent.txt",
+      "sha256": "b0da6f0554616ca3bd7415a914731e0bba012d47f2871e718889bd02077239e1"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-controls-history.txt",
+      "sha256": "a463b0831f1f3dd35e63689d1303a6288f784348b5e9ffaf051528b53c22f525"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-create.txt",
+      "sha256": "2e4ea2f30b8bb22da45442259fc39b619204e7af3af1aec55ca0c5740992b1b0"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-credits.txt",
+      "sha256": "c1cee59ccfb9660de32beb577083a18e269164c001e2c6b83b1b14b562487f56"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-data.txt",
+      "sha256": "8b96c18ceba41f67045c70ee64c78bb84491ed5625b750e0b356376759a94c6d"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-edit.txt",
+      "sha256": "aa3733d0b728877a820f7f5fdb7ef9ac8377136e3396090d2b41753d1c9825fa"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-home.txt",
+      "sha256": "2d80d5608282d09c1ac6ddd130632da559ea75c3bbda891121f6bc7bb25a6f49"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-images.txt",
+      "sha256": "cae8ce9585bb4619c2e4fef58e6227d10855906ce7a6032d3b283bab5b187e17"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-models.txt",
+      "sha256": "1e6ec2d6de6321720c70c81acf488d70ac2a62306bccff8fe3f7e9b4277f2f1c"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-nb3-launch.txt",
+      "sha256": "53b958898bd255283ef695bfc7841e7fe5db36a8442daba90362e0205c86c10a"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-projects.txt",
+      "sha256": "4ff64aeae7c276a4d8e2a3b06678d788c8ad3994b650b5de896833ca75d28d82"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-regions.txt",
+      "sha256": "27c5d3d90f809a7b749f4e388fdcce4fd1a4895c64bb2a3ce6378aca7ac08723"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-shortcuts-linux.txt",
+      "sha256": "6b0e92ce134377c44d3db1956236f3eed2c18b06e3ed69900090e613fed961d7"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-start.txt",
+      "sha256": "046e52b69657a9989492225e49fe5d1c9deeb224a9ebc71eca27785b2a5f7ad9"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/flow-tools.txt",
+      "sha256": "a0941ba869ae7aeacc78c41241c6542cb2499e7cf7c2dcdc345b7d7b567d5fdf"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/gemini-video.txt",
+      "sha256": "8cd4b31791a494db2fe7eaca8113f4d4f7c655d27982861f44184f32633dc14d"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/nb3-model.txt",
+      "sha256": "1a4f63702bf4328455538c5a398e65b5cb7e87aca42d935476faf0b9e581beb3"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/omni-overview.txt",
+      "sha256": "5f5c31c1663fb72ef6ffee3dd518ac5124d1d16990ec2d40889054162bd00141"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/omni-prompt.txt",
+      "sha256": "97572051c24b7251ab8c3d60a3d4bd08de71c3858456f1b3741798513912578d"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/veo-lite-card.txt",
+      "sha256": "7b0cb3e55d9d6dc0bc1060c0b0fa83ab0ce480920745517ebd9b433e9ba28912"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-official/veo-prompt.txt",
+      "sha256": "83280f8eec6b833f5a412d2deb4d507994b115e6d44f49a87c25c4bf4e21eff6"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-flow-operator-ui.json",
+      "sha256": "2c8a6bd0eadd0149eb056fe7d52f2072d689bfcad99de5da3c6c8913121e0b22"
+    },
+    {
+      "path": ".raw/sources/2026-12-09-flow-length-control.json",
+      "sha256": "ab17f9e2009e5e52258ff6fdb994538a0f054b516eb59fff75661d203266a817"
     }
   ]
 }

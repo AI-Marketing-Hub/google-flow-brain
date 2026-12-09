@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "forward-models",
-      "claim": "Current Flow help recommends Omni Flash 1.2 and Veo 3.1 Lite for future projects",
+      "claim": "Flow help lists Omni Flash 1.2 and Veo 3.1 Lite as the video models, with Nano Banana models for images",
       "source_ids": [
         "flow-models"
       ],
@@ -12,13 +12,13 @@
     },
     {
       "id": "veo-retirement",
-      "claim": "Veo Extend retired November 5; Fast, Quality, and Omni 1.1 retire December 5, 2026",
+      "claim": "Veo Extend was scheduled to retire November 5 and Veo 3.1 Fast, Quality, and Omni 1.1 on December 5, 2026; none appears on the models or credits pages read December 9",
       "source_ids": [
         "flow-models",
         "flow-credits"
       ],
       "confidence": "EVIDENCE-BASED",
-      "limitation": "Current official schedule"
+      "limitation": "Dates come from the retained 2026-11-13 captures. On 2026-12-09 one account menu listed only Omni 1.2 Flash, Veo 3.1 Lite, and Veo 3.1 Lite Lower Priority"
     },
     {
       "id": "omni-duration",
@@ -49,12 +49,82 @@
     },
     {
       "id": "image-quota",
-      "claim": "Image operations have daily per-model quotas separate from monthly credits",
+      "claim": "Image generations and upscales cost 0 credits and are limited by daily per-model quotas that vary by plan",
       "source_ids": [
         "flow-images"
       ],
       "confidence": "EVIDENCE-BASED",
-      "limitation": "No account quota observed"
+      "limitation": "Documented table dated 2026-12-09; no account quota observed"
+    },
+    {
+      "id": "nb3-flow",
+      "claim": "Nano Banana 3 is a Flow image model with native 1K and 2K generation and up to 14 reference images",
+      "source_ids": [
+        "flow-models",
+        "flow-nb3-launch",
+        "flow-ui-operator"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Observed in one Ultra account on 2026-12-09 in the image model menu and Agent defaults; other plans and regions not observed"
+    },
+    {
+      "id": "nb-pro-retirement",
+      "claim": "Nano Banana Pro retires on December 22, 2026 and is limited to Ultra subscribers until then",
+      "source_ids": [
+        "flow-models",
+        "flow-images"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Current official schedule; the account menu showed the label Leaving Dec 22 on 2026-12-09"
+    },
+    {
+      "id": "image-editor",
+      "claim": "Flow documents object-level image edits with up to five queued changes applied in one generation turn; Extract and Remove background run only on Nano Banana 3 and outside batches",
+      "source_ids": [
+        "flow-images",
+        "flow-nb3-launch",
+        "flow-ui-operator"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Object selection and its Edit, Extract, Color and Remove menu were observed once on 2026-12-09; no edit was applied"
+    },
+    {
+      "id": "nb3-tools",
+      "claim": "Image Extract and SVG Editor are subscriber-only Nano Banana 3 Flow Tools with daily call quotas",
+      "source_ids": [
+        "flow-images",
+        "flow-ui-operator"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Help names two tools; the Templates gallery listed eight Nano Banana 3 tools on 2026-12-09. None was opened"
+    },
+    {
+      "id": "image-upscale",
+      "claim": "Image upscale options depend on plan; 8K is web only, Ultra only, and starts from native 2K Nano Banana 3 images",
+      "source_ids": [
+        "flow-images"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Uploaded images cannot be upscaled. One 2K image showed 2K original, 4K and 8K options in an Ultra account; no upscale was run"
+    },
+    {
+      "id": "image-default-conflict",
+      "claim": "The creation page names Nano Banana Pro as the default image model while the models page limits it to Ultra and schedules its retirement",
+      "source_ids": [
+        "flow-create",
+        "flow-models"
+      ],
+      "confidence": "CONTESTED",
+      "limitation": "Read the active model in the prompt box before every image generation. One account showed Nano Banana 3 selected on 2026-12-09"
+    },
+    {
+      "id": "video-upscale-cost",
+      "claim": "Omni upscales to 720p or 1080p cost 0 credits through 10 seconds for subscribers; 4K is Ultra only at 50 credits through 10 seconds",
+      "source_ids": [
+        "flow-credits"
+      ],
+      "confidence": "EVIDENCE-BASED",
+      "limitation": "Not modeled by the local estimator; verify the displayed quote"
     },
     {
       "id": "references",
@@ -141,14 +211,13 @@
     },
     {
       "id": "official-conflict",
-      "claim": "Some retiring Quality duration and older Omni extension descriptions conflict across official pages",
+      "claim": "The Omni prompt guide still describes 10 second extensions up to 40 seconds with Omni 1.1, which differs from the current Flow help limits for Omni 1.2",
       "source_ids": [
         "flow-models",
-        "flow-credits",
         "omni-prompt"
       ],
       "confidence": "CONTESTED",
-      "limitation": "Use current product help and account check"
+      "limitation": "Use current product help and account check; the earlier Quality duration conflict lapsed with that model"
     },
     {
       "id": "repo-static",
@@ -160,7 +229,7 @@
         "agbelemi-google-flow-scripting-skill-readme-md"
       ],
       "confidence": "EVIDENCE-BASED",
-      "limitation": "Static scope only; not whole-repo audit"
+      "limitation": "Static scope only; not whole-repo audit. On 2026-12-09 the kodelyx repositories returned not found; flowkit and gflow-cli have newer unreviewed commits"
     },
     {
       "id": "flowkit-drift",
@@ -189,14 +258,14 @@
     },
     {
       "id": "flow-go-source",
-      "claim": "Flow-agent delegates to bundled binaries and links a separately available public Go source repository",
+      "claim": "As captured on 2026-11-13, flow-agent delegated to bundled binaries and linked a separate public Go source repository",
       "source_ids": [
         "kodelyx-flow-agent-flow-agent-flow-agent-engine-py",
         "kodelyx-flow-agent-flow-agent-bin-readme-md",
         "flow-go-readme-md"
       ],
       "confidence": "EVIDENCE-BASED",
-      "limitation": "No binary-to-source reproducibility established"
+      "limitation": "No binary-to-source reproducibility established. On 2026-12-09 both kodelyx repositories returned not found, so this rests on the retained pinned files only"
     },
     {
       "id": "script-drift",
@@ -267,7 +336,7 @@
     },
     {
       "id": "operator-gallery",
-      "claim": "The retained gallery snapshots contain 34 template cards and 39 community cards",
+      "claim": "The retained 2026-12-09 gallery snapshots contain 42 template cards and 39 community cards",
       "source_ids": [
         "flow-ui-operator"
       ],

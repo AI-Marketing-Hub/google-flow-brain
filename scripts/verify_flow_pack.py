@@ -76,7 +76,9 @@ def verify(root=ROOT, as_of=None):
         ids.add(source['id'])
         if source['raw_path'] not in hashes:
             errors.append('unhashed source: ' + source['id'])
-        if date.fromisoformat(source['refresh_due']) < today or date.fromisoformat(source['retrieved']) > today:
+        # A pinned capture whose upstream no longer exists cannot be read again; it stays as dated evidence.
+        removed = source.get('availability') == 'upstream-removed' and bool(source.get('availability_checked'))
+        if (date.fromisoformat(source['refresh_due']) < today and not removed) or date.fromisoformat(source['retrieved']) > today:
             errors.append('source outside verification window: ' + source['id'])
         if 'commit' in source and source['commit'] not in source['url']:
             errors.append('unpinned repository source: ' + source['id'])
