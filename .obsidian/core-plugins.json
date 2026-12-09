@@ -27,5 +27,7 @@
   "slides": false,
   "audio-recorder": false,
   "workspaces": false,
-  "publish": false
+  "publish": false,
+  "sync": true,
+  "webviewer": false
 }

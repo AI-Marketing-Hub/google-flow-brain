@@ -2,5 +2,6 @@
   "cssTheme": "",
   "enabledCssSnippets": [
     "brain"
-  ]
+  ],
+  "showRibbon": true
 }
