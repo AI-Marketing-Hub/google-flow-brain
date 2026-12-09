@@ -20,7 +20,7 @@ The Python wheel includes its private runtime payload. Its CLI preserves caller-
 
 ## Verification and maintenance
 
-Run scripts/brain_health.py, scripts/verify_flow_pack.py, and tests/test_runtime.py in either the source pack or an installed copy. tests/test_pipeline.py adds export, synthesis-protection, new-vault, and temporary-installation regression checks for the full source delivery.
+Run `scripts/brain_health.py`, `scripts/verify_flow_pack.py`, and `tests/test_runtime.py` in either the source pack or an installed copy. `tests/test_install.py` checks the current platform's installer in disposable directories. `tests/test_pipeline.py` also checks export, synthesis protection, and new-vault creation.
 
 Synthesis is preview-only. Use the authorized task to edit owning notes. scripts/build_demo_vault.py --template and the default sample command regenerate exports from the canonical root. Export commands refuse unmarked existing destinations. No automatic production retry or generation transport is implemented.
 
@@ -40,4 +40,4 @@ The offline operator also supports `reconcile PROJECT --record PRIVATE_OBSERVATI
 
 Use `python3 scripts/flow_playwriter.py` (or `google-flow-brain browser ...`) for host diagnostics (`doctor`), Playwriter session binding (`bootstrap`), read-only project inspection (`inspect`), dry-run-default staging and submission (`stage`, `prepare`, `submit`), passive render polling (`wait`), Blob/CDN original downloads with `ffprobe` decode checks (`download`), reconciliation record prep (`prep-reconcile`), ffmpeg contact-sheet review prep (`prep-review`), and private project-scoped runtime overrides (`create-override`).
 
-To install the skill surface into Antigravity specifically, run `./install.sh --target antigravity` (installs to `~/.gemini/config/skills/google-flow-brain`).
+To install the skill surface into Antigravity, run `./install.sh --target antigravity` on macOS or Linux, or `.\install.cmd --target antigravity` on Windows. Both install to `.gemini/config/skills/google-flow-brain` under your home directory. Run either installer with `--help` for other targets and uninstall options.

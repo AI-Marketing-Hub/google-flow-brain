@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added native Windows installation and uninstall with `install.cmd`. Windows, macOS, and Linux share the same skill targets and preserve existing installations as backups.
+
 ## 0.3.6 (2026-12-09)
 
 - First public release, under the MIT license. Replaced the members license and the private wording in the README, package metadata and notices.

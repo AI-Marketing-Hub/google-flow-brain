@@ -12,14 +12,39 @@ Anyone who wants a repeatable, evidence-backed way to plan, prompt, and review G
 
 ## Quick start
 
-You need Python 3.11 or newer. Nothing else to install for the local tools.
+Install Python 3.11 or newer. The local tools do not need any Python dependencies. Clone the repository with Git, or download and extract its ZIP from GitHub.
 
-```bash
+```text
 git clone https://github.com/AI-Marketing-Hub/google-flow-brain.git
 cd google-flow-brain
-./install.sh                      # installs the skill for Claude Code
-# ./install.sh --target codex     # or: agents, antigravity, gemini, openclaw, portable, all
 ```
+
+### Windows (PowerShell or Command Prompt)
+
+For Claude Code (default):
+
+```powershell
+.\install.cmd
+```
+
+For Codex:
+
+```powershell
+.\install.cmd --target codex
+```
+
+Run these commands from the cloned or extracted folder. You do not need Bash, WSL, administrator rights, or a PowerShell execution policy change. If Python is not found, reopen your terminal after installing it, or set `PYTHON_BIN` to the full path to `python.exe`.
+
+### macOS and Linux
+
+```bash
+./install.sh                   # Claude Code (default)
+./install.sh --target codex    # Codex
+```
+
+Both installers accept the same options. Other targets: `agents`, `antigravity`, `gemini`, `openclaw`, `portable`, or `all` for every built-in target. For a custom skill root, use `--target custom --path "path with spaces"`. Run either installer with `--help` for options.
+
+To update, rerun the same install command. To uninstall from the source folder, run `.\install.cmd --uninstall` on Windows or `./uninstall.sh` on macOS or Linux; pass the same `--target` and `--path` options you used to install. Updates and uninstalls keep the previous copy in a sibling backup directory. Installation does not copy private project data.
 
 Then open a session in this folder (or anywhere, once installed) and ask:
 
@@ -42,6 +67,8 @@ Start your own project with:
 python3 scripts/flow_project.py init my-film --brief "A short description of the film"
 python3 scripts/flow_project.py status projects/my-film
 ```
+
+On Windows, use `py -3 -X utf8` in place of `python3` here and in the verification commands below. If the launcher is unavailable, use `python -X utf8`.
 
 Your projects live in `projects/`, which git ignores, so your own work never ends up in a commit.
 
